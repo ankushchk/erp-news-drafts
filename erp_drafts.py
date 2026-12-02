@@ -1,0 +1,746 @@
+#!/usr/bin/env python3
+"""
+erp_drafts.py - collects new ERP news and creates DRAFT posts on erp-news.com.
+
+  1. Reads the sources in config.yaml (RSS feed first, web page as a fallback).
+  2. Skips anything handled before (state/seen.json) or already in WordPress.
+  3. Asks OpenAI for an ORIGINAL summary in its own words + the best category.
+  4. Checks the summary doesn't reuse long word-for-word phrases from the source.
+  5. Creates a DRAFT post in WordPress (never published) with a credit link.
+
+Secrets come from environment variables; everything else from config.yaml.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import json
+import logging
+import os
+import re
+import sys
+import time
+from difflib import SequenceMatcher
+from urllib import robotparser
+from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlunparse
+
+import feedparser
+import openai
+import requests
+import trafilatura
+import yaml
+from bs4 import BeautifulSoup
+from dateutil import parser as dateparser
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+CONFIG_PATH = os.path.join(ROOT, "config.yaml")
+STATE_PATH = os.path.join(ROOT, "state", "seen.json")
+PREVIEW_PATH = os.path.join(ROOT, "preview", "preview.html")
+
+USER_AGENT = "ERPNewsDraftBot/1.0 (+https://erp-news.com)"
+TRACKING_PARAM = re.compile(r"^(utm_\w+|fbclid|gclid|mc_cid|mc_eid|ref|cmp)$", re.I)
+
+# Once an article reaches one of these, it is never looked at again.
+FINAL_STATUSES = {"drafted", "exists_in_wp", "too_old", "no_date", "duplicate_story",
+                  "not_relevant", "blocked_by_robots", "failed"}
+MAX_ATTEMPTS = 3        # give up on an article after this many errors
+STATE_KEEP_DAYS = 365   # forget very old entries so seen.json stays small
+COPY_CHECK_WORDS = 8    # flag any run of 8+ identical words shared with the source
+
+log = logging.getLogger("erp-drafts")
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en"})
+
+
+class WPError(Exception):
+    """A WordPress problem that would affect every article, so the run stops."""
+
+
+# ---------------------------------------------------------------- helpers
+def now_utc():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def env_flag(name, default):
+    value = os.environ.get(name, "").strip().lower()
+    return default if not value else value in ("1", "true", "yes", "on")
+
+
+def short_err(exc):
+    lines = str(exc).strip().splitlines()
+    return (lines[0] if lines else exc.__class__.__name__)[:250]
+
+
+def clean_text(value):
+    return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
+
+
+def norm_title(title):
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (title or "").lower())).strip()
+
+
+def clean_url(url):
+    p = urlparse(url.strip())
+    query = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
+             if not TRACKING_PARAM.match(k)]
+    return urlunparse((p.scheme.lower() or "https", p.netloc.lower(), p.path or "/",
+                       "", urlencode(query), ""))
+
+
+def url_key(url):
+    """Same article = same key, whatever tracking codes or trailing slash it has."""
+    p = urlparse(clean_url(url))
+    host = p.netloc[4:] if p.netloc.startswith("www.") else p.netloc
+    key = host + (p.path.rstrip("/") or "/")
+    if p.query:
+        key += "?" + p.query
+    return key.lower()
+
+
+def parse_date(value):
+    if not value:
+        return None
+    try:
+        d = dateparser.parse(value)
+    except (ValueError, OverflowError, TypeError):
+        return None
+    if d is None:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+
+
+def round_robin(lists):
+    """Interleave sources so one busy site can't use up every slot."""
+    out, i = [], 0
+    while any(i < len(lst) for lst in lists):
+        out.extend(lst[i] for lst in lists if i < len(lst))
+        i += 1
+    return out
+
+
+# ---------------------------------------------------------------- config & memory
+def load_config():
+    try:
+        with open(CONFIG_PATH, encoding="utf-8") as f:
+            cfg = yaml.safe_load(f) or {}
+    except yaml.YAMLError as exc:
+        sys.exit(f"ERROR: config.yaml has a formatting mistake: {exc}")
+    if not cfg.get("sources"):
+        sys.exit("ERROR: config.yaml lists no sources.")
+    if not cfg.get("categories"):
+        sys.exit("ERROR: config.yaml lists no categories.")
+    cfg["categories"] = {str(k): (v or {}) for k, v in cfg["categories"].items()}
+    cfg["settings"] = cfg.get("settings") or {}
+    return cfg
+
+
+def load_state():
+    try:
+        with open(STATE_PATH, encoding="utf-8") as f:
+            state = json.load(f)
+    except FileNotFoundError:
+        state = {}
+    except json.JSONDecodeError:
+        sys.exit("ERROR: state/seen.json is damaged. Restore it from its GitHub history.")
+    state.setdefault("items", {})
+    return state
+
+
+def save_state(state):
+    cutoff = now_utc() - dt.timedelta(days=STATE_KEEP_DAYS)
+    for key in list(state["items"]):
+        try:
+            if dt.datetime.fromisoformat(state["items"][key]["updated"]) < cutoff:
+                del state["items"][key]
+        except (KeyError, ValueError):
+            pass
+    os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+    tmp = STATE_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(state, f, indent=1, ensure_ascii=False, sort_keys=True)
+    os.replace(tmp, STATE_PATH)
+
+
+def mark(state, key, cand, status, persist, **extra):
+    rec = state["items"].setdefault(key, {})
+    rec.update({"status": status, "title": cand.get("title", ""), "source": cand.get("source", ""),
+                "url": cand.get("url", ""), "updated": now_utc().isoformat(timespec="seconds")})
+    rec.update(extra)
+    if persist:
+        save_state(state)
+
+
+def record_failure(state, key, cand, exc, persist):
+    attempts = int(state["items"].get(key, {}).get("attempts", 0)) + 1
+    status = "failed" if attempts >= MAX_ATTEMPTS else "retry"
+    mark(state, key, cand, status, persist, attempts=attempts, error=short_err(exc))
+    log.warning("  problem: %s (attempt %d of %d)", short_err(exc), attempts, MAX_ATTEMPTS)
+
+
+def similar_recent_story(state, title, days=14, threshold=0.9):
+    target = norm_title(title)
+    if len(target) < 25:
+        return None
+    cutoff = now_utc() - dt.timedelta(days=days)
+    for item in state["items"].values():
+        if item.get("status") != "drafted":
+            continue
+        try:
+            if dt.datetime.fromisoformat(item["updated"]) < cutoff:
+                continue
+        except (KeyError, ValueError):
+            continue
+        if SequenceMatcher(None, target, norm_title(item.get("title", ""))).ratio() >= threshold:
+            return item.get("url") or item.get("title")
+    return None
+
+
+# ---------------------------------------------------------------- reading sources
+_ROBOTS = {}
+
+
+def allowed_by_robots(url):
+    p = urlparse(url)
+    base = f"{p.scheme}://{p.netloc}"
+    if base not in _ROBOTS:
+        rp = robotparser.RobotFileParser()
+        try:
+            r = SESSION.get(base + "/robots.txt", timeout=20)
+            if r.status_code in (401, 403):
+                rp.parse(["User-agent: *", "Disallow: /"])
+            elif r.ok:
+                rp.parse(r.text.splitlines())
+            else:
+                rp.parse([])
+        except requests.RequestException:
+            rp.parse([])
+        _ROBOTS[base] = rp
+    return _ROBOTS[base].can_fetch(USER_AGENT, url)
+
+
+def http_get(url):
+    r = SESSION.get(url, timeout=30)
+    r.raise_for_status()
+    return r
+
+
+def candidates_from_feed(src):
+    if not src.get("feed"):
+        return []
+    parsed = feedparser.parse(http_get(src["feed"]).content)
+    out = []
+    for e in parsed.entries:
+        link, title = e.get("link"), clean_text(e.get("title"))
+        if not link or not title:
+            continue
+        published = None
+        for k in ("published_parsed", "updated_parsed"):
+            if e.get(k):
+                published = dt.datetime(*e[k][:6], tzinfo=dt.timezone.utc)
+                break
+        body = e["content"][0].get("value", "") if e.get("content") else ""
+        body = body or e.get("summary", "")
+        out.append({"url": clean_url(link), "title": title, "published": published,
+                    "feed_text": BeautifulSoup(body, "html.parser").get_text(" ", strip=True),
+                    "source": src["name"]})
+    return out
+
+
+def candidates_from_listing(src):
+    listing, pattern = src.get("listing"), src.get("link_pattern")
+    if not listing or not pattern:
+        return []
+    rx = re.compile(pattern, re.I)
+    soup = BeautifulSoup(http_get(listing).text, "html.parser")
+    area = soup.select_one(src["link_area"]) if src.get("link_area") else soup
+    found, order = {}, []
+    for a in (area or soup).find_all("a", href=True):
+        href = urljoin(listing, a["href"].strip()).split("#")[0]
+        if not rx.search(href):
+            continue
+        key, text = url_key(href), clean_text(a.get_text(" ", strip=True))
+        if key not in found:
+            found[key] = {"url": clean_url(href), "title": text, "published": None,
+                          "feed_text": "", "source": src["name"]}
+            order.append(key)
+        elif len(text) > len(found[key]["title"]):
+            found[key]["title"] = text
+    return [found[k] for k in order[: int(src.get("max_links", 30))]]
+
+
+def get_candidates(src):
+    for label, fn in (("feed", candidates_from_feed), ("web page", candidates_from_listing)):
+        try:
+            items = fn(src)
+        except Exception as exc:  # noqa: BLE001 - any failure means "try the next method"
+            log.warning("  %s: could not read the %s (%s)", src["name"], label, short_err(exc))
+            continue
+        if items:
+            log.info("  %s: %d articles listed (from the %s)", src["name"], len(items), label)
+            return items
+    log.warning("  %s: nothing found - check its feed/listing address in config.yaml", src["name"])
+    return []
+
+
+DATE_META = [("property", "article:published_time"), ("name", "article:published_time"),
+             ("property", "og:published_time"), ("name", "publicationDate"),
+             ("name", "publication_date"), ("itemprop", "datePublished"),
+             ("name", "parsely-pub-date"), ("name", "date")]
+
+
+def fetch_article(url):
+    page = http_get(url).text
+    soup = BeautifulSoup(page, "html.parser")
+
+    def meta(attr, name):
+        tag = soup.find("meta", attrs={attr: name})
+        return (tag.get("content") or "").strip() if tag else ""
+
+    title = meta("property", "og:title") or (soup.title.get_text(strip=True) if soup.title else "")
+    title = re.sub(r"\s+\|\s+[^|]{2,40}$", "", title)  # drop " | Site Name"
+    published = None
+    for attr, name in DATE_META:
+        published = parse_date(meta(attr, name))
+        if published:
+            break
+    if not published:
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', page)
+        published = parse_date(m.group(1)) if m else None
+    if not published:
+        t = soup.find("time", attrs={"datetime": True})
+        published = parse_date(t["datetime"]) if t else None
+    text = trafilatura.extract(page, url=url, include_comments=False,
+                               include_tables=False, favor_precision=True) or ""
+    desc = meta("property", "og:description") or meta("name", "description")
+    return {"title": clean_text(title), "published": published,
+            "text": text.strip(), "description": clean_text(desc)}
+
+
+def gather_source_text(cand, article):
+    text = article["text"]
+    if len(text) < 600:  # short or paywalled page: add what the feed/description says
+        extras = [cand.get("feed_text", ""), article.get("description", "")]
+        text = "\n\n".join(t for t in [text] + extras if t and t not in text)
+    return text.strip()
+
+
+# ---------------------------------------------------------------- OpenAI
+SYSTEM_PROMPT = """You are a news editor at erp-news.com, a website about ERP software.
+You turn a source article into a short ORIGINAL news brief for a human editor to review.
+
+Strict rules:
+- Write everything in your own words and your own sentence structure. Never copy sentences
+  or distinctive phrases from the source.
+- No direct quotations. If someone is quoted, paraphrase and attribute it
+  (for example: Infor's CEO said the company plans to ...).
+- Use only facts stated in the source. Add no outside facts, figures, dates or opinions,
+  and do not speculate.
+- Keep names of people, companies and products exactly as in the source.
+- Mention the original publication once, naturally, in the first paragraph
+  (for example: "as reported by ERP Today").
+- Reply with a single JSON object and nothing else."""
+
+
+def build_prompt(cand, source_text, categories_cfg, words, reused):
+    category_lines = "\n".join(
+        f"- {name}: {c.get('description', '')}" if c.get("description") else f"- {name}"
+        for name, c in categories_cfg.items())
+    published = cand["published"].strftime("%d %B %Y") if cand.get("published") else "unknown"
+    retry_note = ""
+    if reused:
+        retry_note = ("\nYour previous attempt reused these exact phrases from the source. "
+                      "Rewrite so none of them appear:\n"
+                      + "\n".join(f"- {p}" for p in reused[:10]) + "\n")
+    return f"""Source publication: {cand['source']}
+Original headline: {cand['title']}
+Published: {published}
+
+Allowed categories (use these exact names):
+{category_lines}
+
+Return a JSON object with these keys:
+- "headline": a new factual headline in your own words, at most 90 characters. Do not reuse the original headline's wording.
+- "paragraphs": a list of 2 to 4 short paragraphs, {words} words in total. If the source is thin, write a shorter brief instead of padding.
+- "excerpt": one sentence summarising the story, at most 160 characters.
+- "categories": 1 or 2 names from the list, most relevant first. Prefer a vendor category when a listed vendor is central to the story. Use "AI" first only when no listed vendor is central; add it second when AI is the heart of a vendor story. If nothing fits well, still pick the closest.
+- "category_confidence": "high", "medium" or "low".
+- "erp_relevant": true if the story is about ERP or business software, its vendors, customers, partners or market; false for general IT, consumer or security news with no business-software angle.
+{retry_note}
+SOURCE ARTICLE (reference only - do not copy its wording):
+<<<
+{source_text[:15000]}
+>>>"""
+
+
+def ask_ai(client, model, prompt):
+    resp = client.responses.create(model=model, instructions=SYSTEM_PROMPT,
+                                   input=prompt, max_output_tokens=4000)
+    text = resp.output_text or ""
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise ValueError("the AI did not return the expected JSON")
+    data = json.loads(m.group(0))
+    data["paragraphs"] = [clean_text(p) for p in (data.get("paragraphs") or []) if clean_text(p)]
+    if isinstance(data.get("categories"), str):
+        data["categories"] = [data["categories"]]
+    if not clean_text(data.get("headline")) or not data["paragraphs"]:
+        raise ValueError("the AI's answer was missing a headline or text")
+    return data
+
+
+WORD = re.compile(r"[a-z0-9]+(?:['’][a-z]+)?")
+
+
+def copied_phrases(new_text, source_text, n=COPY_CHECK_WORDS):
+    src, new = WORD.findall(source_text.lower()), WORD.findall(new_text.lower())
+    src_grams = {tuple(src[i:i + n]) for i in range(len(src) - n + 1)}
+    hits, i = [], 0
+    while i <= len(new) - n:
+        if tuple(new[i:i + n]) in src_grams:
+            hits.append(" ".join(new[i:i + n]))
+            i += n
+        else:
+            i += 1
+    return hits
+
+
+def write_summary(client, model, cand, source_text, cfg):
+    words = cfg["settings"].get("summary_words", "150-250")
+    reused = []
+    for attempt in (1, 2):
+        data = ask_ai(client, model,
+                      build_prompt(cand, source_text, cfg["categories"], words, reused))
+        reused = copied_phrases(data["headline"] + " " + " ".join(data["paragraphs"]),
+                                source_text + " " + cand["title"])
+        if not reused:
+            return data, []
+        if attempt == 1:
+            log.info("  summary reused some source wording - asking the AI to rewrite it")
+    return data, reused
+
+
+def resolve_categories(data, cand, source_text, categories_cfg):
+    by_lower = {name.lower(): name for name in categories_cfg}
+    chosen = []
+    for c in data.get("categories") or []:
+        name = by_lower.get(str(c).strip().lower())
+        if name and name not in chosen:
+            chosen.append(name)
+    if chosen:
+        return chosen[:2], False
+    # Fallback: keyword match (vendors first, broad categories last)
+    haystack = f"{cand['title']} {source_text[:4000]}".lower()
+    ordered = sorted(categories_cfg.items(), key=lambda kv: bool(kv[1].get("fallback_last")))
+    for name, c in ordered:
+        if any(re.search(r"(?<![a-z0-9])" + re.escape(str(k).lower()) + r"(?![a-z0-9])", haystack)
+               for k in c.get("keywords") or []):
+            chosen.append(name)
+        if len(chosen) == 2:
+            break
+    return chosen, True
+
+
+def build_content(paragraphs, cand):
+    blocks = [f"<!-- wp:paragraph -->\n<p>{html.escape(p, quote=False)}</p>\n<!-- /wp:paragraph -->"
+              for p in paragraphs]
+    credit = (f'<p><em>Source: <a href="{html.escape(cand["url"])}" target="_blank" rel="noopener">'
+              f'{html.escape(cand["title"] or cand["source"], quote=False)}</a> '
+              f'({html.escape(cand["source"], quote=False)})</em></p>')
+    blocks.append(f"<!-- wp:paragraph -->\n{credit}\n<!-- /wp:paragraph -->")
+    return "\n\n".join(blocks)
+
+
+# ---------------------------------------------------------------- WordPress
+class WordPress:
+    def __init__(self, base_url, user, app_password):
+        self.base = base_url.rstrip("/")
+        self.pretty = True  # /wp-json/... ; falls back to /?rest_route=...
+        self.s = requests.Session()
+        self.s.auth = (user, app_password.replace(" ", ""))
+        self.s.headers.update({"User-Agent": USER_AGENT})
+
+    def _request(self, method, route, **kw):
+        url = (self.base + "/wp-json" + route) if self.pretty else (self.base + "/?rest_route=" + route)
+        return self.s.request(method, url, timeout=40, **kw)
+
+    @staticmethod
+    def _json(r):
+        try:
+            return r.json()
+        except ValueError:
+            raise WPError("WordPress sent back a web page instead of data. A security plugin, "
+                          "firewall or maintenance mode is probably in the way.") from None
+
+    def connect(self):
+        r = self._request("GET", "/wp/v2/users/me", params={"context": "edit"})
+        if r.status_code == 404:
+            self.pretty = False
+            r = self._request("GET", "/wp/v2/users/me", params={"context": "edit"})
+        if r.status_code == 403:
+            plain = self._request("GET", "/wp/v2/users/me")
+            if plain.ok:
+                r = plain
+        if r.status_code == 401:
+            raise WPError("login rejected (401). Check WP_USER and WP_APP_PASSWORD. If they are "
+                          "right, your host may be stripping the login header (see Troubleshooting).")
+        if r.status_code == 403:
+            raise WPError("access forbidden (403). A security plugin, firewall or Cloudflare is "
+                          "probably blocking the request (see Troubleshooting).")
+        if r.status_code == 404:
+            raise WPError("REST API not found (404). Check WP_URL and that no plugin disables the REST API.")
+        if not r.ok:
+            raise WPError(f"unexpected reply {r.status_code}: {r.text[:200]}")
+        return self._json(r)
+
+    def categories(self):
+        out, page = {}, 1
+        while True:
+            r = self._request("GET", "/wp/v2/categories", params={"per_page": 100, "page": page})
+            r.raise_for_status()
+            for c in self._json(r):
+                out[html.unescape(c["name"]).strip().lower()] = c["id"]
+            if page >= int(r.headers.get("X-WP-TotalPages", 1)):
+                return out
+            page += 1
+
+    def find_existing(self, url):
+        """Any post (draft or published) whose text contains this source link."""
+        params = {"search": url_key(url), "per_page": 5, "_fields": "id",
+                  "status": "publish,future,draft,pending,private"}
+        r = self._request("GET", "/wp/v2/posts", params=params)
+        if r.status_code == 400:
+            params.pop("status")
+            r = self._request("GET", "/wp/v2/posts", params=params)
+        r.raise_for_status()
+        items = self._json(r)
+        return items[0]["id"] if items else None
+
+    def create_draft(self, title, content, excerpt, category_ids):
+        payload = {"title": title, "content": content, "excerpt": excerpt,
+                   "status": "draft"}  # hard-coded: this tool never publishes
+        if category_ids:
+            payload["categories"] = category_ids
+        r = self._request("POST", "/wp/v2/posts", json=payload)
+        if r.status_code in (401, 403):
+            raise WPError(f"WordPress refused to create the draft ({r.status_code}): {r.text[:200]}")
+        r.raise_for_status()
+        return self._json(r)["id"]
+
+    def edit_link(self, post_id):
+        return f"{self.base}/wp-admin/post.php?post={post_id}&action=edit"
+
+
+def connect_wordpress(cfg, dry_run):
+    url = os.environ.get("WP_URL", "").strip()
+    user = os.environ.get("WP_USER", "").strip()
+    password = os.environ.get("WP_APP_PASSWORD", "").strip()
+    if not (url and user and password):
+        if dry_run:
+            log.info("WordPress secrets not set - the dry run will skip WordPress checks.")
+            return None, {}
+        sys.exit("ERROR: WP_URL, WP_USER and WP_APP_PASSWORD are needed for a live run.")
+    wp = WordPress(url, user, password)
+    try:
+        me = wp.connect()
+        wp_cats = wp.categories()
+    except (WPError, requests.RequestException) as exc:
+        sys.exit(f"ERROR: could not connect to WordPress: {exc}")
+    roles = me.get("roles", [])
+    log.info("Connected to WordPress as '%s' (role: %s)", me.get("name"), ", ".join(roles) or "unknown")
+    if any(r in roles for r in ("administrator", "editor")):
+        log.info("Tip: a Contributor account is safer - it cannot publish anything, even by mistake.")
+    missing = [n for n in cfg["categories"] if n.lower() not in wp_cats]
+    if missing:
+        log.warning("WARNING: these categories are not on your site: %s. Create them in "
+                    "Posts > Categories, or fix the spelling in config.yaml.", ", ".join(missing))
+    return wp, wp_cats
+
+
+# ---------------------------------------------------------------- one article
+def process_article(cand, key, ctx):
+    state, persist = ctx["state"], ctx["persist"]
+    log.info("\n- [%s] %s", cand["source"], cand["title"] or cand["url"])
+
+    if not allowed_by_robots(cand["url"]):
+        log.info("  skipped: the site's robots.txt asks bots not to read this page")
+        return mark(state, key, cand, "blocked_by_robots", persist)
+
+    time.sleep(ctx["delay"])
+    article = fetch_article(cand["url"])
+    cand["title"] = cand["title"] or article["title"]
+    cand["published"] = cand["published"] or article["published"]
+
+    if cand["published"] is None:
+        if ctx["settings"].get("skip_undated", True):
+            log.info("  skipped: no publication date found on the page")
+            return mark(state, key, cand, "no_date", persist)
+    elif now_utc() - cand["published"] > ctx["max_age"]:
+        log.info("  skipped: published %s, older than the age limit", cand["published"].date())
+        return mark(state, key, cand, "too_old", persist)
+
+    twin = similar_recent_story(state, cand["title"])
+    if twin:
+        log.info("  skipped: same story as a recent draft (%s)", twin)
+        return mark(state, key, cand, "duplicate_story", persist)
+
+    if ctx["wp"]:
+        existing = ctx["wp"].find_existing(cand["url"])
+        if existing:
+            log.info("  skipped: already on your site (post ID %s)", existing)
+            return mark(state, key, cand, "exists_in_wp", persist, wp_id=existing)
+
+    source_text = gather_source_text(cand, article)
+    data, reused = write_summary(ctx["ai"], ctx["model"], cand, source_text, ctx["cfg"])
+
+    if ctx["sources"].get(cand["source"], {}).get("require_erp_relevance") and data.get("erp_relevant") is False:
+        log.info("  skipped: not about ERP or business software")
+        return mark(state, key, cand, "not_relevant", persist)
+
+    categories, guessed = resolve_categories(data, cand, source_text, ctx["cfg"]["categories"])
+    flags = []
+    if reused:
+        flags.append("CHECK WORDING")
+    if not categories or guessed or str(data.get("category_confidence", "")).lower() == "low":
+        flags.append("CHECK CATEGORY")
+    if len(source_text) < 600:
+        flags.append("SHORT SOURCE")
+    title = "".join(f"[{f}] " for f in flags) + clean_text(data["headline"])
+    content = build_content(data["paragraphs"], cand)
+    excerpt = clean_text(data.get("excerpt", ""))[:300]
+
+    log.info("  new headline: %s", title)
+    log.info("  categories:   %s", ", ".join(categories) or "(none - WordPress default)")
+    if reused:
+        log.info("  note: still shares wording with the source: %s", "; ".join(reused[:3]))
+
+    entry = {"title": title, "categories": categories, "excerpt": excerpt, "content": content,
+             "source": cand["source"], "url": cand["url"], "edit": ""}
+    if ctx["dry_run"]:
+        mark(state, key, cand, "drafted", persist)  # in memory only: dry runs never save
+        log.info("  (dry run - not sent to WordPress)")
+        return entry
+
+    cat_ids = [ctx["wp_cats"][c.lower()] for c in categories if c.lower() in ctx["wp_cats"]]
+    post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids)
+    entry["edit"] = ctx["wp"].edit_link(post_id)
+    mark(state, key, cand, "drafted", persist, wp_id=post_id, headline=title)
+    log.info("  ✔ draft created: %s", entry["edit"])
+    return entry
+
+
+# ---------------------------------------------------------------- reports
+def write_preview(results, dry_run):
+    if not results:
+        return
+    os.makedirs(os.path.dirname(PREVIEW_PATH), exist_ok=True)
+    heading = "Dry run preview - nothing was sent to WordPress" if dry_run else "Drafts created in this run"
+    body = []
+    for e in results:
+        edit = f' · <a href="{html.escape(e["edit"])}">Open in WordPress</a>' if e["edit"] else ""
+        body.append(f"<article><h2>{html.escape(e['title'])}</h2><p class='meta'>Categories: "
+                    f"{html.escape(', '.join(e['categories']) or '(none)')}{edit}<br>Excerpt: "
+                    f"{html.escape(e['excerpt'])}</p>{e['content']}</article>")
+    page = ("<!doctype html><meta charset='utf-8'><title>ERP drafts preview</title><style>"
+            "body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;"
+            "line-height:1.55}article{border-bottom:1px solid #ddd;padding:1rem 0}"
+            ".meta{color:#666;font-size:.9rem}</style>"
+            f"<h1>{heading}</h1>" + "".join(body))
+    with open(PREVIEW_PATH, "w", encoding="utf-8") as f:
+        f.write(page)
+
+
+def write_step_summary(results, dry_run, fatal):
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    lines = [f"## ERP news drafts - {'dry run (preview only)' if dry_run else 'live run'}", ""]
+    if fatal:
+        lines += [f"**Stopped early:** {fatal}", ""]
+    if results:
+        lines += ["| Draft | Categories | Original |", "|---|---|---|"]
+        for e in results:
+            t = e["title"].replace("|", "/")
+            t = f"[{t}]({e['edit']})" if e["edit"] else t
+            lines.append(f"| {t} | {', '.join(e['categories']) or '-'} | [{e['source']}]({e['url']}) |")
+        if dry_run:
+            lines += ["", "Download **drafts-preview** at the bottom of this page to read the full text."]
+    else:
+        lines.append("No new articles this time.")
+    with open(path, "a", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+# ---------------------------------------------------------------- main
+def main():
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    cfg = load_config()
+    settings = cfg["settings"]
+    dry_run = env_flag("DRY_RUN", True)  # safe default
+    try:
+        max_new = int(os.environ.get("MAX_NEW") or settings.get("max_new_per_run", 6))
+    except ValueError:
+        max_new = int(settings.get("max_new_per_run", 6))
+    model = os.environ.get("OPENAI_MODEL") or settings.get("model", "gpt-6.1-terra")
+
+    log.info("ERP news drafts | %s | model %s | up to %d new | %s UTC",
+             "DRY RUN - nothing will be sent to WordPress" if dry_run else "LIVE - new articles become drafts",
+             model, max_new, now_utc().strftime("%Y-%m-%d %H:%M"))
+
+    api_key = os.environ.get("OPENAI_API_KEY", "").strip()
+    if not api_key:
+        sys.exit("ERROR: the OPENAI_API_KEY secret is missing.")
+    wp, wp_cats = connect_wordpress(cfg, dry_run)
+
+    state = load_state()
+    ctx = {"cfg": cfg, "settings": settings, "state": state, "persist": not dry_run,
+           "dry_run": dry_run, "wp": wp, "wp_cats": wp_cats, "model": model,
+           "ai": openai.OpenAI(api_key=api_key, max_retries=3, timeout=120),
+           "max_age": dt.timedelta(days=float(settings.get("max_age_days", 3))),
+           "delay": float(settings.get("request_delay_seconds", 2)),
+           "sources": {s["name"]: s for s in cfg["sources"]}}
+
+    log.info("\nLooking for articles...")
+    queue = round_robin([get_candidates(src) for src in cfg["sources"]])
+
+    results, fatal = [], None
+    for cand in queue:
+        if len(results) >= max_new:
+            log.info("\nReached this run's limit of %d; the rest will be picked up next run.", max_new)
+            break
+        key = url_key(cand["url"])
+        if state["items"].get(key, {}).get("status") in FINAL_STATUSES:
+            continue
+        if cand["published"] and now_utc() - cand["published"] > ctx["max_age"]:
+            mark(state, key, cand, "too_old", ctx["persist"])
+            continue
+        try:
+            entry = process_article(cand, key, ctx)
+        except WPError as exc:
+            fatal = f"WordPress problem: {exc}"
+            break
+        except openai.APIStatusError as exc:
+            # Key, credit, model-name and rate-limit problems affect every article:
+            # stop now and try again next run, without counting it against the article.
+            if exc.status_code in (400, 401, 403, 404, 429):
+                fatal = (f"OpenAI refused the request ({exc.status_code}): {short_err(exc)}. "
+                         "Check the API key, your credit balance/limits and the model name.")
+                break
+            record_failure(state, key, cand, exc, ctx["persist"])
+            entry = None
+        except Exception as exc:  # noqa: BLE001 - one bad article must not stop the others
+            record_failure(state, key, cand, exc, ctx["persist"])
+            entry = None
+        if entry:
+            results.append(entry)
+
+    if fatal:
+        log.error("\nSTOPPED: %s", fatal)
+    log.info("\nDone: %d %s.", len(results), "previewed" if dry_run else "drafts created")
+    write_preview(results, dry_run)
+    write_step_summary(results, dry_run, fatal)
+    if fatal:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
