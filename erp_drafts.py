@@ -421,23 +421,33 @@ def write_summary(client, model, cand, source_text, cfg):
 
 def resolve_categories(data, cand, source_text, categories_cfg):
     by_lower = {name.lower(): name for name in categories_cfg}
-    chosen = []
+    chosen, guessed = [], False
     for c in data.get("categories") or []:
         name = by_lower.get(str(c).strip().lower())
         if name and name not in chosen:
             chosen.append(name)
-    if chosen:
-        return chosen[:2], False
-    # Fallback: keyword match (vendors first, broad categories last)
-    haystack = f"{cand['title']} {source_text[:4000]}".lower()
-    ordered = sorted(categories_cfg.items(), key=lambda kv: bool(kv[1].get("fallback_last")))
-    for name, c in ordered:
-        if any(re.search(r"(?<![a-z0-9])" + re.escape(str(k).lower()) + r"(?![a-z0-9])", haystack)
-               for k in c.get("keywords") or []):
-            chosen.append(name)
-        if len(chosen) == 2:
-            break
-    return chosen, True
+    chosen = chosen[:2]
+    if not chosen:
+        # Fallback: keyword match (subcategories first, then vendors, broad categories last)
+        guessed = True
+        haystack = f"{cand['title']} {source_text[:4000]}".lower()
+        ordered = sorted(categories_cfg.items(),
+                         key=lambda kv: (bool(kv[1].get("fallback_last")), not kv[1].get("parent")))
+        for name, c in ordered:
+            if any(re.search(r"(?<![a-z0-9])" + re.escape(str(k).lower()) + r"(?![a-z0-9])", haystack)
+                   for k in c.get("keywords") or []):
+                chosen.append(name)
+            if len(chosen) == 2:
+                break
+    # Always file a subcategory under its parent too (e.g. SAP S/4HANA -> also SAP)
+    final = []
+    for name in chosen:
+        parent = by_lower.get(str(categories_cfg[name].get("parent", "")).strip().lower())
+        if parent and parent not in final:
+            final.append(parent)
+        if name not in final:
+            final.append(name)
+    return final, guessed
 
 
 def build_content(paragraphs, cand):

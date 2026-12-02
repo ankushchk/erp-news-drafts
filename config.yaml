@@ -1,1 +1,230 @@
-model: gpt-6.1-terra # cheaper option: gpt-6-luna
+# ERP news drafts - settings file
+
+settings:
+  max_new_per_run: 6
+  max_age_days: 3
+  summary_words: "150-250"
+  model: gpt-6-luna
+  request_delay_seconds: 2
+  skip_undated: true
+
+sources:
+  - name: ERP Today
+    feed: https://erp.today/feed/
+    listing: https://erp.today/category/erp-news/
+    link_pattern: '^https://erp\.today/[a-z0-9]+(-[a-z0-9]+){3,}/?$'
+
+  - name: ERP News
+    feed: https://erpnews.com/feed/
+    listing: https://erpnews.com/
+    link_pattern: '^https://(www\.)?erpnews\.com/[a-z0-9]+(-[a-z0-9]+){3,}/?$'
+
+  - name: Computer Weekly
+    listing: https://www.computerweekly.com/resources/Enterprise-resource-planning-ERP-software
+    link_pattern: '^https://www\.computerweekly\.com/(news/\d+|feature|opinion|tip|answer|podcast|blog/[^/]+)/'
+    require_erp_relevance: true
+
+categories:
+  ACUMATICA:
+    description: Acumatica cloud ERP, its partners and customers
+    keywords: [acumatica]
+
+  AI:
+    description: AI in business software - AI agents, copilots, generative AI, machine learning, AI strategy - when no listed vendor is central
+    keywords:
+      [
+        artificial intelligence,
+        ai,
+        agentic,
+        generative ai,
+        genai,
+        copilot,
+        llm,
+        machine learning,
+      ]
+    fallback_last: true
+
+  DELTEK:
+    description: Deltek news in general (company, strategy, results, several products)
+    keywords: [deltek]
+  Deltek Costpoint:
+    parent: DELTEK
+    description: Stories specifically about Deltek Costpoint
+    keywords: [costpoint]
+  Deltek Maconomy:
+    parent: DELTEK
+    description: Stories specifically about Deltek Maconomy
+    keywords: [maconomy]
+  Deltek Vantagepoint:
+    parent: DELTEK
+    description: Stories specifically about Deltek Vantagepoint
+    keywords: [vantagepoint]
+
+  EPICOR:
+    description: Epicor news in general (company, strategy, results, several products)
+    keywords: [epicor]
+  Epicor BisTrack:
+    parent: EPICOR
+    description: Stories specifically about Epicor BisTrack (building materials / lumber ERP)
+    keywords: [bistrack]
+  Epicor Kinetic:
+    parent: EPICOR
+    description: Stories specifically about Epicor Kinetic (manufacturing ERP)
+    keywords: [epicor kinetic]
+  Epicor Prophet 21:
+    parent: EPICOR
+    description: Stories specifically about Epicor Prophet 21 (distribution ERP)
+    keywords: [prophet 21, p21]
+
+  IFS:
+    description: IFS news in general (company, strategy, results, acquisitions, several products)
+    keywords: [ifs]
+  IFS Cloud:
+    parent: IFS
+    description: Stories specifically about the IFS Cloud platform
+    keywords: [ifs cloud]
+  IFS EAM:
+    parent: IFS
+    description: Stories specifically about IFS enterprise asset management
+    keywords: [ifs eam]
+  IFS ERP:
+    parent: IFS
+    description: Stories specifically about IFS ERP functionality
+    keywords: [ifs erp]
+  IFS FSM:
+    parent: IFS
+    description: Stories specifically about IFS field service management
+    keywords: [ifs fsm]
+
+  INFOR:
+    description: Infor news in general (company, strategy, results, several products)
+    keywords: [infor]
+  Infor CloudSuite:
+    parent: INFOR
+    description: Stories specifically about Infor CloudSuite industry suites
+    keywords: [cloudsuite]
+  Infor LN:
+    parent: INFOR
+    description: Stories specifically about Infor LN
+    keywords: [infor ln]
+  Infor M3:
+    parent: INFOR
+    description: Stories specifically about Infor M3
+    keywords: [infor m3]
+  Infor SyteLine:
+    parent: INFOR
+    description: Stories specifically about Infor SyteLine (CloudSuite Industrial / CSI)
+    keywords: [syteline]
+
+  MICROSOFT:
+    description: Microsoft business applications news in general (Dynamics 365, Power Platform, Copilot for business apps)
+    keywords: [microsoft, dynamics 365]
+  Dynamics 365 Business Central:
+    parent: MICROSOFT
+    description: Stories specifically about Dynamics 365 Business Central (SMB ERP)
+    keywords: [business central]
+  Dynamics 365 Finance:
+    parent: MICROSOFT
+    description: Stories specifically about Dynamics 365 Finance
+    keywords: [dynamics 365 finance, d365 finance]
+  Dynamics 365 Supply Chain Management:
+    parent: MICROSOFT
+    description: Stories specifically about Dynamics 365 Supply Chain Management
+    keywords: [dynamics 365 supply chain, d365 scm]
+
+  ORACLE:
+    description: Oracle news in general (company, strategy, results, OCI, several products)
+    keywords: [oracle]
+  JD Edwards EnterpriseOne:
+    parent: ORACLE
+    description: Stories specifically about JD Edwards EnterpriseOne
+    keywords: [jd edwards, enterpriseone]
+  NetSuite:
+    parent: ORACLE
+    description: Stories specifically about Oracle NetSuite (including SuiteWorld)
+    keywords: [netsuite, suiteworld]
+  Oracle E-Business Suite:
+    parent: ORACLE
+    description: Stories specifically about Oracle E-Business Suite (EBS)
+    keywords: [e-business suite, oracle ebs]
+  Oracle ERP Cloud:
+    parent: ORACLE
+    description: Use only if the source itself says "Oracle ERP Cloud"; otherwise prefer Oracle Fusion Cloud ERP
+    keywords: [oracle erp cloud]
+  Oracle Financials Cloud:
+    parent: ORACLE
+    description: Stories specifically about Oracle's cloud financials / finance modules
+    keywords: [financials cloud]
+  Oracle Fusion Cloud ERP:
+    parent: ORACLE
+    description: Stories specifically about Oracle Fusion Cloud ERP / Fusion Applications
+    keywords: [fusion cloud erp, oracle fusion, fusion applications]
+  Oracle SCM Cloud:
+    parent: ORACLE
+    description: Stories specifically about Oracle's cloud supply chain management
+    keywords: [scm cloud]
+
+  QAD:
+    description: QAD and its products
+    keywords: [qad]
+
+  SAGE:
+    description: Sage Group news in general (company, strategy, results, several products)
+    keywords: [sage]
+  Sage 200:
+    parent: SAGE
+    description: Stories specifically about Sage 200
+    keywords: [sage 200]
+  Sage 300:
+    parent: SAGE
+    description: Stories specifically about Sage 300
+    keywords: [sage 300]
+  Sage Intacct:
+    parent: SAGE
+    description: Stories specifically about Sage Intacct
+    keywords: [intacct]
+  Sage X3:
+    parent: SAGE
+    description: Stories specifically about Sage X3
+    keywords: [sage x3]
+
+  SAP:
+    description: SAP news in general (company, strategy, results, Joule, BTP, SuccessFactors, Ariba, user groups, several products)
+    keywords: [sap, joule, successfactors, ariba]
+  SAP Business One:
+    parent: SAP
+    description: Stories specifically about SAP Business One (SMB ERP)
+    keywords: [business one, sap b1]
+  SAP BYD:
+    parent: SAP
+    description: Stories specifically about SAP Business ByDesign
+    keywords: [bydesign]
+  SAP S/4HANA:
+    parent: SAP
+    description: Stories specifically about SAP S/4HANA, RISE with SAP or S/4HANA migrations
+    keywords: [s/4hana, s4hana, rise with sap]
+
+  SYSPRO:
+    description: Syspro ERP
+    keywords: [syspro]
+
+  UNIT4:
+    description: Unit4 ERP
+    keywords: [unit4]
+
+  VC NEWS:
+    description: Funding rounds, venture capital, private equity, investments, IPOs and acquisitions involving ERP and business software companies
+    keywords:
+      [
+        funding round,
+        raises,
+        venture capital,
+        series a,
+        series b,
+        seed round,
+        private equity,
+        acquires,
+        acquisition,
+        ipo,
+      ]
+    fallback_last: true
