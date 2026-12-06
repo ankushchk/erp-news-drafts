@@ -526,10 +526,11 @@ class WordPress:
         r.raise_for_status()
         items = self._json(r)
         if not items:
-            # A Contributor can see its own unpublished posts in edit context.
-            params.update(context="edit", author=self.user_id, status="draft,pending,future,private,trash")
+            # A Contributor can read its own drafts.
+            params.update(author=self.user_id, status="draft")
             r = self._request("GET", "/wp/v2/posts", params=params)
-            r.raise_for_status()
+            if not r.ok:
+                raise WPError(f"Could not check for existing WordPress drafts ({r.status_code}).")
             items = self._json(r)
         return items[0]["id"] if items else None
 
