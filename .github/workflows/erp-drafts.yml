@@ -2,9 +2,14 @@ name: ERP news drafts
 
 on:
   schedule:
-    - cron: "15 */3 * * *" # every 3 hours at :15 UTC. Only active once ENABLE_SCHEDULE = true
+    - cron: "15 8 * * *" # 8:15 a.m. daily. Change the last field for specific weekdays.
+      timezone: "Asia/Kolkata"
   workflow_dispatch:
     inputs:
+      check_connections:
+        description: "Check credentials and WordPress permissions only"
+        type: boolean
+        default: false
       dry_run:
         description: "Dry run (preview only - nothing is sent to WordPress)"
         type: boolean
@@ -43,12 +48,13 @@ jobs:
           WP_USER: ${{ secrets.WP_USER }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
+          CHECK_CONNECTIONS: ${{ inputs.check_connections }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
           MAX_NEW: ${{ inputs.max_new }}
         run: python erp_drafts.py
 
       - name: Remember processed articles
-        if: always()
+        if: ${{ always() && !inputs.check_connections && (github.event_name == 'schedule' || !inputs.dry_run) }}
         run: |
           git config user.name "erp-drafts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,7 +66,7 @@ jobs:
           fi
 
       - name: Upload preview
-        if: always()
+        if: ${{ always() && github.event.repository.private }}
         uses: actions/upload-artifact@v4
         with:
           name: drafts-preview
