@@ -292,11 +292,13 @@
   "erp.today/workday-plans-native-payroll-expansion-across-seven-markets": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fworkday-plans-native-payroll-expansion-across-seven-markets&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "headline": "Workday targets seven additional countries for payroll software",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "drafted",
    "title": "Workday Plans Native Payroll Expansion Across Seven Markets",
-   "updated": "2026-12-06T07:38:13+00:00",
-   "url": "https://erp.today/workday-plans-native-payroll-expansion-across-seven-markets/"
+   "updated": "2026-12-06T07:44:48+00:00",
+   "url": "https://erp.today/workday-plans-native-payroll-expansion-across-seven-markets/",
+   "wp_id": 1419
   },
   "erpnews.com/acumatica-joe-gibbs-racing-2027": {
    "source": "ERP News",
