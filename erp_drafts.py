@@ -471,7 +471,10 @@ class WordPress:
 
     def _request(self, method, route, **kw):
         url = (self.base + "/wp-json" + route) if self.pretty else (self.base + "/?rest_route=" + route)
-        return self.s.request(method, url, timeout=40, **kw)
+        response = self.s.request(method, url, timeout=40, allow_redirects=False, **kw)
+        if response.is_redirect:
+            raise WPError("WordPress redirected the API request. Set WP_URL to the site's canonical HTTPS address.")
+        return response
 
     @staticmethod
     def _json(r):
@@ -486,13 +489,14 @@ class WordPress:
         if r.status_code == 404:
             self.pretty = False
             r = self._request("GET", "/wp/v2/users/me", params={"context": "edit"})
-        if r.status_code == 403:
-            plain = self._request("GET", "/wp/v2/users/me")
-            if plain.ok:
-                r = plain
         if r.status_code == 401:
-            raise WPError("login rejected (401). Check WP_USER and WP_APP_PASSWORD. If they are "
-                          "right, your host may be stripping the login header (see Troubleshooting).")
+            try:
+                reason = r.json().get("code", "")
+            except (ValueError, AttributeError):
+                reason = ""
+            reason = reason if isinstance(reason, str) and re.fullmatch(r"[a-z0-9_]+", reason) else "no_rest_code"
+            raise WPError(f"login rejected (401, {reason}). Check Application Password availability, "
+                          "the WP_USER and WP_APP_PASSWORD secrets, and Authorization header forwarding.")
         if r.status_code == 403:
             raise WPError("access forbidden (403). A security plugin, firewall or Cloudflare is "
                           "probably blocking the request (see Troubleshooting).")
@@ -500,7 +504,9 @@ class WordPress:
             raise WPError("REST API not found (404). Check WP_URL and that no plugin disables the REST API.")
         if not r.ok:
             raise WPError(f"unexpected reply {r.status_code}: {r.text[:200]}")
-        return self._json(r)
+        me = self._json(r)
+        self.user_id = me["id"]
+        return me
 
     def categories(self):
         out, page = {}, 1
@@ -515,14 +521,16 @@ class WordPress:
 
     def find_existing(self, url):
         """Any post (draft or published) whose text contains this source link."""
-        params = {"search": url_key(url), "per_page": 5, "_fields": "id",
-                  "status": "publish,future,draft,pending,private"}
+        params = {"search": url_key(url), "per_page": 1, "_fields": "id"}
         r = self._request("GET", "/wp/v2/posts", params=params)
-        if r.status_code == 400:
-            params.pop("status")
-            r = self._request("GET", "/wp/v2/posts", params=params)
         r.raise_for_status()
         items = self._json(r)
+        if not items:
+            # A Contributor can see its own unpublished posts in edit context.
+            params.update(context="edit", author=self.user_id, status="draft,pending,future,private,trash")
+            r = self._request("GET", "/wp/v2/posts", params=params)
+            r.raise_for_status()
+            items = self._json(r)
         return items[0]["id"] if items else None
 
     def create_draft(self, title, content, excerpt, category_ids):
@@ -534,31 +542,46 @@ class WordPress:
         if r.status_code in (401, 403):
             raise WPError(f"WordPress refused to create the draft ({r.status_code}): {r.text[:200]}")
         r.raise_for_status()
-        return self._json(r)["id"]
+        post = self._json(r)
+        if post.get("status") != "draft" or post.get("author") != self.user_id:
+            raise WPError(f"WordPress returned an unexpected status or author for post {post.get('id')}. "
+                          "Inspect the post before retrying.")
+        return post["id"]
 
     def edit_link(self, post_id):
         return f"{self.base}/wp-admin/post.php?post={post_id}&action=edit"
 
 
-def connect_wordpress(cfg, dry_run):
+def connect_wordpress(cfg, dry_run, check_connections):
     url = os.environ.get("WP_URL", "").strip()
     user = os.environ.get("WP_USER", "").strip()
     password = os.environ.get("WP_APP_PASSWORD", "").strip()
     if not (url and user and password):
-        if dry_run:
+        if dry_run and not check_connections and not (url or user or password):
             log.info("WordPress secrets not set - the dry run will skip WordPress checks.")
             return None, {}
-        sys.exit("ERROR: WP_URL, WP_USER and WP_APP_PASSWORD are needed for a live run.")
+        sys.exit("ERROR: Set all three GitHub secrets: WP_URL, WP_USER and WP_APP_PASSWORD.")
+    site = urlparse(url)
+    if site.scheme != "https" or not site.hostname or site.username or site.query or site.fragment:
+        sys.exit("ERROR: WP_URL must be the canonical HTTPS site address.")
     wp = WordPress(url, user, password)
     try:
         me = wp.connect()
+        if not dry_run or check_connections:
+            roles = set(me.get("roles", []))
+            caps = me.get("capabilities") or {}
+            if (roles != {"contributor"} or not caps.get("edit_posts")
+                    or any(caps.get(capability) for capability in
+                           ("publish_posts", "edit_published_posts", "edit_others_posts"))):
+                raise WPError("Use a dedicated WordPress Contributor that can edit its own drafts "
+                              "and cannot publish or edit published posts or other authors' posts.")
         wp_cats = wp.categories()
+        if check_connections:
+            wp.find_existing("https://erp-drafts-connection-check.invalid/")
     except (WPError, requests.RequestException) as exc:
         sys.exit(f"ERROR: could not connect to WordPress: {exc}")
     roles = me.get("roles", [])
     log.info("Connected to WordPress as '%s' (role: %s)", me.get("name"), ", ".join(roles) or "unknown")
-    if any(r in roles for r in ("administrator", "editor")):
-        log.info("Tip: a Contributor account is safer - it cannot publish anything, even by mistake.")
     missing = [n for n in cfg["categories"] if n.lower() not in wp_cats]
     if missing:
         log.warning("WARNING: these categories are not on your site: %s. Create them in "
@@ -673,7 +696,7 @@ def write_step_summary(results, dry_run, fatal):
             t = f"[{t}]({e['edit']})" if e["edit"] else t
             lines.append(f"| {t} | {', '.join(e['categories']) or '-'} | [{e['source']}]({e['url']}) |")
         if dry_run:
-            lines += ["", "Download **drafts-preview** at the bottom of this page to read the full text."]
+            lines += ["", "Private repositories also provide a **drafts-preview** download."]
     else:
         lines.append("No new articles this time.")
     with open(path, "a", encoding="utf-8") as f:
@@ -686,6 +709,7 @@ def main():
     cfg = load_config()
     settings = cfg["settings"]
     dry_run = env_flag("DRY_RUN", True)  # safe default
+    check_connections = env_flag("CHECK_CONNECTIONS", False)
     try:
         max_new = int(os.environ.get("MAX_NEW") or settings.get("max_new_per_run", 6))
     except ValueError:
@@ -699,12 +723,25 @@ def main():
     api_key = os.environ.get("OPENAI_API_KEY", "").strip()
     if not api_key:
         sys.exit("ERROR: the OPENAI_API_KEY secret is missing.")
-    wp, wp_cats = connect_wordpress(cfg, dry_run)
+    wp, wp_cats = connect_wordpress(cfg, dry_run, check_connections)
+    ai = openai.OpenAI(api_key=api_key, max_retries=3, timeout=120)
+    if check_connections:
+        try:
+            ai.models.retrieve(model)
+        except openai.APIError as exc:
+            sys.exit(f"ERROR: OpenAI model check failed: {short_err(exc)}")
+        message = "WordPress Contributor login, post reads, categories and OpenAI model access verified."
+        log.info(message)
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a", encoding="utf-8") as f:
+                f.write(f"## Connection check\n\n{message}\n")
+        return
 
     state = load_state()
     ctx = {"cfg": cfg, "settings": settings, "state": state, "persist": not dry_run,
            "dry_run": dry_run, "wp": wp, "wp_cats": wp_cats, "model": model,
-           "ai": openai.OpenAI(api_key=api_key, max_retries=3, timeout=120),
+           "ai": ai,
            "max_age": dt.timedelta(days=float(settings.get("max_age_days", 3))),
            "delay": float(settings.get("request_delay_seconds", 2)),
            "sources": {s["name"]: s for s in cfg["sources"]}}
