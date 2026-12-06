@@ -119,9 +119,6 @@ def round_robin(lists):
 
 
 # ---------------------------------------------------------------- config & memory
-# Only major developments can fill the last two slots.
-DAILY_DRAFT_TARGET = 4
-DAILY_DRAFT_MAXIMUM = 6
 PRIORITY_CATEGORIES = ("SAP", "IFS", "MICROSOFT", "AI")
 
 
@@ -614,15 +611,13 @@ def editorial_rank(candidate, categories_cfg):
     return len(PRIORITY_CATEGORIES)
 
 
-def within_editorial_mix(category, value, drafted):
-    """Count a story once, under its primary vendor or standalone topic."""
-    major = value == "major"
-    if len(drafted) >= DAILY_DRAFT_TARGET and not major:
-        return False
-    if category in PRIORITY_CATEGORIES:
-        return category not in drafted
-    other_count = sum(item not in PRIORITY_CATEGORIES for item in drafted)
-    return category not in drafted and (other_count == 0 or (major and other_count == 1))
+def primary_category(categories, categories_cfg):
+    """Use the lead topic's product category when it is more specific."""
+    if not categories:
+        return None
+    lead = categories[0]
+    return next((name for name in categories[1:]
+                 if categories_cfg[name].get("parent") == lead), lead)
 
 
 # ---------------------------------------------------------------- one article
@@ -666,15 +661,19 @@ def process_article(cand, key, ctx):
         return mark(state, key, cand, "not_relevant", persist)
 
     categories, guessed = resolve_categories(data, cand, source_text, ctx["cfg"]["categories"])
-    primary = categories[0] if categories else None
     editorial_value = data.get("editorial_value")
     if editorial_value == "skip":
         log.info("  skipped: no substantive development for ERP News readers")
         return mark(state, key, cand, "not_relevant", persist)
     if editorial_value not in ("major", "standard"):
         raise ValueError("The model did not return a valid editorial_value.")
-    if not within_editorial_mix(primary, editorial_value, ctx["drafted_categories"]):
-        log.info("  deferred: today's editorial mix is full for this story")
+    if "AI" in categories and categories[0] != "AI":
+        categories.remove("AI")
+    if ctx["wp"]:
+        categories = [category for category in categories if category.lower() in ctx["wp_cats"]]
+    primary = primary_category(categories, ctx["cfg"]["categories"])
+    if primary in ctx["drafted_categories"]:
+        log.info("  deferred: %s already has a draft in this run", primary or "uncategorized")
         return None
     flags = []
     if reused:
@@ -728,7 +727,7 @@ def write_preview(results, dry_run):
         f.write(page)
 
 
-def write_step_summary(results, dry_run, fatal):
+def write_step_summary(results, dry_run, fatal, categories):
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
         return
@@ -745,6 +744,12 @@ def write_step_summary(results, dry_run, fatal):
             lines += ["", "Private repositories also provide a **drafts-preview** download."]
     else:
         lines.append("No new articles this time.")
+    covered = {category for entry in results for category in entry["categories"]}
+    missing = [category for category in categories if category not in covered]
+    lines += ["", f"**Coverage:** {len(results)} {'previewed' if dry_run else 'created'} across "
+              f"{len(covered)} of {len(categories)} configured categories."]
+    if missing:
+        lines += ["", "**Categories without a draft in this run:** " + ", ".join(missing)]
     with open(path, "a", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
@@ -757,10 +762,11 @@ def main():
     dry_run = env_flag("DRY_RUN", True)  # safe default
     check_connections = env_flag("CHECK_CONNECTIONS", False)
     try:
-        max_new = int(os.environ.get("MAX_NEW") or settings.get("max_new_per_run", 6))
+        max_new = int(os.environ.get("MAX_NEW") or len(cfg["categories"]))
     except ValueError:
-        max_new = int(settings.get("max_new_per_run", 6))
-    max_new = min(max_new, DAILY_DRAFT_MAXIMUM)
+        sys.exit("ERROR: MAX_NEW must be a positive integer.")
+    if max_new < 1:
+        sys.exit("ERROR: MAX_NEW must be a positive integer.")
     model = os.environ.get("OPENAI_MODEL") or settings.get("model", "gpt-6.1-terra")
 
     log.info("ERP news drafts | %s | model %s | up to %d new | %s UTC",
@@ -788,7 +794,7 @@ def main():
     state = load_state()
     ctx = {"cfg": cfg, "settings": settings, "state": state, "persist": not dry_run,
            "dry_run": dry_run, "wp": wp, "wp_cats": wp_cats, "model": model,
-           "ai": ai, "drafted_categories": [],
+           "ai": ai, "drafted_categories": set(),
            "max_age": dt.timedelta(days=float(settings.get("max_age_days", 3))),
            "delay": float(settings.get("request_delay_seconds", 2)),
            "sources": {s["name"]: s for s in cfg["sources"]}}
@@ -797,12 +803,16 @@ def main():
     queue = round_robin([get_candidates(src) for src in cfg["sources"]])
     queue.sort(key=lambda candidate: editorial_rank(candidate, cfg["categories"]))
 
+    covered_sources = {url_key(url) for url in settings.get("already_covered_sources", [])}
     results, fatal = [], None
     for cand in queue:
         if len(results) >= max_new:
             log.info("\nReached this run's limit of %d; the rest will be picked up next run.", max_new)
             break
         key = url_key(cand["url"])
+        if key in covered_sources:
+            log.info("  skipped: this source is already covered by an editorial draft (%s)", cand["url"])
+            continue
         if state["items"].get(key, {}).get("status") in FINAL_STATUSES:
             continue
         if cand["published"] and now_utc() - cand["published"] > ctx["max_age"]:
@@ -827,13 +837,14 @@ def main():
             entry = None
         if entry:
             results.append(entry)
-            ctx["drafted_categories"].append(entry["primary_category"])
+            ctx["drafted_categories"].update(entry["categories"])
+            ctx["drafted_categories"].add(entry["primary_category"])
 
     if fatal:
         log.error("\nSTOPPED: %s", fatal)
     log.info("\nDone: %d %s.", len(results), "previewed" if dry_run else "drafts created")
     write_preview(results, dry_run)
-    write_step_summary(results, dry_run, fatal)
+    write_step_summary(results, dry_run, fatal, cfg["categories"])
     if fatal:
         sys.exit(1)
 
