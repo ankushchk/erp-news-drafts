@@ -527,11 +527,11 @@ class WordPress:
         items = self._json(r)
         if not items:
             # A Contributor can read its own drafts.
-            params.update(author=self.user_id, status="draft")
+            params.update(context="edit", status="draft", per_page=100, _fields="id,author")
             r = self._request("GET", "/wp/v2/posts", params=params)
             if not r.ok:
                 raise WPError(f"Could not check for existing WordPress drafts ({r.status_code}).")
-            items = self._json(r)
+            items = [post for post in self._json(r) if post.get("author") == self.user_id]
         return items[0]["id"] if items else None
 
     def create_draft(self, title, content, excerpt, category_ids):
