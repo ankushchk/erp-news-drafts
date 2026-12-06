@@ -1,12 +1,14 @@
 # ERP news drafts - settings file
 
 settings:
-  max_new_per_run: 6
   max_age_days: 3
   summary_words: "150-250"
   model: gpt-6-luna
   request_delay_seconds: 2
   skip_undated: true
+  already_covered_sources:
+    # Manually drafted in WordPress as post 1416.
+    - https://erp.today/unit4-links-cfo-ai-planning-to-workforce-data/
 
 sources:
   - name: ERP Today
