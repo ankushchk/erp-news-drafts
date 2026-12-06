@@ -247,20 +247,24 @@
   "erp.today/qad-links-planning-accuracy-to-shop-floor-data": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fqad-links-planning-accuracy-to-shop-floor-data&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "headline": "[CHECK WORDING] QAD advocates feeding factory performance data into supply plans",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "drafted",
    "title": "QAD Links Planning Accuracy to Shop Floor Data",
-   "updated": "2026-12-06T07:38:52+00:00",
-   "url": "https://erp.today/qad-links-planning-accuracy-to-shop-floor-data/"
+   "updated": "2026-12-06T12:07:27+00:00",
+   "url": "https://erp.today/qad-links-planning-accuracy-to-shop-floor-data/",
+   "wp_id": 1425
   },
   "erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fsage-plans-embedded-payroll-for-banks-and-software-providers&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctras",
+   "headline": "Sage targets small-business platforms with planned payroll service",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "drafted",
    "title": "Sage Plans Embedded Payroll for Banks and Software Providers",
-   "updated": "2026-12-06T07:38:43+00:00",
-   "url": "https://erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers/"
+   "updated": "2026-12-06T12:07:14+00:00",
+   "url": "https://erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers/",
+   "wp_id": 1424
   },
   "erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions": {
    "attempts": 1,
@@ -274,11 +278,13 @@
   "erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fsyspro-urges-manufacturers-to-ready-data-for-eu-product-passports&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2",
+   "headline": "Syspro outlines traceability tools ahead of EU battery passport rules",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "drafted",
    "title": "Syspro Urges Manufacturers to Ready Data for EU Product Passports",
-   "updated": "2026-12-06T07:38:32+00:00",
-   "url": "https://erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports/"
+   "updated": "2026-12-06T12:07:05+00:00",
+   "url": "https://erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports/",
+   "wp_id": 1423
   },
   "erp.today/unit4-links-cfo-ai-planning-to-workforce-data": {
    "attempts": 1,
@@ -317,11 +323,13 @@
   "erpnews.com/ikea-made4net-store-fulfillment": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Fikea-made4net-store-fulfillment&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "headline": "[CHECK CATEGORY] Ingka says Made4net system is active at 25 IKEA locations",
    "source": "ERP News",
-   "status": "retry",
+   "status": "drafted",
    "title": "25 IKEA Stores in 10 Countries Use Made4net to Replenish Stock and Fill Orders",
-   "updated": "2026-12-06T07:38:17+00:00",
-   "url": "https://erpnews.com/ikea-made4net-store-fulfillment/"
+   "updated": "2026-12-06T12:06:56+00:00",
+   "url": "https://erpnews.com/ikea-made4net-store-fulfillment/",
+   "wp_id": 1422
   },
   "erpnews.com/klipboard-erp-one-ai-agents": {
    "source": "ERP News",
@@ -333,20 +341,24 @@
   "erpnews.com/rk-rose-krieger-solidworks-sap-cloud-erp": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Frk-rose-krieger-solidworks-sap-cloud-erp&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "headline": "[CHECK WORDING] RK Rose+Krieger Links CAD Product Data With Its SAP Cloud ERP Project",
    "source": "ERP News",
-   "status": "retry",
+   "status": "drafted",
    "title": "RK Rose+Krieger Connects SOLIDWORKS Design Changes to Production and Purchasing With SAP Cloud ERP",
-   "updated": "2026-12-06T07:38:26+00:00",
-   "url": "https://erpnews.com/rk-rose-krieger-solidworks-sap-cloud-erp/"
+   "updated": "2026-12-06T12:05:44+00:00",
+   "url": "https://erpnews.com/rk-rose-krieger-solidworks-sap-cloud-erp/",
+   "wp_id": 1420
   },
   "erpnews.com/salesforce-ai-agent-pricing": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Fsalesforce-ai-agent-pricing&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "headline": "[CHECK WORDING] Salesforce details usage fees and monthly allowances for AI agents",
    "source": "ERP News",
-   "status": "retry",
+   "status": "drafted",
    "title": "Salesforce Sets Two Pricing Tiers for Enterprise AI Agents",
-   "updated": "2026-12-06T07:38:46+00:00",
-   "url": "https://erpnews.com/salesforce-ai-agent-pricing/"
+   "updated": "2026-12-06T12:06:31+00:00",
+   "url": "https://erpnews.com/salesforce-ai-agent-pricing/",
+   "wp_id": 1421
   },
   "erpnews.com/sap-ai-agents-japan": {
    "source": "ERP News",
