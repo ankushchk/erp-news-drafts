@@ -119,6 +119,12 @@ def round_robin(lists):
 
 
 # ---------------------------------------------------------------- config & memory
+# Only major developments can fill the last two slots.
+DAILY_DRAFT_TARGET = 4
+DAILY_DRAFT_MAXIMUM = 6
+PRIORITY_CATEGORIES = ("SAP", "IFS", "MICROSOFT", "AI")
+
+
 def load_config():
     try:
         with open(CONFIG_PATH, encoding="utf-8") as f:
@@ -362,8 +368,13 @@ Return a JSON object with these keys:
 - "headline": a new factual headline in your own words, at most 90 characters. Do not reuse the original headline's wording.
 - "paragraphs": a list of 2 to 4 short paragraphs, {words} words in total. If the source is thin, write a shorter brief instead of padding.
 - "excerpt": one sentence summarising the story, at most 160 characters.
-- "categories": 1 or 2 names from the list, most relevant first. Prefer a vendor category when a listed vendor is central to the story. Use "AI" first only when no listed vendor is central; add it second when AI is the heart of a vendor story. If nothing fits well, still pick the closest.
+- "categories": 1 or 2 names from the list, most relevant first. Prefer a vendor category when a listed vendor is central to the story. Use "AI" for standalone enterprise AI stories. For a vendor product update, use the vendor or product category even if it uses AI. If nothing fits well, still pick the closest.
 - "category_confidence": "high", "medium" or "low".
+- "editorial_value": "major" for unusually consequential releases, implementations, migrations,
+  compliance or cost changes, or enterprise AI advances with a documented business effect.
+  Use "standard" for other concrete, useful news in those areas, including credible customer
+  wins. Use "skip" for general tech news with no business software or enterprise AI angle,
+  promotion with no substantive change, or thin coverage without a verifiable development.
 - "erp_relevant": true if the story is about ERP or business software, its vendors, customers, partners or market; false for general IT, consumer or security news with no business-software angle.
 {retry_note}
 SOURCE ARTICLE (reference only - do not copy its wording):
@@ -590,6 +601,30 @@ def connect_wordpress(cfg, dry_run, check_connections):
     return wp, wp_cats
 
 
+# ---------------------------------------------------------------- editorial selection
+def editorial_rank(candidate, categories_cfg):
+    headline = candidate["title"].lower()
+    for rank, category in enumerate(PRIORITY_CATEGORIES):
+        keywords = (keyword for name, config in categories_cfg.items()
+                    if name == category or config.get("parent") == category
+                    for keyword in config.get("keywords", []))
+        if any(re.search(r"(?<![a-z0-9])" + re.escape(keyword.lower()) + r"(?![a-z0-9])",
+                         headline) for keyword in keywords):
+            return rank
+    return len(PRIORITY_CATEGORIES)
+
+
+def within_editorial_mix(category, value, drafted):
+    """Count a story once, under its primary vendor or standalone topic."""
+    major = value == "major"
+    if len(drafted) >= DAILY_DRAFT_TARGET and not major:
+        return False
+    if category in PRIORITY_CATEGORIES:
+        return category not in drafted
+    other_count = sum(item not in PRIORITY_CATEGORIES for item in drafted)
+    return category not in drafted and (other_count == 0 or (major and other_count == 1))
+
+
 # ---------------------------------------------------------------- one article
 def process_article(cand, key, ctx):
     state, persist = ctx["state"], ctx["persist"]
@@ -631,6 +666,16 @@ def process_article(cand, key, ctx):
         return mark(state, key, cand, "not_relevant", persist)
 
     categories, guessed = resolve_categories(data, cand, source_text, ctx["cfg"]["categories"])
+    primary = categories[0] if categories else None
+    editorial_value = data.get("editorial_value")
+    if editorial_value == "skip":
+        log.info("  skipped: no substantive development for ERP News readers")
+        return mark(state, key, cand, "not_relevant", persist)
+    if editorial_value not in ("major", "standard"):
+        raise ValueError("The model did not return a valid editorial_value.")
+    if not within_editorial_mix(primary, editorial_value, ctx["drafted_categories"]):
+        log.info("  deferred: today's editorial mix is full for this story")
+        return None
     flags = []
     if reused:
         flags.append("CHECK WORDING")
@@ -648,7 +693,7 @@ def process_article(cand, key, ctx):
         log.info("  note: still shares wording with the source: %s", "; ".join(reused[:3]))
 
     entry = {"title": title, "categories": categories, "excerpt": excerpt, "content": content,
-             "source": cand["source"], "url": cand["url"], "edit": ""}
+             "source": cand["source"], "url": cand["url"], "edit": "", "primary_category": primary}
     if ctx["dry_run"]:
         mark(state, key, cand, "drafted", persist)  # in memory only: dry runs never save
         log.info("  (dry run - not sent to WordPress)")
@@ -715,6 +760,7 @@ def main():
         max_new = int(os.environ.get("MAX_NEW") or settings.get("max_new_per_run", 6))
     except ValueError:
         max_new = int(settings.get("max_new_per_run", 6))
+    max_new = min(max_new, DAILY_DRAFT_MAXIMUM)
     model = os.environ.get("OPENAI_MODEL") or settings.get("model", "gpt-6.1-terra")
 
     log.info("ERP news drafts | %s | model %s | up to %d new | %s UTC",
@@ -742,13 +788,14 @@ def main():
     state = load_state()
     ctx = {"cfg": cfg, "settings": settings, "state": state, "persist": not dry_run,
            "dry_run": dry_run, "wp": wp, "wp_cats": wp_cats, "model": model,
-           "ai": ai,
+           "ai": ai, "drafted_categories": [],
            "max_age": dt.timedelta(days=float(settings.get("max_age_days", 3))),
            "delay": float(settings.get("request_delay_seconds", 2)),
            "sources": {s["name"]: s for s in cfg["sources"]}}
 
     log.info("\nLooking for articles...")
     queue = round_robin([get_candidates(src) for src in cfg["sources"]])
+    queue.sort(key=lambda candidate: editorial_rank(candidate, cfg["categories"]))
 
     results, fatal = [], None
     for cand in queue:
@@ -780,6 +827,7 @@ def main():
             entry = None
         if entry:
             results.append(entry)
+            ctx["drafted_categories"].append(entry["primary_category"])
 
     if fatal:
         log.error("\nSTOPPED: %s", fatal)
