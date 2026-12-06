@@ -1,1 +1,380 @@
-{ "items": {} }
+{
+ "items": {
+  "computerweekly.com/blog/data-matters/how-ai-is-changing-the-way-enterprises-get-work-done": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "How AI is changing the way enterprises get work done",
+   "updated": "2026-12-06T07:39:45+00:00",
+   "url": "https://www.computerweekly.com/blog/Data-Matters/How-AI-is-changing-the-way-enterprises-get-work-done"
+  },
+  "computerweekly.com/feature/interview-jakob-freund-the-quiet-founder-behind-software-that-banks-run-on": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Interview: Jakob Freund, the quiet founder behind software that banks run on",
+   "updated": "2026-12-06T07:39:43+00:00",
+   "url": "https://www.computerweekly.com/feature/Interview-Jakob-Freund-the-quiet-founder-behind-software-that-banks-run-on"
+  },
+  "computerweekly.com/feature/post-office-horizon-scandal-explained-everything-you-need-to-know": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Post Office Scandal",
+   "updated": "2026-12-06T07:38:19+00:00",
+   "url": "https://www.computerweekly.com/feature/Post-Office-Horizon-scandal-explained-everything-you-need-to-know"
+  },
+  "computerweekly.com/feature/process-mining-making-sense-of-your-business-processes": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Process mining: Making sense of your business processes",
+   "updated": "2026-12-06T07:39:18+00:00",
+   "url": "https://www.computerweekly.com/feature/Process-mining-Making-sense-of-your-business-processes"
+  },
+  "computerweekly.com/feature/undercover-agent-can-process-mining-police-ai-automation": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Undercover agent: Can process mining police AI automation?",
+   "updated": "2026-12-06T07:39:47+00:00",
+   "url": "https://www.computerweekly.com/feature/Undercover-agent-Can-process-mining-police-AI-automation"
+  },
+  "computerweekly.com/feature/will-artificial-intelligence-spell-the-end-for-saas": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Will artificial intelligence spell the end for SaaS?",
+   "updated": "2026-12-06T07:39:28+00:00",
+   "url": "https://www.computerweekly.com/feature/Will-artificial-intelligence-spell-the-end-for-SaaS"
+  },
+  "computerweekly.com/feature/workday-rising-humans-and-ai-must-labour-cheek-by-jowl": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Workday Rising: Humans and AI must labour cheek by jowl",
+   "updated": "2026-12-06T07:39:26+00:00",
+   "url": "https://www.computerweekly.com/feature/Workday-Rising-Humans-and-AI-must-labour-cheek-by-jowl"
+  },
+  "computerweekly.com/feature/zeiss-brings-data-under-new-lens": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Zeiss brings data under new lens",
+   "updated": "2026-12-06T07:39:49+00:00",
+   "url": "https://www.computerweekly.com/feature/Zeiss-brings-data-under-new-lens"
+  },
+  "computerweekly.com/news/366651372/dreamforce-2026-a-question-of-trust": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Dreamforce 2026: A question of trust",
+   "updated": "2026-12-06T07:40:02+00:00",
+   "url": "https://www.computerweekly.com/news/366651372/Dreamforce-2026-a-question-of-trust"
+  },
+  "computerweekly.com/news/366651803/defence-tops-public-sector-ai-spend-as-palantir-takes-553m": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Defence tops public sector AI spend as Palantir takes £553m",
+   "updated": "2026-12-06T07:39:51+00:00",
+   "url": "https://www.computerweekly.com/news/366651803/Defence-tops-public-sector-AI-spend-as-Palantir-takes-553m"
+  },
+  "computerweekly.com/news/366651837/public-sector-risk-and-double-standards-over-occupied-palestine": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Public sector risk and double standards over occupied Palestine",
+   "updated": "2026-12-06T07:39:53+00:00",
+   "url": "https://www.computerweekly.com/news/366651837/Public-sector-risk-and-double-standards-over-occupied-Palestine"
+  },
+  "computerweekly.com/news/366651910/interview-iqt-the-organisation-with-roots-in-the-cia": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Interview: IQT, the organisation with roots in the CIA",
+   "updated": "2026-12-06T07:39:41+00:00",
+   "url": "https://www.computerweekly.com/news/366651910/Interview-IQT-the-organisation-with-roots-in-the-CIA"
+  },
+  "computerweekly.com/news/366652013/atlassian-team-26-europe-move-to-ai-as-team-sport-with-multi-player-agentic-system": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Atlassian Team ’26 Europe: move to AI as team sport with ‘multi-player’ agentic system",
+   "updated": "2026-12-06T07:39:56+00:00",
+   "url": "https://www.computerweekly.com/news/366652013/Atlassian-Team-26-Europe-move-to-AI-as-team-sport-with-multi-player-agentic-system"
+  },
+  "computerweekly.com/news/366652506/five-resellers-won-one-in-seven-uk-public-sector-it-deals-in-2025-26": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Five resellers won one in seven UK public sector IT deals in 2025-26",
+   "updated": "2026-12-06T07:38:29+00:00",
+   "url": "https://www.computerweekly.com/news/366652506/Five-resellers-won-one-in-seven-UK-public-sector-IT-deals-in-2025-26"
+  },
+  "computerweekly.com/news/366652560/suiteworld-2026-the-end-of-erp-as-we-know-it-says-netsuite-executive": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "SuiteWorld 2026: The end of ERP as we know it, says NetSuite executive",
+   "updated": "2026-12-06T07:39:37+00:00",
+   "url": "https://www.computerweekly.com/news/366652560/SuiteWorld-2026-The-end-of-ERP-as-we-know-it-says-NetSuite-executive"
+  },
+  "computerweekly.com/news/366652561/ai-world-oracle-sets-agents-loose-on-fusion-cloud-apps": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "AI World: Oracle sets agents loose on Fusion Cloud apps",
+   "updated": "2026-12-06T07:39:35+00:00",
+   "url": "https://www.computerweekly.com/news/366652561/AI-World-Oracle-sets-agents-loose-on-Fusion-Cloud-apps"
+  },
+  "computerweekly.com/news/366652755/pronto-software-maps-out-ai-agent-plans-as-it-turns-50": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Pronto Software maps out AI agent plans as it turns 50",
+   "updated": "2026-12-06T07:39:39+00:00",
+   "url": "https://www.computerweekly.com/news/366652755/Pronto-Software-maps-out-AI-agent-plans-as-it-turns-50"
+  },
+  "computerweekly.com/news/366652852/teched-2026-sap-fronts-tabular-data-model-in-space-as-it-bids-to-make-autonomous-enterprise-real": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "TechEd 2026: SAP fronts tabular data model in space as it bids to make autonomous enterprise real",
+   "updated": "2026-12-06T07:39:33+00:00",
+   "url": "https://www.computerweekly.com/news/366652852/TechEd-2026-SAP-fronts-tabular-data-model-in-space-as-it-bids-to-make-autonomous-enterprise-real"
+  },
+  "computerweekly.com/news/366653072/tencent-plugs-workbuddy-into-enterprise-systems": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Tencent plugs WorkBuddy into enterprise systems",
+   "updated": "2026-12-06T07:39:30+00:00",
+   "url": "https://www.computerweekly.com/news/366653072/Tencent-plugs-WorkBuddy-into-enterprise-systems"
+  },
+  "computerweekly.com/news/366653394/recognising-a-world-first-leo-celebrates-75-years-of-business-computing": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Recognising a world first: LEO celebrates 75 years of business computing",
+   "updated": "2026-12-06T07:39:24+00:00",
+   "url": "https://www.computerweekly.com/news/366653394/Recognising-a-world-first-LEO-celebrates-75-years-of-business-computing"
+  },
+  "computerweekly.com/news/366653692/interview-stephen-cope-cio-astrak": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Interview: Stephen Cope, CIO, Astrak",
+   "updated": "2026-12-06T07:39:20+00:00",
+   "url": "https://www.computerweekly.com/news/366653692/Interview-Stephen-Cope-CIO-Astrak"
+  },
+  "computerweekly.com/news/366654613/fujitsu-bags-government-emergency-services-contract-as-pre-scandal-report-deals-pile-up": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Fujitsu bags government emergency services contract as pre-scandal report deals pile up",
+   "updated": "2026-12-06T07:39:22+00:00",
+   "url": "https://www.computerweekly.com/news/366654613/Fujitsu-bags-government-emergency-services-contract-as-pre-scandal-report-deals-pile-up"
+  },
+  "computerweekly.com/news/366654896/workday-rising-emea-autopiloting-key-to-ai-led-business-transformation": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Workday Rising EMEA: Autopiloting key to AI-led business transformation",
+   "updated": "2026-12-06T07:39:12+00:00",
+   "url": "https://www.computerweekly.com/news/366654896/Workday-Rising-EMEA-Autopiloting-key-to-AI-led-business-transformation"
+  },
+  "computerweekly.com/news/366655423/cloudera-identifies-middle-east-as-key-growth-market-as-demand-for-hybrid-ai-accelerates": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Cloudera identifies Middle East as key growth market as demand for hybrid AI accelerates",
+   "updated": "2026-12-06T07:39:06+00:00",
+   "url": "https://www.computerweekly.com/news/366655423/Cloudera-identifies-Middle-East-as-key-growth-market-as-demand-for-hybrid-AI-accelerates"
+  },
+  "computerweekly.com/news/366655424/uk-and-irish-sap-users-still-struggling-to-get-off-ecc": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "UK and Irish SAP users still struggling to get off ECC",
+   "updated": "2026-12-06T07:38:54+00:00",
+   "url": "https://www.computerweekly.com/news/366655424/UK-and-Irish-SAP-users-still-struggling-to-get-off-ECC"
+  },
+  "computerweekly.com/news/366655547/asda-sap-project-when-no-go-is-the-right-call": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Asda SAP project: When ‘no go’ is the right call",
+   "updated": "2026-12-06T07:38:48+00:00",
+   "url": "https://www.computerweekly.com/news/366655547/Asda-SAP-project-When-no-go-is-the-right-call"
+  },
+  "computerweekly.com/opinion/efficient-chips-cannot-save-inefficient-software": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Efficient chips cannot save inefficient software",
+   "updated": "2026-12-06T07:38:39+00:00",
+   "url": "https://www.computerweekly.com/opinion/Efficient-chips-cannot-save-inefficient-software"
+  },
+  "computerweekly.com/opinion/green-it-taking-responsibility-for-softwares-physical-footprint": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Green IT: Taking responsibility for software’s physical footprint",
+   "updated": "2026-12-06T07:39:58+00:00",
+   "url": "https://www.computerweekly.com/opinion/Green-IT-Taking-responsibility-for-softwares-physical-footprint"
+  },
+  "computerweekly.com/opinion/how-uk-councils-can-fix-data-governance-without-a-big-bang": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "How UK councils can fix data governance without a ‘big bang’",
+   "updated": "2026-12-06T07:39:00+00:00",
+   "url": "https://www.computerweekly.com/opinion/How-UK-councils-can-fix-data-governance-without-a-big-bang"
+  },
+  "computerweekly.com/opinion/software-architecture-as-the-first-line-of-climate-defence": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Software architecture as the first line of climate defence",
+   "updated": "2026-12-06T07:40:00+00:00",
+   "url": "https://www.computerweekly.com/opinion/Software-architecture-as-the-first-line-of-climate-defence"
+  },
+  "erp.today/after-saps-github-incident-security-experts-outline-practical-steps-customers-can-take": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fafter-saps-github-incident-security-experts-outline-practical-steps-customers-can-take&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "After SAP’s GitHub Incident, Security Experts Outline Practical Steps Customers Can Take",
+   "updated": "2026-12-06T07:39:04+00:00",
+   "url": "https://erp.today/after-saps-github-incident-security-experts-outline-practical-steps-customers-can-take/"
+  },
+  "erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Ffinance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cp",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "Finance Leaders Report Cash Visibility Gaps, Priority Commerce Study Finds",
+   "updated": "2026-12-06T07:39:16+00:00",
+   "url": "https://erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds/"
+  },
+  "erp.today/netsuite-extends-ai-connector-service-in-november-release": {
+   "source": "ERP Today",
+   "status": "too_old",
+   "title": "NetSuite Extends AI Connector Service in November Release",
+   "updated": "2026-12-06T07:39:18+00:00",
+   "url": "https://erp.today/netsuite-extends-ai-connector-service-in-november-release/"
+  },
+  "erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fnsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "NSA Urges Faster Switch to Quantum-Resistant Cryptography After AI Findings",
+   "updated": "2026-12-06T07:39:10+00:00",
+   "url": "https://erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings/"
+  },
+  "erp.today/qad-links-planning-accuracy-to-shop-floor-data": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fqad-links-planning-accuracy-to-shop-floor-data&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "QAD Links Planning Accuracy to Shop Floor Data",
+   "updated": "2026-12-06T07:38:52+00:00",
+   "url": "https://erp.today/qad-links-planning-accuracy-to-shop-floor-data/"
+  },
+  "erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fsage-plans-embedded-payroll-for-banks-and-software-providers&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctras",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "Sage Plans Embedded Payroll for Banks and Software Providers",
+   "updated": "2026-12-06T07:38:43+00:00",
+   "url": "https://erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers/"
+  },
+  "erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fsap-reportedly-preparing-to-cut-at-least-10000-positions&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "SAP Reportedly Preparing to Cut at Least 10,000 Positions",
+   "updated": "2026-12-06T07:38:57+00:00",
+   "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/"
+  },
+  "erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fsyspro-urges-manufacturers-to-ready-data-for-eu-product-passports&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "Syspro Urges Manufacturers to Ready Data for EU Product Passports",
+   "updated": "2026-12-06T07:38:32+00:00",
+   "url": "https://erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports/"
+  },
+  "erp.today/unit4-links-cfo-ai-planning-to-workforce-data": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Funit4-links-cfo-ai-planning-to-workforce-data&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "Unit4 Links CFO AI Planning to Workforce Data",
+   "updated": "2026-12-06T07:38:23+00:00",
+   "url": "https://erp.today/unit4-links-cfo-ai-planning-to-workforce-data/"
+  },
+  "erp.today/workday-plans-native-payroll-expansion-across-seven-markets": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fworkday-plans-native-payroll-expansion-across-seven-markets&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "Workday Plans Native Payroll Expansion Across Seven Markets",
+   "updated": "2026-12-06T07:38:13+00:00",
+   "url": "https://erp.today/workday-plans-native-payroll-expansion-across-seven-markets/"
+  },
+  "erpnews.com/acumatica-joe-gibbs-racing-2027": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "Acumatica Returns to Joe Gibbs Racing to Back Bell and Hamlin in 2027",
+   "updated": "2026-12-06T07:39:16+00:00",
+   "url": "https://erpnews.com/acumatica-joe-gibbs-racing-2027/"
+  },
+  "erpnews.com/california-saas-tax-avalara-survey": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "Only 27% of Respondents in Avalara Survey Say Their Tax Engines Are Ready for California’s SaaS Tax",
+   "updated": "2026-12-06T07:38:52+00:00",
+   "url": "https://erpnews.com/california-saas-tax-avalara-survey/"
+  },
+  "erpnews.com/ikea-made4net-store-fulfillment": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Fikea-made4net-store-fulfillment&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP News",
+   "status": "retry",
+   "title": "25 IKEA Stores in 10 Countries Use Made4net to Replenish Stock and Fill Orders",
+   "updated": "2026-12-06T07:38:17+00:00",
+   "url": "https://erpnews.com/ikea-made4net-store-fulfillment/"
+  },
+  "erpnews.com/klipboard-erp-one-ai-agents": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "Klipboard Updates ERP One With AI Agents for Stock Checks and Purchase Orders",
+   "updated": "2026-12-06T07:38:57+00:00",
+   "url": "https://erpnews.com/klipboard-erp-one-ai-agents/"
+  },
+  "erpnews.com/rk-rose-krieger-solidworks-sap-cloud-erp": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Frk-rose-krieger-solidworks-sap-cloud-erp&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP News",
+   "status": "retry",
+   "title": "RK Rose+Krieger Connects SOLIDWORKS Design Changes to Production and Purchasing With SAP Cloud ERP",
+   "updated": "2026-12-06T07:38:26+00:00",
+   "url": "https://erpnews.com/rk-rose-krieger-solidworks-sap-cloud-erp/"
+  },
+  "erpnews.com/salesforce-ai-agent-pricing": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Fsalesforce-ai-agent-pricing&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP News",
+   "status": "retry",
+   "title": "Salesforce Sets Two Pricing Tiers for Enterprise AI Agents",
+   "updated": "2026-12-06T07:38:46+00:00",
+   "url": "https://erpnews.com/salesforce-ai-agent-pricing/"
+  },
+  "erpnews.com/sap-ai-agents-japan": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "SAP Begins AI Agent Rollout in Japan, Shows How Finance Teams Can Control S/4HANA Clearing",
+   "updated": "2026-12-06T07:39:18+00:00",
+   "url": "https://erpnews.com/sap-ai-agents-japan/"
+  },
+  "erpnews.com/sap-ecc-extended-maintenance-cost-2028": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "SAP CFO Estimates Extended ECC Maintenance Will Cost About 10% More After 2027",
+   "updated": "2026-12-06T07:39:10+00:00",
+   "url": "https://erpnews.com/sap-ecc-extended-maintenance-cost-2028/"
+  },
+  "erpnews.com/sap-s4hana-overtakes-ecc-japan-survey": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "SAP S/4HANA Overtakes ECC for the First Time in Dentsu Soken’s Japan Survey",
+   "updated": "2026-12-06T07:39:04+00:00",
+   "url": "https://erpnews.com/sap-s4hana-overtakes-ecc-japan-survey/"
+  },
+  "erpnews.com/sapinsider-cloud-erp-survey-2026": {
+   "attempts": 1,
+   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Fsapinsider-cloud-erp-survey-2026&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "source": "ERP News",
+   "status": "retry",
+   "title": "53% of SAPinsider Respondents Are Planning or Implementing SAP Cloud ERP, Up From 24%",
+   "updated": "2026-12-06T07:38:37+00:00",
+   "url": "https://erpnews.com/sapinsider-cloud-erp-survey-2026/"
+  }
+ }
+}
