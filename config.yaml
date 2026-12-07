@@ -13,46 +13,59 @@ settings:
     - https://erp.today/unit4-links-cfo-ai-planning-to-workforce-data/
 
 # Generic images shown at the top of each draft. The AI picks the theme that fits the story.
-# To add a theme's image, put the file in assets/ with the name below and push it:
-# until the file exists, that theme uses the default image. Use images you own or licensed.
+# Until a theme's file exists in assets/, that theme uses the default image.
+# To create the files: GitHub > Actions > "Make theme images" > Run workflow (uses `prompt`).
+# You can also replace any file with a photo you own or licensed, using the same name.
 images:
+  model: gpt-image-2.6-sunburst
+  style: Photorealistic editorial stock photo, natural light, landscape, no text, no logos, no brand names, no watermarks.
   base_url: https://raw.githubusercontent.com/ankushchk/erp-news-drafts/master/assets
   default:
-    file: erp-operations.png
+    file: erp-operations.jpg
     alt: Operations team reviewing ERP dashboards beside an automated warehouse
   themes:
     manufacturing:
       file: theme-manufacturing.jpg
       alt: Factory floor with production machinery
+      prompt: A modern factory floor with CNC machines and an assembly line, an engineer checking a tablet.
     supply_chain:
       file: theme-supply-chain.jpg
       alt: Warehouse shelves and logistics operations
+      prompt: A large distribution warehouse with tall pallet racking, forklifts and autonomous mobile robots moving goods.
     finance:
       file: theme-finance.jpg
       alt: Finance team reviewing financial reports
+      prompt: A finance team at a meeting table reviewing financial reports and charts on laptops and a wall screen.
     cloud_platform:
       file: theme-cloud.jpg
       alt: Data centre server racks representing cloud software
+      prompt: Rows of server racks in a clean, softly lit data centre aisle with blue status lights.
     ai:
       file: theme-ai.jpg
       alt: Abstract illustration of artificial intelligence in business software
+      prompt: An abstract visualisation of a neural network as glowing connected nodes above a business dashboard on a laptop.
     people_hr:
       file: theme-people.jpg
       alt: Employees collaborating in a modern office
+      prompt: A diverse group of colleagues collaborating around a table in a bright modern office.
     retail:
       file: theme-retail.jpg
       alt: Retail store shelves and checkout
+      prompt: A modern retail store interior with stocked shelves and a self-checkout area.
     funding_deals:
       file: theme-deals.jpg
       alt: Business leaders shaking hands after a deal
+      prompt: Two business leaders shaking hands across a boardroom table with documents and a city skyline view.
     security:
       file: theme-security.jpg
       alt: Padlock symbol over a network representing cybersecurity
+      prompt: A glowing padlock icon over a dark digital network of connected nodes, representing cybersecurity.
     events:
       file: theme-events.jpg
       alt: Audience at a technology conference keynote
+      prompt: A technology conference keynote seen from the audience, a large stage screen and stage lighting.
     general:
-      file: erp-operations.png
+      file: erp-operations.jpg
       alt: Operations team reviewing ERP dashboards beside an automated warehouse
 
 sources:

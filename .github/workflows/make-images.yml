@@ -1,0 +1,58 @@
+name: Make theme images
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these themes, comma-separated (blank = every theme with no image yet)"
+        type: string
+        default: ""
+      overwrite:
+        description: "Replace images that already exist"
+        type: boolean
+        default: false
+      model:
+        description: "OpenAI image model"
+        type: string
+        default: "gpt-image-2.6-sunburst"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: erp-drafts
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install "openai>=1.60" PyYAML pillow requests
+
+      - name: Create images
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ONLY: ${{ inputs.only }}
+          OVERWRITE: ${{ inputs.overwrite }}
+          IMAGE_MODEL: ${{ inputs.model }}
+        run: python make_images.py
+
+      - name: Save images to the repository
+        if: always()
+        run: |
+          git config user.name "erp-drafts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add theme images"
+            git pull --rebase
+            git push
+          fi

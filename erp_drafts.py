@@ -156,6 +156,9 @@ def load_state():
 def save_state(state):
     cutoff = now_utc() - dt.timedelta(days=STATE_KEEP_DAYS)
     for key in list(state["items"]):
+        if state["items"][key].get("status") not in ("retry", "failed"):
+            state["items"][key].pop("error", None)  # tidy entries saved by older versions
+            state["items"][key].pop("attempts", None)
         try:
             if dt.datetime.fromisoformat(state["items"][key]["updated"]) < cutoff:
                 del state["items"][key]
@@ -173,6 +176,10 @@ def mark(state, key, cand, status, persist, **extra):
     rec.update({"status": status, "title": cand.get("title", ""), "source": cand.get("source", ""),
                 "url": cand.get("url", ""), "updated": now_utc().isoformat(timespec="seconds")})
     rec.update(extra)
+    if status not in ("retry", "failed"):
+        # An earlier error no longer applies once the article moves on.
+        rec.pop("error", None)
+        rec.pop("attempts", None)
     if persist:
         save_state(state)
 
