@@ -288,6 +288,19 @@ def get_candidates(src):
     return []
 
 
+def search_category(source, category, cfg):
+    query = cfg["categories"][category].get("search_query", category)
+    feed_url = source["category_search"] + "?" + urlencode({"s": query, "feed": "rss2"})
+    try:
+        articles = candidates_from_feed({"name": source["name"], "feed": feed_url})
+    except (ValueError, requests.RequestException) as exc:
+        log.warning("  %s search for %s failed (%s)", source["name"], category, short_err(exc))
+        return [], "unavailable"
+    cutoff = now_utc() - dt.timedelta(days=float(cfg["settings"].get("max_age_days", 3)))
+    fresh = [article for article in articles if article["published"] and article["published"] >= cutoff]
+    return fresh, f"{len(fresh)} fresh results"
+
+
 def discover_articles(cfg):
     sources = cfg["sources"]
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -300,8 +313,18 @@ def discover_articles(cfg):
         if umbrella:
             for name, category in categories.items():
                 if name == umbrella or category.get("parent") == umbrella:
-                    checks[name][source["name"]] = bool(articles)
+                    checks[name][source["name"]] = "read" if articles else "unavailable or empty"
         articles.sort(key=lambda article: editorial_rank(article, categories))
+
+    search_source = next((source for source in sources if source.get("category_search")), None)
+    if search_source:
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            searches = pool.map(lambda name: search_category(search_source, name, cfg), categories)
+            for category, (articles, status) in zip(categories, searches):
+                checks[category][f"{search_source['name']} search"] = status
+                if articles:
+                    batches.append(articles)
+
     candidates = {}
     for article in round_robin(batches):
         candidates.setdefault(url_key(article["url"]), article)
@@ -802,8 +825,7 @@ def write_step_summary(results, dry_run, fatal, ctx):
             status = "No draft before collection ended"
         else:
             status = "No qualifying draft found"
-        sources = ", ".join(f"{name} ({'read' if ok else 'unavailable or empty'})"
-                            for name, ok in checks.items()) or "General sources only"
+        sources = ", ".join(f"{name} ({result})" for name, result in checks.items()) or "General sources only"
         lines.append(f"| {category} | {status} | {sources} |")
     with open(path, "a", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")

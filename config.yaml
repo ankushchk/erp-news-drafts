@@ -15,6 +15,7 @@ settings:
 sources:
   - name: ERP Today
     feed: https://erp.today/feed/
+    category_search: https://erp.today/
     listing: https://erp.today/category/erp-news/
     link_pattern: '^https://erp\.today/[a-z0-9]+(-[a-z0-9]+){3,}/?$'
 
@@ -139,6 +140,7 @@ categories:
     keywords: [acumatica]
 
   AI:
+    search_query: enterprise AI
     description: AI in business software - AI agents, copilots, generative AI, machine learning, AI strategy - when no listed vendor is central
     keywords:
       [
@@ -305,6 +307,7 @@ categories:
     description: Stories specifically about SAP Business One (SMB ERP)
     keywords: [business one, sap b1]
   SAP BYD:
+    search_query: SAP Business ByDesign
     parent: SAP
     description: Stories specifically about SAP Business ByDesign
     keywords: [bydesign]
@@ -322,6 +325,7 @@ categories:
     keywords: [unit4]
 
   VC NEWS:
+    search_query: ERP funding
     description: Funding rounds, venture capital, private equity, investments, IPOs and acquisitions involving ERP and business software companies
     keywords:
       [
