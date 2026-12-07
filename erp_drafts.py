@@ -508,7 +508,7 @@ def resolve_categories(data, cand, source_text, categories_cfg):
     return final, guessed
 
 
-def build_content(paragraphs, call_to_action, image_url):
+def build_content(paragraphs, call_to_action, image_url, source_url):
     blocks = []
     if image_url:
         blocks.append('<!-- wp:image -->\n<figure class="wp-block-image">'
@@ -516,12 +516,14 @@ def build_content(paragraphs, call_to_action, image_url):
                       '</figure>\n<!-- /wp:image -->')
     blocks.extend(f"<!-- wp:paragraph -->\n<p>{html.escape(p, quote=False)}</p>\n<!-- /wp:paragraph -->"
                   for p in paragraphs)
-    blocks.append(f"<!-- wp:paragraph -->\n<p><strong>{html.escape(call_to_action, quote=False)}"
+    anchor = source_fingerprint(source_url)
+    blocks.append(f'<!-- wp:paragraph {{"anchor":"{anchor}"}} -->\n'
+                  f'<p id="{anchor}"><strong>{html.escape(call_to_action, quote=False)}'
                   "</strong></p>\n<!-- /wp:paragraph -->")
     return "\n\n".join(blocks)
 
 
-def draft_slug(url):
+def source_fingerprint(url):
     fingerprint = hashlib.sha256(url_key(url).encode()).hexdigest()[:24]
     return f"erp-news-{fingerprint}"
 
@@ -597,26 +599,25 @@ class WordPress:
         return self._json(response).get("categories", [])
 
     def find_existing(self, url):
-        """Check the stable slug and the source footer used by older drafts."""
-        for lookup in ({"slug": draft_slug(url)}, {"search": url_key(url)}):
-            params = {**lookup, "per_page": 1, "_fields": "id"}
+        """Check the hidden source fingerprint and the footer used by older drafts."""
+        for query in (source_fingerprint(url), url_key(url)):
+            params = {"search": query, "per_page": 1, "_fields": "id"}
             r = self._request("GET", "/wp/v2/posts", params=params)
             r.raise_for_status()
             items = self._json(r)
             if items:
                 return items[0]["id"]
-            params.update(context="edit", status="draft,pending", author=self.user_id)
+            params.update(context="edit", status="draft", per_page=100, _fields="id,author")
             r = self._request("GET", "/wp/v2/posts", params=params)
             if not r.ok:
                 raise WPError(f"Could not check for existing WordPress drafts ({r.status_code}).")
-            items = self._json(r)
+            items = [post for post in self._json(r) if post.get("author") == self.user_id]
             if items:
                 return items[0]["id"]
         return None
 
-    def create_draft(self, title, content, excerpt, category_ids, source_url):
+    def create_draft(self, title, content, excerpt, category_ids):
         payload = {"title": title, "content": content, "excerpt": excerpt,
-                   "slug": draft_slug(source_url),
                    "status": "draft"}  # hard-coded: this tool never publishes
         if category_ids:
             payload["categories"] = category_ids
@@ -758,7 +759,7 @@ def process_article(cand, key, ctx):
         notes.append("Limited source material")
     title = clean_text(data["headline"])
     content = build_content(data["paragraphs"], data["call_to_action"],
-                            ctx["settings"].get("article_image_url"))
+                            ctx["settings"].get("article_image_url"), cand["url"])
     excerpt = clean_text(data.get("excerpt", ""))[:300]
 
     log.info("  new headline: %s", title)
@@ -777,7 +778,7 @@ def process_article(cand, key, ctx):
         return entry
 
     cat_ids = [ctx["wp_cats"][c.lower()] for c in categories if c.lower() in ctx["wp_cats"]]
-    post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids, cand["url"])
+    post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids)
     entry["edit"] = ctx["wp"].edit_link(post_id)
     mark(state, key, cand, "drafted", persist, wp_id=post_id, headline=title,
          primary_category=primary)
