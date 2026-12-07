@@ -223,9 +223,9 @@
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Ffinance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cp",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "too_old",
    "title": "Finance Leaders Report Cash Visibility Gaps, Priority Commerce Study Finds",
-   "updated": "2026-12-06T07:39:16+00:00",
+   "updated": "2026-12-07T04:38:02+00:00",
    "url": "https://erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds/"
   },
   "erp.today/netsuite-extends-ai-connector-service-in-november-release": {
@@ -238,11 +238,13 @@
   "erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fnsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2",
+   "headline": "[CHECK WORDING] NSA calls for quicker quantum-safe upgrades across sensitive systems",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "drafted",
    "title": "NSA Urges Faster Switch to Quantum-Resistant Cryptography After AI Findings",
-   "updated": "2026-12-06T07:39:10+00:00",
-   "url": "https://erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings/"
+   "updated": "2026-12-07T04:38:02+00:00",
+   "url": "https://erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings/",
+   "wp_id": 1427
   },
   "erp.today/qad-links-planning-accuracy-to-shop-floor-data": {
    "attempts": 1,
@@ -384,11 +386,13 @@
   "erpnews.com/sapinsider-cloud-erp-survey-2026": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erpnews.com%2Fsapinsider-cloud-erp-survey-2026&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "headline": "[CHECK WORDING] SAPinsider survey points to broader adoption of SAP Cloud ERP",
    "source": "ERP News",
-   "status": "retry",
+   "status": "drafted",
    "title": "53% of SAPinsider Respondents Are Planning or Implementing SAP Cloud ERP, Up From 24%",
-   "updated": "2026-12-06T07:38:37+00:00",
-   "url": "https://erpnews.com/sapinsider-cloud-erp-survey-2026/"
+   "updated": "2026-12-07T04:37:27+00:00",
+   "url": "https://erpnews.com/sapinsider-cloud-erp-survey-2026/",
+   "wp_id": 1426
   }
  }
 }
