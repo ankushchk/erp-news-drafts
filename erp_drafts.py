@@ -20,9 +20,11 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 from urllib import robotparser
 from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlunparse
+from zoneinfo import ZoneInfo
 
 import feedparser
 import openai
@@ -120,6 +122,7 @@ def round_robin(lists):
 
 # ---------------------------------------------------------------- config & memory
 PRIORITY_CATEGORIES = ("SAP", "IFS", "MICROSOFT", "AI")
+EDITORIAL_TZ = ZoneInfo("Asia/Kolkata")
 
 
 def load_config():
@@ -283,6 +286,26 @@ def get_candidates(src):
             return items
     log.warning("  %s: nothing found - check its feed/listing address in config.yaml", src["name"])
     return []
+
+
+def discover_articles(cfg):
+    sources = cfg["sources"]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        batches = list(pool.map(get_candidates, sources))
+
+    categories = cfg["categories"]
+    checks = {name: {} for name in categories}
+    for source, articles in zip(sources, batches):
+        umbrella = source.get("category")
+        if umbrella:
+            for name, category in categories.items():
+                if name == umbrella or category.get("parent") == umbrella:
+                    checks[name][source["name"]] = bool(articles)
+        articles.sort(key=lambda article: editorial_rank(article, categories))
+    candidates = {}
+    for article in round_robin(batches):
+        candidates.setdefault(url_key(article["url"]), article)
+    return list(candidates.values()), checks
 
 
 DATE_META = [("property", "article:published_time"), ("name", "article:published_time"),
@@ -527,6 +550,17 @@ class WordPress:
                 return out
             page += 1
 
+    def post_categories(self, post_id):
+        response = self._request("GET", f"/wp/v2/posts/{post_id}",
+                                 params={"_fields": "categories"})
+        if response.status_code in (401, 403):
+            response = self._request("GET", f"/wp/v2/posts/{post_id}",
+                                     params={"context": "edit", "_fields": "categories"})
+        if response.status_code == 404:
+            return []
+        response.raise_for_status()
+        return self._json(response).get("categories", [])
+
     def find_existing(self, url):
         """Any post (draft or published) whose text contains this source link."""
         params = {"search": url_key(url), "per_page": 1, "_fields": "id"}
@@ -672,6 +706,9 @@ def process_article(cand, key, ctx):
     if ctx["wp"]:
         categories = [category for category in categories if category.lower() in ctx["wp_cats"]]
     primary = primary_category(categories, ctx["cfg"]["categories"])
+    if primary is None:
+        log.info("  skipped: no configured WordPress category matches the story")
+        return mark(state, key, cand, "not_relevant", persist)
     if primary in ctx["drafted_categories"]:
         log.info("  deferred: %s already has a draft in this run", primary or "uncategorized")
         return None
@@ -701,7 +738,8 @@ def process_article(cand, key, ctx):
     cat_ids = [ctx["wp_cats"][c.lower()] for c in categories if c.lower() in ctx["wp_cats"]]
     post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids)
     entry["edit"] = ctx["wp"].edit_link(post_id)
-    mark(state, key, cand, "drafted", persist, wp_id=post_id, headline=title)
+    mark(state, key, cand, "drafted", persist, wp_id=post_id, headline=title,
+         primary_category=primary)
     log.info("  ✔ draft created: %s", entry["edit"])
     return entry
 
@@ -727,7 +765,7 @@ def write_preview(results, dry_run):
         f.write(page)
 
 
-def write_step_summary(results, dry_run, fatal, categories):
+def write_step_summary(results, dry_run, fatal, ctx):
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
         return
@@ -744,14 +782,52 @@ def write_step_summary(results, dry_run, fatal, categories):
             lines += ["", "Private repositories also provide a **drafts-preview** download."]
     else:
         lines.append("No new articles this time.")
-    covered = {category for entry in results for category in entry["categories"]}
-    missing = [category for category in categories if category not in covered]
-    lines += ["", f"**Coverage:** {len(results)} {'previewed' if dry_run else 'created'} across "
-              f"{len(covered)} of {len(categories)} configured categories."]
-    if missing:
-        lines += ["", "**Categories without a draft in this run:** " + ", ".join(missing)]
+    created = {entry["primary_category"] for entry in results}
+    daily = ctx["drafted_categories"]
+    minimum = int(ctx["settings"].get("daily_category_minimum", 10))
+    target = ctx["daily_target"]
+    lines += ["", f"**{ctx['editorial_date']} IST:** {len(daily)} distinct automation categories "
+              f"{'including previews' if dry_run else 'so far today'} (target {minimum}–{target})."]
+    if len(daily) < minimum:
+        lines.append(f"**Daily shortfall:** {minimum - len(daily)} categories below the minimum.")
+    lines += ["", "| Category | Daily coverage | Dedicated source checks |", "|---|---|---|"]
+    for category, checks in ctx["source_checks"].items():
+        if category in created:
+            status = "Previewed" if dry_run else "Draft created"
+        elif category in daily:
+            status = "Covered earlier today"
+        elif ctx["wp"] and category.lower() not in ctx["wp_cats"]:
+            status = "Missing in WordPress"
+        elif fatal or len(results) >= ctx["run_limit"] or len(daily) >= target:
+            status = "No draft before collection ended"
+        else:
+            status = "No qualifying draft found"
+        sources = ", ".join(f"{name} ({'read' if ok else 'unavailable or empty'})"
+                            for name, ok in checks.items()) or "General sources only"
+        lines.append(f"| {category} | {status} | {sources} |")
     with open(path, "a", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
+
+
+def daily_coverage(state, editorial_date, categories, wp, wp_cats):
+    covered = set()
+    names_by_id = {wp_cats[name.lower()]: name for name in categories
+                   if name.lower() in wp_cats}
+    for item in state["items"].values():
+        if item.get("status") != "drafted":
+            continue
+        drafted_at = parse_date(item.get("updated", ""))
+        if not drafted_at or drafted_at.astimezone(EDITORIAL_TZ).date() != editorial_date:
+            continue
+        primary = item.get("primary_category")
+        if not primary and wp and item.get("wp_id"):
+            assigned = [names_by_id[category_id] for category_id in wp.post_categories(item["wp_id"])
+                        if category_id in names_by_id]
+            primary = next((name for name in assigned if categories[name].get("parent")),
+                           assigned[0] if assigned else None)
+        if primary in categories:
+            covered.add(primary)
+    return covered
 
 
 # ---------------------------------------------------------------- main
@@ -761,8 +837,9 @@ def main():
     settings = cfg["settings"]
     dry_run = env_flag("DRY_RUN", True)  # safe default
     check_connections = env_flag("CHECK_CONNECTIONS", False)
+    daily_target = int(settings.get("daily_category_target", 12))
     try:
-        max_new = int(os.environ.get("MAX_NEW") or len(cfg["categories"]))
+        max_new = int(os.environ.get("MAX_NEW") or daily_target)
     except ValueError:
         sys.exit("ERROR: MAX_NEW must be a positive integer.")
     if max_new < 1:
@@ -792,22 +869,24 @@ def main():
         return
 
     state = load_state()
+    editorial_date = now_utc().astimezone(EDITORIAL_TZ).date()
+    covered_today = daily_coverage(state, editorial_date, cfg["categories"], wp, wp_cats)
     ctx = {"cfg": cfg, "settings": settings, "state": state, "persist": not dry_run,
            "dry_run": dry_run, "wp": wp, "wp_cats": wp_cats, "model": model,
-           "ai": ai, "drafted_categories": set(),
+           "ai": ai, "drafted_categories": covered_today, "editorial_date": editorial_date,
+           "daily_target": daily_target, "run_limit": max_new,
            "max_age": dt.timedelta(days=float(settings.get("max_age_days", 3))),
            "delay": float(settings.get("request_delay_seconds", 2)),
            "sources": {s["name"]: s for s in cfg["sources"]}}
 
     log.info("\nLooking for articles...")
-    queue = round_robin([get_candidates(src) for src in cfg["sources"]])
-    queue.sort(key=lambda candidate: editorial_rank(candidate, cfg["categories"]))
+    queue, ctx["source_checks"] = discover_articles(cfg)
 
     covered_sources = {url_key(url) for url in settings.get("already_covered_sources", [])}
     results, fatal = [], None
     for cand in queue:
-        if len(results) >= max_new:
-            log.info("\nReached this run's limit of %d; the rest will be picked up next run.", max_new)
+        if len(results) >= max_new or len(ctx["drafted_categories"]) >= daily_target:
+            log.info("\nReached the run limit or daily category target.")
             break
         key = url_key(cand["url"])
         if key in covered_sources:
@@ -837,14 +916,13 @@ def main():
             entry = None
         if entry:
             results.append(entry)
-            ctx["drafted_categories"].update(entry["categories"])
             ctx["drafted_categories"].add(entry["primary_category"])
 
     if fatal:
         log.error("\nSTOPPED: %s", fatal)
     log.info("\nDone: %d %s.", len(results), "previewed" if dry_run else "drafts created")
     write_preview(results, dry_run)
-    write_step_summary(results, dry_run, fatal, cfg["categories"])
+    write_step_summary(results, dry_run, fatal, ctx)
     if fatal:
         sys.exit(1)
 

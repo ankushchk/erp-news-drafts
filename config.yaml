@@ -2,6 +2,8 @@
 
 settings:
   max_age_days: 3
+  daily_category_minimum: 10
+  daily_category_target: 12
   summary_words: "150-250"
   model: gpt-6-luna
   request_delay_seconds: 2
@@ -25,6 +27,103 @@ sources:
     listing: https://www.computerweekly.com/resources/Enterprise-resource-planning-ERP-software
     link_pattern: '^https://www\.computerweekly\.com/(news/\d+|feature|opinion|tip|answer|podcast|blog/[^/]+)/'
     require_erp_relevance: true
+
+  - name: SAP News
+    category: SAP
+    require_erp_relevance: true
+    feed: https://news.sap.com/feed/
+
+  - name: IFS News
+    category: IFS
+    require_erp_relevance: true
+    listing: https://www.ifs.com/news
+    max_links: 8
+    link_pattern: '^https://www\.ifs\.com/(?:news|press-releases)/[^/?#]+/?$'
+
+  - name: Dynamics 365 Blog
+    category: MICROSOFT
+    require_erp_relevance: true
+    feed: https://www.microsoft.com/en-us/dynamics-365/blog/feed/
+
+  - name: Oracle News
+    category: ORACLE
+    require_erp_relevance: true
+    listing: https://www.oracle.com/news/
+    max_links: 8
+    link_pattern: '^https://www\.oracle\.com/news/announcement/[^/?#]+/?$'
+
+  - name: NetSuite News
+    category: NetSuite
+    require_erp_relevance: true
+    listing: https://www.netsuite.com/portal/company/pressreleases.shtml
+    max_links: 8
+    link_pattern: '^https://www\.netsuite\.com/portal/company/pressreleases/[^?#]+\.shtml$'
+
+  - name: Sage News
+    category: SAGE
+    require_erp_relevance: true
+    listing: https://www.sage.com/en-us/news/
+    max_links: 8
+    link_pattern: '^https://www\.sage\.com/en-us/(?:news|company/digital-newsroom)/[0-9][^?#]+'
+
+  - name: Epicor Newsroom
+    category: EPICOR
+    require_erp_relevance: true
+    listing: https://www.epicor.com/en-us/newsroom/
+    max_links: 8
+    link_pattern: '^https://www\.epicor\.com/en-us/newsroom/(?:news-releases|press-releases)/[^/?#]+/?$'
+
+  - name: Infor News
+    category: INFOR
+    require_erp_relevance: true
+    listing: https://www.infor.com/news
+    max_links: 8
+    link_pattern: '^https://www\.infor\.com/news/[^/?#]+/?$'
+
+  - name: Deltek News
+    category: DELTEK
+    require_erp_relevance: true
+    listing: https://www.deltek.com/company/news/
+    max_links: 8
+    link_pattern: '^https://www\.deltek\.com/(?:company/news|en/about/media-center/press-releases)/[^/?#]+/?$'
+
+  - name: Acumatica Newsroom
+    category: ACUMATICA
+    require_erp_relevance: true
+    listing: https://www.acumatica.com/corporate-newsroom/
+    max_links: 8
+    link_pattern: '^https://www\.acumatica\.com/corporate-newsroom/press-releases/[^/?#]+/?$'
+
+  - name: QAD News
+    category: QAD
+    require_erp_relevance: true
+    listing: https://www.qad.com/about/news
+    max_links: 8
+    link_pattern: '^https://www\.qad\.com/press-release/[^/?#]+/?$'
+
+  - name: SYSPRO News
+    category: SYSPRO
+    require_erp_relevance: true
+    listing: https://www.syspro.com/about-syspro/in-the-news/
+    max_links: 8
+    link_pattern: '^https://www\.syspro\.com/press_release/[^/?#]+/?$'
+
+  - name: Unit4 News
+    category: UNIT4
+    require_erp_relevance: true
+    listing: https://www.unit4.com/news
+    max_links: 8
+    link_pattern: '^https://www\.unit4\.com/(?:news|press-releases)/[^/?#]+/?$'
+
+  - name: TechCrunch AI
+    category: AI
+    require_erp_relevance: true
+    feed: https://techcrunch.com/category/artificial-intelligence/feed/
+
+  - name: TechCrunch Venture
+    category: VC NEWS
+    require_erp_relevance: true
+    feed: https://techcrunch.com/category/venture/feed/
 
 categories:
   ACUMATICA:

@@ -16,7 +16,7 @@ on:
       max_new:
         description: "Maximum new drafts in this run"
         type: string
-        default: "3"
+        default: "12"
 
 permissions:
   contents: write
@@ -29,7 +29,7 @@ jobs:
   collect:
     if: github.event_name != 'schedule' || vars.ENABLE_SCHEDULE == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
