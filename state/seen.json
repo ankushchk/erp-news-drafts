@@ -271,11 +271,13 @@
   "erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fsap-reportedly-preparing-to-cut-at-least-10000-positions&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
+   "headline": "SAP weighs workforce cuts as it links AI gains to a new operating model",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "drafted",
    "title": "SAP Reportedly Preparing to Cut at Least 10,000 Positions",
-   "updated": "2026-12-06T07:38:57+00:00",
-   "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/"
+   "updated": "2026-12-07T04:48:41+00:00",
+   "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+   "wp_id": 1428
   },
   "erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports": {
    "attempts": 1,
