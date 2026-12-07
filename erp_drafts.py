@@ -13,6 +13,7 @@ Secrets come from environment variables; everything else from config.yaml.
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import html
 import json
 import logging
@@ -375,7 +376,7 @@ def gather_source_text(cand, article):
 
 # ---------------------------------------------------------------- OpenAI
 SYSTEM_PROMPT = """You are a news editor at erp-news.com, a website about ERP software.
-You turn a source article into a short ORIGINAL news brief for a human editor to review.
+You write an original ERP News article for a human editor to review.
 
 Strict rules:
 - Write everything in your own words and your own sentence structure. Never copy sentences
@@ -385,8 +386,9 @@ Strict rules:
 - Use only facts stated in the source. Add no outside facts, figures, dates or opinions,
   and do not speculate.
 - Keep names of people, companies and products exactly as in the source.
-- Mention the original publication once, naturally, in the first paragraph
-  (for example: "as reported by ERP Today").
+- Use plain, direct newsroom language. Avoid stock phrases, hype and editorial notes.
+- Omit publication credits, source lists and links. Attribute claims to the company
+  or person who made them when needed for accuracy.
 - Reply with a single JSON object and nothing else."""
 
 
@@ -409,7 +411,8 @@ Allowed categories (use these exact names):
 
 Return a JSON object with these keys:
 - "headline": a new factual headline in your own words, at most 90 characters. Do not reuse the original headline's wording.
-- "paragraphs": a list of 2 to 4 short paragraphs, {words} words in total. If the source is thin, write a shorter brief instead of padding.
+- "paragraphs": a list of 4 to 7 short paragraphs, {words} words in total. Lead with the development, then explain the practical impact for ERP teams using the facts provided. Use a shorter length when the available facts do not support the target.
+- "call_to_action": one brief, specific question inviting ERP News readers to share how the development affects their work. Avoid generic prompts, sales pitches and unsupported premises.
 - "excerpt": one sentence summarising the story, at most 160 characters.
 - "categories": 1 or 2 names from the list, most relevant first. Prefer a vendor category when a listed vendor is central to the story. Use "AI" for standalone enterprise AI stories. For a vendor product update, use the vendor or product category even if it uses AI. If nothing fits well, still pick the closest.
 - "category_confidence": "high", "medium" or "low".
@@ -435,10 +438,11 @@ def ask_ai(client, model, prompt):
         raise ValueError("the AI did not return the expected JSON")
     data = json.loads(m.group(0))
     data["paragraphs"] = [clean_text(p) for p in (data.get("paragraphs") or []) if clean_text(p)]
+    data["call_to_action"] = clean_text(data.get("call_to_action", ""))
     if isinstance(data.get("categories"), str):
         data["categories"] = [data["categories"]]
-    if not clean_text(data.get("headline")) or not data["paragraphs"]:
-        raise ValueError("the AI's answer was missing a headline or text")
+    if not clean_text(data.get("headline")) or not data["paragraphs"] or not data["call_to_action"]:
+        raise ValueError("the AI's answer was missing a headline, article text or call to action")
     return data
 
 
@@ -459,12 +463,12 @@ def copied_phrases(new_text, source_text, n=COPY_CHECK_WORDS):
 
 
 def write_summary(client, model, cand, source_text, cfg):
-    words = cfg["settings"].get("summary_words", "150-250")
+    words = cfg["settings"].get("summary_words", "300-450")
     reused = []
     for attempt in (1, 2):
         data = ask_ai(client, model,
                       build_prompt(cand, source_text, cfg["categories"], words, reused))
-        reused = copied_phrases(data["headline"] + " " + " ".join(data["paragraphs"]),
+        reused = copied_phrases(" ".join([data["headline"], *data["paragraphs"], data["call_to_action"]]),
                                 source_text + " " + cand["title"])
         if not reused:
             return data, []
@@ -504,14 +508,22 @@ def resolve_categories(data, cand, source_text, categories_cfg):
     return final, guessed
 
 
-def build_content(paragraphs, cand):
-    blocks = [f"<!-- wp:paragraph -->\n<p>{html.escape(p, quote=False)}</p>\n<!-- /wp:paragraph -->"
-              for p in paragraphs]
-    credit = (f'<p><em>Source: <a href="{html.escape(cand["url"])}" target="_blank" rel="noopener">'
-              f'{html.escape(cand["title"] or cand["source"], quote=False)}</a> '
-              f'({html.escape(cand["source"], quote=False)})</em></p>')
-    blocks.append(f"<!-- wp:paragraph -->\n{credit}\n<!-- /wp:paragraph -->")
+def build_content(paragraphs, call_to_action, image_url):
+    blocks = []
+    if image_url:
+        blocks.append('<!-- wp:image -->\n<figure class="wp-block-image">'
+                      f'<img src="{html.escape(image_url)}" alt="Illustration of enterprise operations and planning"/>'
+                      '</figure>\n<!-- /wp:image -->')
+    blocks.extend(f"<!-- wp:paragraph -->\n<p>{html.escape(p, quote=False)}</p>\n<!-- /wp:paragraph -->"
+                  for p in paragraphs)
+    blocks.append(f"<!-- wp:paragraph -->\n<p><strong>{html.escape(call_to_action, quote=False)}"
+                  "</strong></p>\n<!-- /wp:paragraph -->")
     return "\n\n".join(blocks)
+
+
+def draft_slug(url):
+    fingerprint = hashlib.sha256(url_key(url).encode()).hexdigest()[:24]
+    return f"erp-news-{fingerprint}"
 
 
 # ---------------------------------------------------------------- WordPress
@@ -585,22 +597,26 @@ class WordPress:
         return self._json(response).get("categories", [])
 
     def find_existing(self, url):
-        """Any post (draft or published) whose text contains this source link."""
-        params = {"search": url_key(url), "per_page": 1, "_fields": "id"}
-        r = self._request("GET", "/wp/v2/posts", params=params)
-        r.raise_for_status()
-        items = self._json(r)
-        if not items:
-            # A Contributor can read its own drafts.
-            params.update(context="edit", status="draft", per_page=100, _fields="id,author")
+        """Check the stable slug and the source footer used by older drafts."""
+        for lookup in ({"slug": draft_slug(url)}, {"search": url_key(url)}):
+            params = {**lookup, "per_page": 1, "_fields": "id"}
+            r = self._request("GET", "/wp/v2/posts", params=params)
+            r.raise_for_status()
+            items = self._json(r)
+            if items:
+                return items[0]["id"]
+            params.update(context="edit", status="draft,pending", author=self.user_id)
             r = self._request("GET", "/wp/v2/posts", params=params)
             if not r.ok:
                 raise WPError(f"Could not check for existing WordPress drafts ({r.status_code}).")
-            items = [post for post in self._json(r) if post.get("author") == self.user_id]
-        return items[0]["id"] if items else None
+            items = self._json(r)
+            if items:
+                return items[0]["id"]
+        return None
 
-    def create_draft(self, title, content, excerpt, category_ids):
+    def create_draft(self, title, content, excerpt, category_ids, source_url):
         payload = {"title": title, "content": content, "excerpt": excerpt,
+                   "slug": draft_slug(source_url),
                    "status": "draft"}  # hard-coded: this tool never publishes
         if category_ids:
             payload["categories"] = category_ids
@@ -735,31 +751,33 @@ def process_article(cand, key, ctx):
     if primary in ctx["drafted_categories"]:
         log.info("  deferred: %s already has a draft in this run", primary or "uncategorized")
         return None
-    flags = []
-    if reused:
-        flags.append("CHECK WORDING")
+    notes = []
     if not categories or guessed or str(data.get("category_confidence", "")).lower() == "low":
-        flags.append("CHECK CATEGORY")
+        notes.append("Category needs review")
     if len(source_text) < 600:
-        flags.append("SHORT SOURCE")
-    title = "".join(f"[{f}] " for f in flags) + clean_text(data["headline"])
-    content = build_content(data["paragraphs"], cand)
+        notes.append("Limited source material")
+    title = clean_text(data["headline"])
+    content = build_content(data["paragraphs"], data["call_to_action"],
+                            ctx["settings"].get("article_image_url"))
     excerpt = clean_text(data.get("excerpt", ""))[:300]
 
     log.info("  new headline: %s", title)
     log.info("  categories:   %s", ", ".join(categories) or "(none - WordPress default)")
     if reused:
-        log.info("  note: still shares wording with the source: %s", "; ".join(reused[:3]))
+        notes.append("Wording needs review")
+    for note in notes:
+        log.info("  editorial review: %s", note)
 
     entry = {"title": title, "categories": categories, "excerpt": excerpt, "content": content,
-             "source": cand["source"], "url": cand["url"], "edit": "", "primary_category": primary}
+             "source": cand["source"], "url": cand["url"], "edit": "", "primary_category": primary,
+             "review_notes": notes}
     if ctx["dry_run"]:
         mark(state, key, cand, "drafted", persist)  # in memory only: dry runs never save
         log.info("  (dry run - not sent to WordPress)")
         return entry
 
     cat_ids = [ctx["wp_cats"][c.lower()] for c in categories if c.lower() in ctx["wp_cats"]]
-    post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids)
+    post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids, cand["url"])
     entry["edit"] = ctx["wp"].edit_link(post_id)
     mark(state, key, cand, "drafted", persist, wp_id=post_id, headline=title,
          primary_category=primary)
@@ -782,7 +800,7 @@ def write_preview(results, dry_run):
     page = ("<!doctype html><meta charset='utf-8'><title>ERP drafts preview</title><style>"
             "body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;"
             "line-height:1.55}article{border-bottom:1px solid #ddd;padding:1rem 0}"
-            ".meta{color:#666;font-size:.9rem}</style>"
+            ".meta{color:#666;font-size:.9rem}article img{max-width:100%;height:auto}</style>"
             f"<h1>{heading}</h1>" + "".join(body))
     with open(PREVIEW_PATH, "w", encoding="utf-8") as f:
         f.write(page)
@@ -796,11 +814,13 @@ def write_step_summary(results, dry_run, fatal, ctx):
     if fatal:
         lines += [f"**Stopped early:** {fatal}", ""]
     if results:
-        lines += ["| Draft | Categories | Original |", "|---|---|---|"]
+        lines += ["| Draft | Categories | Editorial review | Original |", "|---|---|---|---|"]
         for e in results:
             t = e["title"].replace("|", "/")
             t = f"[{t}]({e['edit']})" if e["edit"] else t
-            lines.append(f"| {t} | {', '.join(e['categories']) or '-'} | [{e['source']}]({e['url']}) |")
+            review = ", ".join(e["review_notes"]) or "—"
+            lines.append(f"| {t} | {', '.join(e['categories']) or '-'} | {review} | "
+                         f"[{e['source']}]({e['url']}) |")
         if dry_run:
             lines += ["", "Private repositories also provide a **drafts-preview** download."]
     else:

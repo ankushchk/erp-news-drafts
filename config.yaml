@@ -4,7 +4,8 @@ settings:
   max_age_days: 3
   daily_category_minimum: 10
   daily_category_target: 12
-  summary_words: "150-250"
+  summary_words: "300-450"
+  article_image_url: https://raw.githubusercontent.com/ankushchk/erp-news-drafts/master/assets/erp-operations.png
   model: gpt-6-luna
   request_delay_seconds: 2
   skip_undated: true
