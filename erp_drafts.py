@@ -386,24 +386,54 @@ Strict rules:
 - Use only facts stated in the source. Add no outside facts, figures, dates or opinions,
   and do not speculate.
 - Keep names of people, companies and products exactly as in the source.
-- Use plain, direct newsroom language. Avoid stock phrases, hype and editorial notes.
-- Omit publication credits, source lists and links. Attribute claims to the company
-  or person who made them when needed for accuracy.
+- Write like an experienced human trade journalist: plain, direct, specific. Vary sentence
+  length. No hype, filler, stock phrases, rhetorical questions in the body, or editorial notes.
+- Never use these words or phrases: {banned}. Do not use em dashes.
+- Never name the publication or website you are rewriting from, and include no source lists,
+  links or URLs. The article is published as ERP News's own report. Attribute claims to the
+  company or person who made them when needed for accuracy.
+- Never add labels, flags or notes such as [CHECK WORDING] to any field.
 - Reply with a single JSON object and nothing else."""
 
+# Words and phrases that make copy read as machine-written. Checked after every answer.
+AI_PHRASES = [
+    "delve", "delves", "delving", "in today's", "fast-paced", "ever-evolving", "ever-changing",
+    "landscape", "game-changer", "game changer", "game-changing", "cutting-edge", "seamless",
+    "seamlessly", "robust", "leverage", "leverages", "leveraging", "unlock", "unlocks",
+    "unlocking", "unleash", "harness", "harnessing", "empower", "empowers", "empowering",
+    "revolutionize", "revolutionise", "revolutionizing", "transformative", "paradigm",
+    "synergy", "synergies", "holistic", "pivotal", "testament", "realm", "tapestry",
+    "navigate the complexities", "navigating the complexities", "it's worth noting",
+    "it is worth noting", "it is important to note", "in conclusion", "in summary",
+    "moreover", "furthermore", "additionally", "elevate", "elevates", "underscores",
+    "underscore", "in the realm of", "a new era", "next-generation", "plays a crucial role",
+    "crucial role", "stands out", "embark", "journey", "foster", "fosters", "bustling",
+    "vibrant", "meticulous", "commendable", "intricate", "check wording", "check category",
+    "short source", "as an ai",
+]
+SYSTEM_PROMPT = SYSTEM_PROMPT.replace("{banned}", ", ".join(f'"{p}"' for p in AI_PHRASES))
+FLAG_RX = re.compile(r"\s*\[(?:check[^\]]*|short source[^\]]*)\]\s*", re.I)
 
-def build_prompt(cand, source_text, categories_cfg, words, reused):
+
+def build_prompt(cand, source_text, categories_cfg, words, reused, ai_words=(), themes=()):
     category_lines = "\n".join(
         f"- {name}: {c.get('description', '')}" if c.get("description") else f"- {name}"
         for name, c in categories_cfg.items())
     published = cand["published"].strftime("%d %B %Y") if cand.get("published") else "unknown"
     retry_note = ""
     if reused:
-        retry_note = ("\nYour previous attempt reused these exact phrases from the source. "
-                      "Rewrite so none of them appear:\n"
-                      + "\n".join(f"- {p}" for p in reused[:10]) + "\n")
-    return f"""Source publication: {cand['source']}
-Original headline: {cand['title']}
+        retry_note += ("\nYour previous attempt reused these exact phrases from the source. "
+                       "Rewrite so none of them appear:\n"
+                       + "\n".join(f"- {p}" for p in reused[:10]) + "\n")
+    if ai_words:
+        retry_note += ("\nYour previous attempt used these banned words or phrases. "
+                       "Rewrite so none of them appear:\n"
+                       + "\n".join(f"- {p}" for p in ai_words[:20]) + "\n")
+    theme_line = ""
+    if themes:
+        theme_line = ('- "image_theme": the one theme from this list that best matches the story: '
+                      + ", ".join(themes) + ".\n")
+    return f"""Original headline: {cand['title']}
 Published: {published}
 
 Allowed categories (use these exact names):
@@ -411,8 +441,8 @@ Allowed categories (use these exact names):
 
 Return a JSON object with these keys:
 - "headline": a new factual headline in your own words, at most 90 characters. Do not reuse the original headline's wording.
-- "paragraphs": a list of 4 to 7 short paragraphs, {words} words in total. Lead with the development, then explain the practical impact for ERP teams using the facts provided. Use a shorter length when the available facts do not support the target.
-- "call_to_action": one brief, specific question inviting ERP News readers to share how the development affects their work. Avoid generic prompts, sales pitches and unsupported premises.
+- "paragraphs": a list of 7 to 11 paragraphs of 2 to 4 sentences each, {words} words in total. Open with the news in one strong paragraph, then cover the details, who is affected, what changes in practice, and what ERP teams should watch or do next, using only facts provided. Use a shorter length when the available facts do not support the target; never pad or repeat.
+{theme_line}- "call_to_action": two sentences that close the article and get readers talking. First, a specific, thought-provoking question tied to this story that an ERP practitioner can answer from experience. Second, a short invitation to share their view in the comments. No sales pitch, no unsupported premise.
 - "excerpt": one sentence summarising the story, at most 160 characters.
 - "categories": 1 or 2 names from the list, most relevant first. Prefer a vendor category when a listed vendor is central to the story. Use "AI" for standalone enterprise AI stories. For a vendor product update, use the vendor or product category even if it uses AI. If nothing fits well, still pick the closest.
 - "category_confidence": "high", "medium" or "low".
@@ -462,19 +492,36 @@ def copied_phrases(new_text, source_text, n=COPY_CHECK_WORDS):
     return hits
 
 
+def ai_phrases_in(text, extra=()):
+    lower = text.lower().replace("’", "'")
+    hits = [p for p in [*AI_PHRASES, *extra]
+            if re.search(r"(?<![a-z0-9])" + re.escape(p.lower()) + r"(?![a-z0-9])", lower)]
+    if "—" in text:
+        hits.append("em dash (—)")
+    if re.search(r"https?://|www\.", lower):
+        hits.append("links or URLs")
+    return hits
+
+
 def write_summary(client, model, cand, source_text, cfg):
-    words = cfg["settings"].get("summary_words", "300-450")
-    reused = []
-    for attempt in (1, 2):
+    words = cfg["settings"].get("summary_words", "550-800")
+    themes = list((cfg.get("images") or {}).get("themes") or {})
+    # Source publication names must never appear in the article (our own site name excepted).
+    source_names = [s["name"] for s in cfg["sources"] if s["name"].lower() != "erp news"]
+    reused, banned = [], []
+    for attempt in (1, 2, 3):
         data = ask_ai(client, model,
-                      build_prompt(cand, source_text, cfg["categories"], words, reused))
-        reused = copied_phrases(" ".join([data["headline"], *data["paragraphs"], data["call_to_action"]]),
-                                source_text + " " + cand["title"])
-        if not reused:
-            return data, []
-        if attempt == 1:
-            log.info("  summary reused some source wording - asking the AI to rewrite it")
-    return data, reused
+                      build_prompt(cand, source_text, cfg["categories"], words, reused,
+                                   banned, themes))
+        data["headline"] = FLAG_RX.sub(" ", data["headline"]).strip()
+        full = " ".join([data["headline"], *data["paragraphs"], data["call_to_action"]])
+        banned = ai_phrases_in(full, source_names)
+        reused = copied_phrases(full, source_text + " " + cand["title"])
+        if not reused and not banned:
+            return data, [], []
+        if attempt < 3:
+            log.info("  draft reused source wording or banned phrases - asking for a rewrite")
+    return data, reused, banned
 
 
 def resolve_categories(data, cand, source_text, categories_cfg):
@@ -508,14 +555,32 @@ def resolve_categories(data, cand, source_text, categories_cfg):
     return final, guessed
 
 
-def build_content(paragraphs, call_to_action, image_url, source_url):
+def pick_image(cfg, theme):
+    """Generic stock image for the story's theme. A theme whose file is not in
+    assets/ yet falls back to the default image, so adding files is enough."""
+    images = cfg.get("images") or {}
+    base = str(images.get("base_url", "")).rstrip("/")
+    for entry in ((images.get("themes") or {}).get(str(theme or "").strip().lower()),
+                  images.get("default")):
+        if not entry or not entry.get("file") or not base:
+            continue
+        if os.path.exists(os.path.join(ROOT, "assets", entry["file"])):
+            return f"{base}/{entry['file']}", entry.get("alt", "")
+    return None, ""
+
+
+def build_content(paragraphs, call_to_action, image, source_url):
     blocks = []
+    image_url, image_alt = image
     if image_url:
-        blocks.append('<!-- wp:image -->\n<figure class="wp-block-image">'
-                      f'<img src="{html.escape(image_url)}" alt="Illustration of enterprise operations and planning"/>'
+        blocks.append('<!-- wp:image {"sizeSlug":"large"} -->\n<figure class="wp-block-image size-large">'
+                      f'<img src="{html.escape(image_url)}" alt="{html.escape(image_alt)}"/>'
                       '</figure>\n<!-- /wp:image -->')
     blocks.extend(f"<!-- wp:paragraph -->\n<p>{html.escape(p, quote=False)}</p>\n<!-- /wp:paragraph -->"
                   for p in paragraphs)
+    blocks.append('<!-- wp:separator -->\n<hr class="wp-block-separator has-alpha-channel-opacity"/>'
+                  "\n<!-- /wp:separator -->")
+    # The anchor is the hidden duplicate-check fingerprint: keep it on this closing paragraph.
     anchor = source_fingerprint(source_url)
     blocks.append(f'<!-- wp:paragraph {{"anchor":"{anchor}"}} -->\n'
                   f'<p id="{anchor}"><strong>{html.escape(call_to_action, quote=False)}'
@@ -728,7 +793,7 @@ def process_article(cand, key, ctx):
             return mark(state, key, cand, "exists_in_wp", persist, wp_id=existing)
 
     source_text = gather_source_text(cand, article)
-    data, reused = write_summary(ctx["ai"], ctx["model"], cand, source_text, ctx["cfg"])
+    data, reused, banned = write_summary(ctx["ai"], ctx["model"], cand, source_text, ctx["cfg"])
 
     if ctx["sources"].get(cand["source"], {}).get("require_erp_relevance") and data.get("erp_relevant") is False:
         log.info("  skipped: not about ERP or business software")
@@ -758,14 +823,18 @@ def process_article(cand, key, ctx):
     if len(source_text) < 600:
         notes.append("Limited source material")
     title = clean_text(data["headline"])
-    content = build_content(data["paragraphs"], data["call_to_action"],
-                            ctx["settings"].get("article_image_url"), cand["url"])
+    image = pick_image(ctx["cfg"], data.get("image_theme"))
+    content = build_content(data["paragraphs"], data["call_to_action"], image, cand["url"])
     excerpt = clean_text(data.get("excerpt", ""))[:300]
 
     log.info("  new headline: %s", title)
     log.info("  categories:   %s", ", ".join(categories) or "(none - WordPress default)")
+    # Notes go only to the GitHub run summary, never into the WordPress post.
     if reused:
         notes.append("Wording needs review")
+    if banned:
+        notes.append("Style needs review: " + ", ".join(banned[:5]))
+    log.info("  image:        %s (theme: %s)", image[0] or "none", data.get("image_theme") or "-")
     for note in notes:
         log.info("  editorial review: %s", note)
 

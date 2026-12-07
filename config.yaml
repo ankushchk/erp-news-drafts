@@ -4,14 +4,56 @@ settings:
   max_age_days: 3
   daily_category_minimum: 10
   daily_category_target: 12
-  summary_words: "300-450"
-  article_image_url: https://raw.githubusercontent.com/ankushchk/erp-news-drafts/master/assets/erp-operations.png
+  summary_words: "550-800"
   model: gpt-6-luna
   request_delay_seconds: 2
   skip_undated: true
   already_covered_sources:
     # Manually drafted in WordPress as post 1416.
     - https://erp.today/unit4-links-cfo-ai-planning-to-workforce-data/
+
+# Generic images shown at the top of each draft. The AI picks the theme that fits the story.
+# To add a theme's image, put the file in assets/ with the name below and push it:
+# until the file exists, that theme uses the default image. Use images you own or licensed.
+images:
+  base_url: https://raw.githubusercontent.com/ankushchk/erp-news-drafts/master/assets
+  default:
+    file: erp-operations.png
+    alt: Operations team reviewing ERP dashboards beside an automated warehouse
+  themes:
+    manufacturing:
+      file: theme-manufacturing.jpg
+      alt: Factory floor with production machinery
+    supply_chain:
+      file: theme-supply-chain.jpg
+      alt: Warehouse shelves and logistics operations
+    finance:
+      file: theme-finance.jpg
+      alt: Finance team reviewing financial reports
+    cloud_platform:
+      file: theme-cloud.jpg
+      alt: Data centre server racks representing cloud software
+    ai:
+      file: theme-ai.jpg
+      alt: Abstract illustration of artificial intelligence in business software
+    people_hr:
+      file: theme-people.jpg
+      alt: Employees collaborating in a modern office
+    retail:
+      file: theme-retail.jpg
+      alt: Retail store shelves and checkout
+    funding_deals:
+      file: theme-deals.jpg
+      alt: Business leaders shaking hands after a deal
+    security:
+      file: theme-security.jpg
+      alt: Padlock symbol over a network representing cybersecurity
+    events:
+      file: theme-events.jpg
+      alt: Audience at a technology conference keynote
+    general:
+      file: erp-operations.png
+      alt: Operations team reviewing ERP dashboards beside an automated warehouse
 
 sources:
   - name: ERP Today
