@@ -40,6 +40,13 @@ sources:
     max_links: 8
     link_pattern: '^https://www\.ifs\.com/(?:news|press-releases)/[^/?#]+/?$'
 
+  - name: IFS Community Announcements
+    category: IFS
+    require_erp_relevance: true
+    listing: https://community.ifs.com/announcements-278?sort=publishedAt
+    max_links: 8
+    link_pattern: '^https://community\.ifs\.com/announcements-278/[^/?#]+$'
+
   - name: Dynamics 365 Blog
     category: MICROSOFT
     require_erp_relevance: true
@@ -62,7 +69,8 @@ sources:
   - name: Sage News
     category: SAGE
     require_erp_relevance: true
-    listing: https://www.sage.com/en-us/news/
+    feed: https://www.sage.com/en-us/blog/feed/
+    listing: https://www.sage.com/en-us/news/press-releases/
     max_links: 8
     link_pattern: '^https://www\.sage\.com/en-us/(?:news|company/digital-newsroom)/[0-9][^?#]+'
 
