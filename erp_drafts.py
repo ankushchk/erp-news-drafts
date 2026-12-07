@@ -793,7 +793,14 @@ def process_article(cand, key, ctx):
             return mark(state, key, cand, "exists_in_wp", persist, wp_id=existing)
 
     source_text = gather_source_text(cand, article)
-    data, reused, banned = write_summary(ctx["ai"], ctx["model"], cand, source_text, ctx["cfg"])
+    cached = state["items"].get(key, {}).get("draft")
+    if cached:
+        # Written on an earlier run and set aside: reuse it instead of paying OpenAI again.
+        log.info("  using the article written on an earlier run")
+        data = cached["data"]
+        reused, banned = cached.get("reused", []), cached.get("banned", [])
+    else:
+        data, reused, banned = write_summary(ctx["ai"], ctx["model"], cand, source_text, ctx["cfg"])
 
     if ctx["sources"].get(cand["source"], {}).get("require_erp_relevance") and data.get("erp_relevant") is False:
         log.info("  skipped: not about ERP or business software")
@@ -815,7 +822,10 @@ def process_article(cand, key, ctx):
         log.info("  skipped: no configured WordPress category matches the story")
         return mark(state, key, cand, "not_relevant", persist)
     if primary in ctx["drafted_categories"]:
-        log.info("  deferred: %s already has a draft in this run", primary or "uncategorized")
+        log.info("  deferred: %s already has a draft today - saved for a later day", primary)
+        published = cand["published"].isoformat() if cand.get("published") else None
+        mark(state, key, cand, "deferred", persist, primary_category=primary, published=published,
+             draft={"data": data, "reused": reused, "banned": banned})
         return None
     notes = []
     if not categories or guessed or str(data.get("category_confidence", "")).lower() == "low":
@@ -849,6 +859,7 @@ def process_article(cand, key, ctx):
     cat_ids = [ctx["wp_cats"][c.lower()] for c in categories if c.lower() in ctx["wp_cats"]]
     post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids)
     entry["edit"] = ctx["wp"].edit_link(post_id)
+    state["items"].get(key, {}).pop("draft", None)
     mark(state, key, cand, "drafted", persist, wp_id=post_id, headline=title,
          primary_category=primary)
     log.info("  ✔ draft created: %s", entry["edit"])
@@ -1004,8 +1015,19 @@ def main():
         if key in covered_sources:
             log.info("  skipped: this source is already covered by an editorial draft (%s)", cand["url"])
             continue
-        if state["items"].get(key, {}).get("status") in FINAL_STATUSES:
+        record = state["items"].get(key, {})
+        if record.get("status") in FINAL_STATUSES:
             continue
+        if record.get("status") == "deferred":
+            # Set aside earlier because its category was already covered: no fetch, no AI call
+            # while that is still true, and drop it once it is too old.
+            published = parse_date(record.get("published") or "")
+            if published and now_utc() - published > ctx["max_age"]:
+                record.pop("draft", None)
+                mark(state, key, cand, "too_old", ctx["persist"])
+                continue
+            if record.get("primary_category") in ctx["drafted_categories"]:
+                continue
         if cand["published"] and now_utc() - cand["published"] > ctx["max_age"]:
             mark(state, key, cand, "too_old", ctx["persist"])
             continue
