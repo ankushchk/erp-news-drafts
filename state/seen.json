@@ -686,6 +686,46 @@
    "updated": "2026-12-06T07:39:18+00:00",
    "url": "https://erpnews.com/sap-ai-agents-japan/"
   },
+  "erpnews.com/sap-december-2026-security-update": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your organization coordinate security updates when a fix affects both a customer-facing system and its cloud platform? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP rated flaws in Commerce Cloud yForms and the Kyma API Gateway 10.0, alongside critical fixes across databases, trade systems and development tools.",
+     "headline": "SAP Assigns Maximum Risk Scores to Commerce Cloud and Kyma Access Flaws",
+     "image_theme": "security",
+     "paragraphs": [
+      "SAP gave two access-control vulnerabilities its maximum Common Vulnerability Scoring System rating of 10.0 in its December 8, 2026 security release. One concerns yForms in SAP Commerce Cloud; the other affects the API Gateway module used with SAP BTP, Kyma runtime. Organizations running both products need to assess the commerce and platform environments separately.",
+      "The release contains 32 new security notes and two GitHub security advisories. SAP also updated four previously published notes. Eight entries are rated Critical, including an amended customer relationship management fix with a 9.9 score that first appeared in November.",
+      "The yForms flaw, CVE-2026-120171, applies to systems using the COM_CLOUD 2211-JDK21 release line. SAP’s vulnerability information says a configuration problem could expose a component outside its intended environment, allowing a person without an account to carry out actions normally restricted to authorized users, such as editing content. SAP Note 3847861 gives Commerce Cloud operators the reference for checking the installed build and identifying the required correction.",
+      "Addressing yForms is not the only Commerce Cloud maintenance task in this release. SAP also lists a certificate-validation weakness in Note 3846764, rated 9.1, and Node.js vulnerabilities affecting the JavaScript storefront in Note 3854530, rated 8.1. Both entries apply to the same release line, so commerce teams should check whether those components are present as well as determine whether yForms is in use.",
+      "For Kyma environments, the affected item is the API Gateway module installed in individual clusters. SAP Note 3850693 addresses CVE-2026-120164 in module releases up to and including 3.12.1, while the Kyma project advisory identifies 3.12.2 as the corrected release. The flaw could let an unauthenticated person read or alter backend data through a service configured to require authentication.",
+      "Platform administrators can compare the module version in each production cluster with the fixed release. Application owners can map services that depend on the gateway and check that legitimate access still works after the change. Recording the cluster, module version and dependent service in the maintenance record gives the teams specific items to verify when they confirm the update.",
+      "Other high-rated items affect SAP Global Trade Services, SAP HANA and SAP Web Dispatcher. The Global Trade Services entry concerns bundled component SEEBURGER BIS 6.7 and carries a 9.8 score; SAP HANA’s network protocol handler issue is rated 9.1 and could stop the indexserver process while exposing some data held in memory. SAP Web Dispatcher administrators should review Note 3808549, rated 9.0, if their system meets the stated configuration conditions.",
+      "Development teams also have generator updates to consider. SAP rated the Cloud SDK OpenAPI Generator flaw 9.6; its advisory marks versions from 1.41.0 to below 4.9.2 as affected and names 4.9.2 as corrected. A separate advisory covers the OData Generator documentation in SDK version 4.9.1 and identifies 4.10.0 as the corrected version.",
+      "Four revisions may reopen work that teams previously marked complete. Three relate to November issues: an authorization check in S4CRM, Note 3834842, rated 9.9, and two SAP NetWeaver Internet Graphics Service notes, 3809953 and 3809934. The remaining revision updates February’s SAP Document Management System Note 3678417, so administrators can compare the current guidance with the version recorded in their maintenance tickets."
+     ]
+    },
+    "reused": [
+     "32 new security notes and two github security",
+     "version 4 9 1 and identifies 4 10",
+     "9 9 and two sap netweaver internet graphics"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-08T11:09:19+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "SAP Rates Flaws in Commerce Cloud yForms and Kyma API Gateway 10.0",
+   "updated": "2026-12-08T13:31:04+00:00",
+   "url": "https://erpnews.com/sap-december-2026-security-update/"
+  },
   "erpnews.com/sap-ecc-extended-maintenance-cost-2028": {
    "source": "ERP News",
    "status": "too_old",
@@ -809,6 +849,45 @@
    "updated": "2026-12-08T04:09:50+00:00",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/"
   },
+  "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you keep account pricing and fulfillment rules consistent across ecommerce, sales staff and branch counters? Share your experience in the comments.",
+     "categories": [
+      "MICROSOFT"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Microsoft is adding multi-outlet purchasing, trade counter sales and agent connections to Dynamics 365 Commerce, with several features still in preview.",
+     "headline": "Microsoft adds B2B sales and agent features to Dynamics 365 Commerce",
+     "image_theme": "supply_chain",
+     "paragraphs": [
+      "Microsoft is adding capabilities to Dynamics 365 Commerce for manufacturers and distributors selling through business accounts. The additions cover direct and distributor-led sales, purchasing across multiple outlets, and in-person trade counter transactions. Microsoft also has two agent-related components in preview: a Commerce point-of-sale experience for trade counters and a Commerce server that connects compatible agents with business functions.",
+      "The platform supports manufacturer, distributor and buyer account relationships, including cases where a customer buys from both a manufacturer and a distributor. Sellers can set different prices, product catalogs and inventory for accounts, and direct buyers to approved distributors or wholesalers. The setup is intended to reflect the agreements and channel arrangements that shape B2B orders, rather than treating each transaction as a standalone consumer sale.",
+      "For customers buying on behalf of several branches, stores or franchises, a single contact can place orders for multiple authorized outlets. The system distinguishes the person submitting an order from the organization making the purchase, then applies the selected outlet’s pricing, catalog, credit limit and delivery rules. Order templates, quick entry, bulk ordering and access to previous orders are also available to support repeat purchases.",
+      "The trade counter point-of-sale features, which are in preview, are aimed at wholesalers, distributors and equipment dealers. Staff can find a business account and buyer, assemble large orders using bulk or quick-add functions, and check promised availability at branches and distribution centers. The cart displays item margins, while price changes or discounts that exceed margin limits require manager approval. Staff can also send orders for priority warehouse picking, charge them to a customer account with a purchase order reference, and invoice them at the counter.",
+      "Microsoft connects these sales functions with Dynamics 365 ERP capabilities. A shared pricing engine can apply trade agreements, volume tiers, rebates and customer-specific price lists from quote through invoice. Buyers can view promised stock across warehouses and channels using the ERP inventory service, while orders from different channels are managed in Dynamics 365 Supply Chain Management. Microsoft says this can help demand forecasts reflect actual purchasing activity.",
+      "Kent Building Supplies is one example of the approach. The company’s contractor business handles wholesale prices negotiated by product, project or volume. Through headless commerce, it extends Dynamics 365 accounts receivable, pricing, inventory and loyalty functions into its B2B ecommerce experience, allowing contractors to see their negotiated product prices online.",
+      "Microsoft is also preparing Dynamics 365 Commerce and ERP MCP servers to connect Copilot and compatible agents with business data and processes. The Commerce server is in preview and provides access to functions used for product discovery, stock checks, shopping carts, promotions, checkout and order activity; the ERP server covers information and processes such as pricing, orders and procurement. Business skills and Work IQ can add company procedures and context from email, meetings and documents, while Dynamics 365 security, permissions, rules and audit functions govern agent access. ERP teams evaluating the capabilities should check how their account structures, pricing rules and fulfillment processes are represented, and note which components remain in preview."
+     ]
+    },
+    "reused": [
+     "can apply trade agreements volume tiers rebates and",
+     "orders from different channels are managed in dynamics",
+     "extends dynamics 365 accounts receivable pricing inventory and",
+     "such as pricing orders and procurement business skills"
+    ]
+   },
+   "primary_category": "MICROSOFT",
+   "published": "2026-12-07T17:00:00+00:00",
+   "source": "Dynamics 365 Blog",
+   "status": "deferred",
+   "title": "B2B commerce with Dynamics 365: Simplify complex buying",
+   "updated": "2026-12-08T13:33:12+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying/"
+  },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available": {
    "source": "Dynamics 365 Blog",
    "status": "too_old",
@@ -850,6 +929,71 @@
    "title": "What’s new in Dynamics 365 Human Resources",
    "updated": "2026-12-08T04:03:16+00:00",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "What’s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth",
+   "updated": "2026-12-08T13:33:54+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "What’s new in Dynamics 365 Supply Chain Management: Build operations that adapts faster than your markets shift",
+   "updated": "2026-12-08T13:33:54+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which customer-service tasks in Outlook or Teams would you trust an agent to handle, and which should require human review? Share your view in the comments.",
+     "categories": [
+      "MICROSOFT"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Microsoft has put Service Agent in Microsoft 365 into public preview, with tools for handling customer requests across apps and connecting to CRM systems.",
+     "headline": "Microsoft opens its cross-app service agent to public preview",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Microsoft has released Service Agent in Microsoft 365 in Frontier Public Preview. The agent is designed to help employees handle customer requests within Microsoft 365 apps, coordinating follow-up and issue resolution while giving organizations oversight of its work.",
+      "The product is aimed at service tasks that fall to employees outside dedicated support teams. Microsoft says customer interactions often take place in tools such as Outlook and Teams, where staff may otherwise rely on manual processes and scattered information to respond. The agent is intended to bring service functions into those existing workspaces.",
+      "Service Agent can sort incoming requests, draft or send responses, manage follow-ups and track issues toward resolution in Outlook and Teams. Organizations can choose whether a person reviews its work or whether it acts without that step, depending on the task being assigned.",
+      "Administrators and managers can provide approved company knowledge, communication guidance and escalation procedures for the agent to follow. Managers can review its actions and decisions, examine performance data and make corrections. The system can use those corrections as guidance for later interactions and identify areas where its knowledge is incomplete.",
+      "The agent is built to work continuously with its own identity, memory, skills, tools and monitoring. Shared mailboxes and team collaboration features are intended to bring requests, relevant information and specialist input into a common workflow, rather than leaving coordination to individual employees.",
+      "Organizations can also connect service activity to CRM and other business systems. Microsoft cites Dynamics 365 scenarios and integrations using Model Context Protocol through Agent 365. Teams can define task-specific skills by describing a job in natural language, reviewing the proposed inputs and sample output, then approving the skill for use.",
+      "Grupo Águia Branca is using the agent to coordinate work between teams, manage follow-ups and route questions to specialists, according to Thiago do Couto, the company’s Head of Data and Artificial Intelligence. He said the company has received requests to extend the tool to other customer-facing groups.",
+      "Microsoft says the product is built on Agent 365 and WorkIQ, with identity and security controls for autonomous service activity. It is also making capabilities behind Service Agent available to supported agents across its portfolio, which come with their own identities, protected resources and access to productivity applications.",
+      "The preview is available through the Microsoft Frontier Program. A participating tenant needs a Microsoft 365 Copilot or E7 license, and administrators must set a Copilot Credits spending policy that covers the agent and its accountable user. They can activate it in the Microsoft 365 admin center, then create an instance from the agent templates in Microsoft Teams and configure it for their needs.",
+      "Service Agent in Microsoft Copilot remains available under existing user licensing for employees who want to ask questions, find customer information or start CRM actions in Copilot Chat. Microsoft says future work will focus on spotting service needs during everyday tasks, keeping CRM and other records current, reusing knowledge from communications, and coordinating activity across email, Teams, service and sales."
+     ]
+    },
+    "reused": [
+     "service agent in microsoft 365 in frontier public",
+     "continuously with its own identity memory skills tools",
+     "needs service agent in microsoft copilot remains available"
+    ]
+   },
+   "primary_category": "MICROSOFT",
+   "published": "2026-12-07T16:00:00+00:00",
+   "source": "Dynamics 365 Blog",
+   "status": "deferred",
+   "title": "Service Agent in Microsoft 365: Scale customer service across your organization",
+   "updated": "2026-12-08T13:33:54+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service": {
+   "headline": "Microsoft adds planning, mobile and asset features to Dynamics 365 Field Service",
+   "primary_category": "MICROSOFT",
+   "source": "Dynamics 365 Blog",
+   "status": "drafted",
+   "title": "What’s new in Dynamics 365 Field Service: Improve service performance and unlock new revenue opportunities",
+   "updated": "2026-12-08T13:31:50+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service/",
+   "wp_id": 1454
   },
   "news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda": {
    "source": "SAP News",
@@ -1025,6 +1169,20 @@
    "title": "COP31: After Antalya, the Economy Leads",
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/"
+  },
+  "news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
+   "updated": "2026-12-08T13:31:04+00:00",
+   "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/"
+  },
+  "news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration",
+   "updated": "2026-12-08T13:32:27+00:00",
+   "url": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/"
   },
   "news.sap.com/2026/12/redwood-keeps-sap-background-processes-running": {
    "source": "SAP News",
@@ -1647,6 +1805,42 @@
    "updated": "2026-12-08T04:12:36+00:00",
    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
   },
+  "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When assessing an AI-agent workload, which matters most in your experience: response speed, token cost or predictable computing capacity? Share your view in the comments.",
+     "categories": [
+      "AI",
+      "VC NEWS"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Inco AI raised $45 million to expand its AI inference service, which uses agents to tune model workloads and computing resources.",
+     "headline": "Inco AI secures $45 million to improve inference for agent workloads",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Inco AI has raised $45 million in a seed round to expand a service that adjusts how AI models handle inference workloads. The Palo Alto startup uses AI agents to monitor how its customers’ models run and to tune the computing resources involved. B Capital, E14 and Tectonic led the round.",
+      "Inference is the process of running a model to produce an answer, often one token at a time. When an AI agent sends a model long streams of information, generating those tokens can take more time and computing power. Inco’s approach aims to improve efficiency for each workload, since performance can depend on the model, the chips and the available memory.",
+      "One technique the company uses is speculative decoding. A smaller model predicts several upcoming tokens, then a larger model checks those predictions together, rather than generating each token in sequence. Inco’s service builds on DFlash, a free, open-source framework based on research from Zhijian Liu’s lab at UC San Diego.",
+      "Inco says it has modified DFlash and built agents to adjust how models are served in real time. The agents examine different parts of the computing process, including chips, memory, software kernels and the models themselves, to identify where a workload is slowing down. Lucas Liebenwein and Zhijian Liu, both MIT alumni, started the company roughly six months before the funding announcement.",
+      "Inco says its optimization work raised a robotics customer’s video-processing throughput from a few hundred hours of video per week to more than 1,000 hours per day. The company also reports processing about 4 trillion tokens daily. Enterprises and AI-focused companies account for 70% to 80% of that volume, according to Inco.",
+      "The company’s pricing varies by customer size. Smaller customers pay by the token, with discounts available for larger-volume commitments, while Inco sells dedicated inference capacity to its biggest customers. Liebenwein said the company’s revenue run rate had nearly doubled each month since August, but Inco did not disclose revenue or its customer count.",
+      "The new funding is intended to pay for more computing capacity and engineering hires. Inco says it wants to limit the amount of infrastructure it owns, using rented computing resources or running its software on customer hardware when appropriate. The company must also weigh the cost of unused chips against the expense of renting extra capacity when demand rises.",
+      "Other companies are pursuing inference optimization, including AutoInference, Asari AI, Fireworks AI and AWS. Inco’s CEO has pointed to engineering experience gained from serving customers as a potential distinction, given that some underlying research is publicly available. For ERP teams assessing AI-agent workloads, this case highlights practical evaluation points: processing speed, token costs and how a provider handles capacity when demand fluctuates."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-08T11:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "updated": "2026-12-08T13:32:27+00:00",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -1654,5 +1848,6 @@
    "updated": "2026-12-08T04:13:56+00:00",
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
- }
+ },
+ "last_completed_live_date": "2026-12-08"
 }
