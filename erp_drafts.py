@@ -967,6 +967,17 @@ def main():
     settings = cfg["settings"]
     dry_run = env_flag("DRY_RUN", True)  # safe default
     check_connections = env_flag("CHECK_CONNECTIONS", False)
+    state = load_state()
+    editorial_date = now_utc().astimezone(EDITORIAL_TZ).date()
+    if (not dry_run and not check_connections and env_flag("SKIP_COMPLETED_DAY", False)
+            and state.get("last_completed_live_date") == editorial_date.isoformat()):
+        message = f"ERP News already completed a live run on {editorial_date} IST."
+        log.info(message)
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a", encoding="utf-8") as f:
+                f.write(f"{message}\n")
+        return
     daily_target = int(settings.get("daily_category_target", 12))
     try:
         max_new = int(os.environ.get("MAX_NEW") or daily_target)
@@ -998,8 +1009,6 @@ def main():
                 f.write(f"## Connection check\n\n{message}\n")
         return
 
-    state = load_state()
-    editorial_date = now_utc().astimezone(EDITORIAL_TZ).date()
     covered_today = daily_coverage(state, editorial_date, cfg["categories"], wp, wp_cats)
     ctx = {"cfg": cfg, "settings": settings, "state": state, "persist": not dry_run,
            "dry_run": dry_run, "wp": wp, "wp_cats": wp_cats, "model": model,
@@ -1066,6 +1075,9 @@ def main():
     write_step_summary(results, dry_run, fatal, ctx)
     if fatal:
         sys.exit(1)
+    if not dry_run:
+        state["last_completed_live_date"] = editorial_date.isoformat()
+        save_state(state)
 
 
 if __name__ == "__main__":
