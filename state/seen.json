@@ -1,5 +1,117 @@
 {
  "items": {
+  "acumatica.com/corporate-newsroom/press-releases/acumatica-2026-r2-release-with-embedded-ai": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica 2026 R2 Enables Mid-Market Businesses to Work Smarter with Embedded AI",
+   "updated": "2026-12-08T04:03:26+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/acumatica-2026-r2-release-with-embedded-ai/"
+  },
+  "acumatica.com/corporate-newsroom/press-releases/acumatica-names-jason-james-chief-information-officer": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica Names Jason James Chief Information Officer",
+   "updated": "2026-12-08T04:10:11+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/acumatica-names-jason-james-chief-information-officer/"
+  },
+  "acumatica.com/corporate-newsroom/press-releases/acumatica-to-sponsor-joe-gibbs-racing": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica to Sponsor Joe Gibbs Racing in Three 2027 NASCAR Cup Series Races",
+   "updated": "2026-12-08T04:09:29+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/acumatica-to-sponsor-joe-gibbs-racing/"
+  },
+  "acumatica.com/corporate-newsroom/press-releases/awards-fall-2026": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica Called Out for Industry Leadership in Customer Satisfaction, Business Impact, and Sustainability",
+   "updated": "2026-12-08T04:09:57+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/awards-fall-2026/"
+  },
+  "acumatica.com/corporate-newsroom/press-releases/capability-center-hyderabad-india": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica Opens Global Capability Center in Hyderabad, India",
+   "updated": "2026-12-08T04:11:42+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/capability-center-hyderabad-india/"
+  },
+  "acumatica.com/corporate-newsroom/press-releases/official-erp-solution-for-prca": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica Named Official ERP Solution for the Professional Rodeo Cowboys Association and National Finals Rodeo",
+   "updated": "2026-12-08T04:07:55+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/official-erp-solution-for-prca/"
+  },
+  "acumatica.com/corporate-newsroom/press-releases/sponsorship-of-carlee-otero": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica Builds on Professional Rodeo Relationship with Sponsorship of Carlee Otero",
+   "updated": "2026-12-08T04:04:44+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/sponsorship-of-carlee-otero/"
+  },
+  "acumatica.com/corporate-newsroom/press-releases/sponsorship-of-professional-bull-riders-t-j-gray-and-jace-trosclairo": {
+   "source": "Acumatica Newsroom",
+   "status": "too_old",
+   "title": "Acumatica Bolsters PRCA Rodeo Engagement with Sponsorship of Professional Bull Riders T.J. Gray and Jace Trosclair",
+   "updated": "2026-12-08T04:06:01+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/sponsorship-of-professional-bull-riders-t-j-gray-and-jace-trosclairo/"
+  },
+  "community.ifs.com/announcements-278/celebrating-our-ifs-community-heroes-of-2025-64650": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Celebrating Our IFS Community Heroes of 2025 In 2025, our IFS Community soared to new heights, welcoming 4,112 new members and reaching the incredible milestone of 28,000 strong. Our vibrant mix now includes 48% customers, 24% partners, and 22% IFSers. Every new member brings a unique spark to our community, making our collective journey richer and more dynamic. When you invite a colleague to join, you’re not just growing our numbers - you’re opening the door to new perspectives, fresh ideas, and meaningful connections. Each post, reply, and like is more than just activity - it’s a sign of someone reaching out, sharing knowledge, or lending a helping hand Your contributions - big or small - help shape the IFS Community into a place where everyone can thrive. Thanks to our amazing contributors, we slashed our average response time by 57% compared to 2024. Our members also raised an impressive 1,614 ideas this year, with 161 out of all ideas delivered in 2025 - proof that your input truly shapes our solutions. Celebrating Standout",
+   "updated": "2026-12-08T04:09:20+00:00",
+   "url": "https://community.ifs.com/announcements-278/celebrating-our-ifs-community-heroes-of-2025-64650"
+  },
+  "community.ifs.com/announcements-278/customer-communication-upcoming-retirement-of-the-nginx-ingress-controller-65679": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Customer Communication: Upcoming Retirement of the NGINX Ingress Controller We would like to inform you of an upcoming platform change relating to the retirement of the current NGINX‑based ingress controller, 3rd party software that is used within our Kubernetes environments. This update is part of our ongoing work to ensure the platform remains secure, reliable, and aligned with industry‑standard technologies. Why is this change happeningThe upstream NGINX ingress controller is reaching end‑of‑life and will no longer receive regular updates from March 2026. While the solution has been stable and widely used for many years, its retirement means that ongoing updates will stop.It’s important to emphasize:There is no immediate customer action. NGINX ingress has been long‑established and dependable. In line with best practice, the Kubernetes cluster and therefore the Ingress should be deployed behind network‑level protections (e.g., firewalls and application gateways), further reducing exposure.However, to maintain long‑term security, supportability, and complianc",
+   "updated": "2026-12-08T04:11:35+00:00",
+   "url": "https://community.ifs.com/announcements-278/customer-communication-upcoming-retirement-of-the-nginx-ingress-controller-65679"
+  },
+  "community.ifs.com/announcements-278/customer-office-newsletter-69636": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Customer Office Newsletter How can I subscribe to the Customer Office Newsletter?",
+   "updated": "2026-12-08T04:10:04+00:00",
+   "url": "https://community.ifs.com/announcements-278/customer-office-newsletter-69636"
+  },
+  "community.ifs.com/announcements-278/important-notice-for-remote-customers-using-access-studio-to-integrate-with-the-ifs-ai-platform-63898": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Important Notice for Remote Customers Using Access Studio to Integrate with the IFS AI Platform News Starting from 27th November, all IFS Cloud remote customers who use Access Studio to manage security configurations within the IFS AI platform will no longer need to complete a separate login process.You can now launch Access Studio directly using your Lifecycle Experience Center (LEC) login credentials.",
+   "updated": "2026-12-08T04:09:49+00:00",
+   "url": "https://community.ifs.com/announcements-278/important-notice-for-remote-customers-using-access-studio-to-integrate-with-the-ifs-ai-platform-63898"
+  },
+  "community.ifs.com/announcements-278/introducing-ai-answers-in-the-ifs-community-64925": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Introducing AI Answers in the IFS Community The newly introduced AI answers in the IFS Community is an AI powered search that surfaces quick and conversational answers pulled from community posts and other community related sources. You can now input query into the search text field on the Community and click Generate to view AI summary/answers. The answer panel has two key elements - AI Answer panel: Answer to your question based on community posts. It is a summarized conversational response generated from community posts. Source Snippets: Additional context or relevant sources. Each snippet includes a short excerpt from original content. How to get the best results from AI Answers Below are best practices to get accurate and relevant answers when using AI Answers: Be specific with your search/question Avoid broad or one-word searches. The feature performs best when queries include meaningful detail. For example: A more structured query like shown below allows AI answers to generate a focused summary and surface topics s",
+   "updated": "2026-12-08T04:07:46+00:00",
+   "url": "https://community.ifs.com/announcements-278/introducing-ai-answers-in-the-ifs-community-64925"
+  },
+  "community.ifs.com/announcements-278/introducing-ifs-ai-discussion-65769": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Introducing IFS.AI - Discussion Introducing IFS.AI - Discussion We’re excited to introduce IFS.AI - Discussion, a new dedicated space in the Community for conversations around AI and machine learning across IFS solutions.This section brings together customers, partners, and IFS experts to:Ask questions about IFS AI capabilities Share real‑world use cases and experiences Exchange ideas, best practices, and lessons learned Help each other get more value from AI within IFSTo encourage knowledge sharing and recognize contributions, we’ve introduced new AI‑specific Community badges.Every time your reply is marked as a Best Answer in this section, you’ll progress through the IFS.AI Contributor badge levels, awarded automatically as your impact grows:IFS.AI Contributor – 1 Best Answer IFS.AI Contributor – Level 2 – 5 Best Answers IFS.AI Knowledge Specialist – 10 Best Answers IFS.AI Trusted Contributor – 25 Best Answers IFS.AI Subject Matter Expert – 50 Best AnswersIn addition, each month we’ll spotlight one member as the IF",
+   "updated": "2026-12-08T04:05:13+00:00",
+   "url": "https://community.ifs.com/announcements-278/introducing-ifs-ai-discussion-65769"
+  },
+  "community.ifs.com/announcements-278/planned-maintenance-notice-life-cycle-support-lcs-16-may-2026-66610": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Planned Maintenance Notice: Life Cycle Support (LCS) – 16 May 2026 Dear Customer / Partner, Planned Maintenance for Life Cycle Support (LCS) Solution: Saturday 16th May 2026 02:30am-12:30pm UTC IFS will be undertaking planned maintenance on LCS to facilitate infrastructure changes and improvements. When: Saturday 16th May 2026 2:30am-12:30pm UTC As such, the entire Life Cycle Support (LCS) Solution, including Customer Engagement Center (CEC) / Internet Support Center (ISC) and Partner web will be unavailable during the periods shown above. IPE will only be available in offline mode Please, refresh your browser cache the first time you login to the LCS Internal web, Partner Web or Customer Engagement Center(CEC) / Internet Support Center (ISC) after it is available again.",
+   "updated": "2026-12-08T04:03:56+00:00",
+   "url": "https://community.ifs.com/announcements-278/planned-maintenance-notice-life-cycle-support-lcs-16-may-2026-66610"
+  },
+  "community.ifs.com/announcements-278/sign-up-for-our-training-courses-exclusively-available-for-ifs-unleashed-attendees-51962": {
+   "source": "IFS Community Announcements",
+   "status": "too_old",
+   "title": "Sign up for our Training Courses exclusively available for IFS Unleashed attendees! The IFS Unleashed Training courses are designed to enhance your expertise and help you make the most of IFS Cloud. A new course has been added due to popular demand and we’re expecting all sessions to sell out – so book your space fast! The available training courses are: · IFS Cloud for Manufacturers: Elevate your manufacturing expertise, increase operational efficiency, and drive sustainability. · User Experience Tailoring in IFS Cloud: Customize the user experience to make your users feel at home. · Mastering IFS Cloud Build Place: Gain total control over customer solution management. · Technical Experience Tailoring in IFS Cloud: Simplify configurations and enhance your technical proficiency. · Unlock the Power of Workflows in IFS Cloud: Master business process automation with effective workflow configurations. Learn more about each course here or check out the agenda at ifsunleashed.com Each course is priced at $999 and offers a transformative learni",
+   "updated": "2026-12-08T04:03:16+00:00",
+   "url": "https://community.ifs.com/announcements-278/sign-up-for-our-training-courses-exclusively-available-for-ifs-unleashed-attendees-51962"
+  },
   "computerweekly.com/blog/data-matters/how-ai-is-changing-the-way-enterprises-get-work-done": {
    "source": "Computer Weekly",
    "status": "too_old",
@@ -210,14 +322,134 @@
    "updated": "2026-12-06T07:40:00+00:00",
    "url": "https://www.computerweekly.com/opinion/Software-architecture-as-the-first-line-of-climate-defence"
   },
+  "deltek.com/company/news/deltek-announces-fy-2027-top-opportunities-for-federal-contractors": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Deltek Announces FY 2027 Top Opportunities for Federal Contractors",
+   "updated": "2026-12-08T04:07:53+00:00",
+   "url": "https://www.deltek.com/company/news/deltek-announces-fy-2027-top-opportunities-for-federal-contractors/"
+  },
+  "deltek.com/company/news/deltek-appoints-heather-larkin-as-chief-financial-officer-and-elevates-tracy-schampers-to-chief-legal-and-administrative-officer": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Deltek Appoints Heather Larkin as Chief Financial Officer and Elevates Tracy Schampers to Chief Legal and Administrative Officer",
+   "updated": "2026-12-08T04:10:09+00:00",
+   "url": "https://www.deltek.com/company/news/deltek-appoints-heather-larkin-as-chief-financial-officer-and-elevates-tracy-schampers-to-chief-legal-and-administrative-officer/"
+  },
+  "deltek.com/company/news/deltek-earns-global-recognition-for-its-leadership-development-and-global-mentoring-programs": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Deltek Earns Recognition for Its Leadership Development and Global Mentoring Programs",
+   "updated": "2026-12-08T04:09:27+00:00",
+   "url": "https://www.deltek.com/company/news/deltek-earns-global-recognition-for-its-leadership-development-and-global-mentoring-programs/"
+  },
+  "deltek.com/company/news/deltek-introduces-robust-services-proposal-pricing-capabilities-for-government-contractors": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Deltek Introduces Robust Services Proposal Pricing Capabilities for Government Contractors",
+   "updated": "2026-12-08T04:11:40+00:00",
+   "url": "https://www.deltek.com/company/news/deltek-introduces-robust-services-proposal-pricing-capabilities-for-government-contractors/"
+  },
+  "deltek.com/company/news/deltek-named-a-2026-nvtc-tech100-honoree": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Deltek Named a 2026 NVTC Tech100 Honoree for the Ninth Consecutive Year",
+   "updated": "2026-12-08T04:09:55+00:00",
+   "url": "https://www.deltek.com/company/news/deltek-named-a-2026-nvtc-tech100-honoree/"
+  },
+  "deltek.com/company/news/deltek-wins-2026-tsia-star-award-for-future-ready-workforce": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Deltek Wins 2026 TSIA STAR Award for Future-Ready Workforce",
+   "updated": "2026-12-08T04:05:59+00:00",
+   "url": "https://www.deltek.com/company/news/deltek-wins-2026-tsia-star-award-for-future-ready-workforce/"
+  },
+  "deltek.com/company/news/in-the-news": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Media & Analyst Coverage",
+   "updated": "2026-12-08T04:04:42+00:00",
+   "url": "https://www.deltek.com/company/news/in-the-news/"
+  },
+  "deltek.com/company/news/nucleus-research-recognizes-deltek-as-an-expert-2026": {
+   "source": "Deltek News",
+   "status": "too_old",
+   "title": "Nucleus Research Recognizes Deltek as an Expert, Highlighting AI Capabilities, User Experience, and Commitment to Security and Compliance",
+   "updated": "2026-12-08T04:03:23+00:00",
+   "url": "https://www.deltek.com/company/news/nucleus-research-recognizes-deltek-as-an-expert-2026/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/epicor-announces-vohra-ceo": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "8/11/2026 Epicor Announces Vaibhav Vohra as Chief Executive Officer",
+   "updated": "2026-12-08T04:09:52+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-announces-vohra-ceo/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/epicor-appoints-barger-cro": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "6/9/2026 Epicor Appoints Rachel Barger as Chief Revenue Officer",
+   "updated": "2026-12-08T04:11:37+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-appoints-barger-cro/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/epicor-indago-wms-karmak-fusion-certification": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "6/16/2026 Epicor Indago Warehouse Management System Achieves Certified Integration with Karmak Fusion",
+   "updated": "2026-12-08T04:10:06+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-indago-wms-karmak-fusion-certification/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/epicor-named-leader-2026-idc-marketscape-worldwide-ai-enabled-manufacturing-erp": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "11/5/2026 Epicor Named a Leader in the 2026 IDC MarketScape for Worldwide AI-Enabled Manufacturing ERP",
+   "updated": "2026-12-08T04:03:19+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-named-leader-2026-idc-marketscape-worldwide-ai-enabled-manufacturing-erp/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/epicor-prism-launches-across-anz": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "8/2/2026 Epicor Prism Launches Across Australia and New Zealand, Bringing Embedded, Industry-Specific AI to Manufacturers and Distributors",
+   "updated": "2026-12-08T04:05:55+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-prism-launches-across-ANZ/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/epicor-prism-launches-across-latin-america": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "8/21/2026 Epicor Prism Launches Across Latin America, Bringing Embedded, Industry-Specific AI to Manufacturers and Distributors",
+   "updated": "2026-12-08T04:04:38+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-prism-launches-across-latin-america/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/epicor-welcomes-conveyance-solutions": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "9/15/2026 Epicor welcomes Conveyance Solutions to its ANZ Partner Program",
+   "updated": "2026-12-08T04:09:23+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-welcomes-conveyance-solutions/"
+  },
+  "epicor.com/en-us/newsroom/news-releases/prism-launches-across-european-markets": {
+   "source": "Epicor Newsroom",
+   "status": "too_old",
+   "title": "6/23/2026 Epicor Prism Launches Across European Markets, Bringing Embedded, Industry-Specific AI to Manufacturers",
+   "updated": "2026-12-08T04:07:49+00:00",
+   "url": "https://www.epicor.com/en-us/newsroom/news-releases/prism-launches-across-european-markets/"
+  },
   "erp.today/after-saps-github-incident-security-experts-outline-practical-steps-customers-can-take": {
-   "attempts": 1,
-   "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Fafter-saps-github-incident-security-experts-outline-practical-steps-customers-can-take&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "too_old",
    "title": "After SAP’s GitHub Incident, Security Experts Outline Practical Steps Customers Can Take",
-   "updated": "2026-12-06T07:39:04+00:00",
+   "updated": "2026-12-08T04:05:10+00:00",
    "url": "https://erp.today/after-saps-github-incident-security-experts-outline-practical-steps-customers-can-take/"
+  },
+  "erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois": {
+   "headline": "Illinois EPIC Launch Follows State-Specific Changes to SAP Child Support System",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Build for the Audit Before You Build the System: Lessons From Adapting a Certified SAP Child Support System for Illinois",
+   "updated": "2026-12-08T04:02:44+00:00",
+   "url": "https://erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois/",
+   "wp_id": 1450
   },
   "erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds": {
    "source": "ERP Today",
@@ -287,6 +519,16 @@
    "updated": "2026-12-06T07:38:23+00:00",
    "url": "https://erp.today/unit4-links-cfo-ai-planning-to-workforce-data/"
   },
+  "erp.today/why-erp-systems-require-a-unique-ai-strategy": {
+   "headline": "ERP-Connected AI Calls for Controls Beyond General Enterprise Guidance",
+   "primary_category": "AI",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Why ERP Systems Require a Unique AI Strategy",
+   "updated": "2026-12-08T04:07:00+00:00",
+   "url": "https://erp.today/why-erp-systems-require-a-unique-ai-strategy/",
+   "wp_id": 1452
+  },
   "erp.today/workday-plans-native-payroll-expansion-across-seven-markets": {
    "headline": "Workday targets seven additional countries for payroll software",
    "source": "ERP Today",
@@ -310,6 +552,89 @@
    "updated": "2026-12-06T07:38:52+00:00",
    "url": "https://erpnews.com/california-saas-tax-avalara-survey/"
   },
+  "erpnews.com/datologyai-series-b-enterprise-ai-training": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When evaluating a custom AI model, which matters more in your experience: the training cost, the expert effort, or response speed in the finished feature? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "DatologyAI raised $100 million at a $1 billion valuation, with Thomson Reuters among the customers using its data preparation technology for model training.",
+     "headline": "DatologyAI Secures $100 Million for Enterprise AI Training Data Work",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "DatologyAI has raised $100 million in a Series B round that values the AI training data company at $1 billion. Bain Capital Ventures and New Enterprise Associates led the financing, announced Dec. 7. The company’s work is already in use at Thomson Reuters, which prepared material from legal and news archives to train a model used for document review in CoCounsel Legal.",
+      "Battery Ventures and HRT Ventures joined the round as new investors. Amplify Partners, Felicis and Radical Ventures also invested again, and Hudson River Trading is a DatologyAI customer. The company said it will use the funding to increase its research and engineering capacity and support more customer deployments around the world.",
+      "Datology Curation Studio, the company’s data preparation product, can operate inside a customer’s private cloud or on DatologyAI’s own infrastructure. It reviews source material for duplicates and poor-quality content, then selects items suited to the training task. The system can also create additional examples based on the selected sources.",
+      "Customers can use the prepared dataset to adapt an existing model or build a model from the beginning. That gives teams a way to choose between starting with a model that already exists and training a new one, while drawing on material selected for a particular use. Thomson Reuters began its project with an open-weight model.",
+      "The Thomson Reuters source collection included public and proprietary information: case law, contracts, statutes, news and professional guidance. DatologyAI said the team distilled that material into a training set of 200 billion tokens from a broader pool of more than 19 trillion. The work was done in Thomson Reuters’ cloud account.",
+      "The selected data included legal documents and examples created from them, as well as general-purpose content. That broader material was included to retain capabilities the starting model had already acquired. The project therefore combined task-specific legal sources with content intended to preserve the model’s existing skills.",
+      "DatologyAI estimates that computing for the final training run cost about $450,000. Thomson Reuters has described a separate $40 million investment in the model project, covering staff as well as computing resources. Hundreds of subject matter experts took part, including in defining the model’s intended learning and assessing its responses, so the two amounts describe different parts of the work.",
+      "Thomson Reuters first put the model to work in Tabular Analysis, a CoCounsel Legal feature for reviewing documents at scale. The product uses multiple models, with Thomson’s model handling selected tasks. In a November update, Thomson Reuters said it had tested the model elsewhere in its software portfolio and found further uses it expects to integrate in 2027.",
+      "One issue identified during use is response time: extended reasoning can slow the model’s answers. Thomson Reuters is working on a version that completes tasks with fewer tokens. For ERP and other enterprise software teams assessing similar work, the reported figures distinguish the compute bill for one training run from the wider investment in people and resources, while the deployment update points to latency and model integration as practical areas to track."
+     ]
+    },
+    "reused": [
+     "raised 100 million in a series b round",
+     "that values the ai training data company at",
+     "1 billion bain capital ventures and new enterprise",
+     "in cocounsel legal battery ventures and hrt ventures",
+     "case law contracts statutes news and professional guidance",
+     "in tabular analysis a cocounsel legal feature for"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-07T20:46:53+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "DatologyAI Raises $100 Million to Help Companies Train AI on Their Own Data",
+   "updated": "2026-12-08T04:07:43+00:00",
+   "url": "https://erpnews.com/datologyai-series-b-enterprise-ai-training/"
+  },
+  "erpnews.com/esker-synergy-agent-studio-finance": {
+   "draft": {
+    "banned": [
+     "synergy"
+    ],
+    "data": {
+     "call_to_action": "When you configure finance automation, which decisions do you keep subject to human approval? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Esker’s Synergy Agent Studio lets finance administrators define AI agent instructions, data access and permitted actions, with credit review as an example.",
+     "headline": "Esker Adds Administrator Controls for Finance AI Agents",
+     "image_theme": "finance",
+     "paragraphs": [
+      "Esker announced Synergy Agent Studio on December 2, a tool that lets finance teams set instructions and define the permissions of AI agents. Administrators can express those instructions in everyday language and tailor an agent to company rules. Esker’s credit review example shows how a team could apply its own lending standards while keeping decisions that need human judgment with an analyst.",
+      "The studio is part of Esker’s Synergy Agentic Framework, which coordinates work in source-to-pay and order-to-cash processes. Authorized administrators can adjust an existing finance-focused agent, set different goals and directions for it, or describe an agent from scratch without coding. The announcement puts configuration in the hands of staff responsible for deciding how agents should operate within finance workflows.",
+      "For a credit review, an administrator provides the company’s policy and defines how the Credit Analyst Agent should use it. The agent weighs a customer’s payment behavior against the company’s exposure to that account. When the review points to a concern, it can identify the account and recommend a next step for an analyst to consider.",
+      "The agent’s permitted actions are a separate part of the setup. A company can allow access to information needed to form a recommendation while requiring a person to approve a sensitive action. In Esker’s example, the agent stops at recommending a course of action; the credit analyst remains responsible for decisions requiring judgment.",
+      "Administrators can also determine which tools an agent may use and what data it can access. Esker says teams can review a record of agent activity, which can help them examine how a case was handled. The announcement describes configuration and oversight options, but it does not set out a general release date for the studio.",
+      "Esker places its workflow software alongside ERP systems, which it describes as the source of financial data and accounting entries. The company’s November announcement about supplier payment risk and Microsoft Copilot showed a finance user asking about expected payments, opening invoices related to a possible delay and starting follow-up through an Esker workflow. Agent Studio concerns the earlier configuration of the policies, data access and permissions that guide an agent in such processes.",
+      "The quality and availability of information remain relevant to the credit use case. In an August 2026 survey of 338 finance leaders, including 137 CFOs, Esker found that 96% reported barriers to widening AI’s role in decision-making. Data quality was cited by 48% of respondents, while 42% pointed to inadequate connections between finance systems and AI tools. Credit recommendations depend on the account exposure and payment records available to the agent, as well as on the policy instructions administrators provide.",
+      "Esker has not named a customer using Agent Studio in production or reported how often analysts accept its recommendations. It also has not published figures on time saved in credit reviews. Finance teams assessing the announcement can look at how agent instructions relate to their policies, what information the agent can use and which decisions remain subject to human approval."
+     ]
+    },
+    "reused": [
+     "esker announced synergy agent studio on december 2",
+     "source to pay and order to cash processes"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-07T17:36:35+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Esker Gives Finance Teams Control Over How AI Agents Apply Company Policy",
+   "updated": "2026-12-08T04:09:18+00:00",
+   "url": "https://erpnews.com/esker-synergy-agent-studio-finance/"
+  },
   "erpnews.com/ikea-made4net-store-fulfillment": {
    "headline": "[CHECK CATEGORY] Ingka says Made4net system is active at 25 IKEA locations",
    "source": "ERP News",
@@ -325,6 +650,16 @@
    "title": "Klipboard Updates ERP One With AI Agents for Stock Checks and Purchase Orders",
    "updated": "2026-12-06T07:38:57+00:00",
    "url": "https://erpnews.com/klipboard-erp-one-ai-agents/"
+  },
+  "erpnews.com/rimini-street-share-buybacks-2026": {
+   "headline": "Rimini Street Reports About $15 Million in 2026 Stock Repurchases",
+   "primary_category": "VC NEWS",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Rimini Street Triples 2026 Share Buybacks to $15 Million",
+   "updated": "2026-12-08T04:11:32+00:00",
+   "url": "https://erpnews.com/rimini-street-share-buybacks-2026/",
+   "wp_id": 1453
   },
   "erpnews.com/rk-rose-krieger-solidworks-sap-cloud-erp": {
    "headline": "[CHECK WORDING] RK Rose+Krieger Links CAD Product Data With Its SAP Cloud ERP Project",
@@ -358,6 +693,43 @@
    "updated": "2026-12-06T07:39:10+00:00",
    "url": "https://erpnews.com/sap-ecc-extended-maintenance-cost-2028/"
   },
+  "erpnews.com/sap-global-finance-steiger-behrendt": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your organization coordinate regional finance leadership with investor relations during executive changes? Share your view in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP will move Alexandra Steiger into commercial finance and Germany’s CFO role, while Sebastian Behrendt adds investor relations to his global finance remit.",
+     "headline": "SAP Assigns Steiger to Commercial Finance and Behrendt to Investor Relations",
+     "image_theme": "finance",
+     "paragraphs": [
+      "SAP will change the responsibilities of two senior finance executives in February 2027. Alexandra Steiger, currently responsible for investor relations, will lead commercial finance and SAP’s global community of CFOs, while Sebastian Behrendt will take over investor relations alongside his global finance role.",
+      "The changes were announced on December 7 and affect the finance organization led by SAP Group CFO Dominik Asam. Steiger will also become CFO for Germany. Steiger and Behrendt will both continue reporting to Asam.",
+      "For Steiger, the move shifts her focus from communicating SAP’s performance to investors to working with commercial finance teams and finance leaders across the company’s markets. SAP said that giving commercial finance a dedicated leader is linked to its customer priorities as its AI software portfolio expands.",
+      "Steiger joined SAP in July 2024 as global head of investor relations. Before joining, she worked in investment research at Goldman Sachs, covering U.S. internet companies, and in equity research at UBS.",
+      "Behrendt joined SAP in 2008 and previously held the CFO post for Middle and Eastern Europe. He became chief controlling officer in 2018, then took on the global finance leadership role in 2023.",
+      "His global remit has included procurement, finance services and finance leaders in SAP’s regions and markets, in addition to controlling. With investor relations added to that scope, the teams responsible for internal financial planning and communications with shareholders and analysts will report to one executive.",
+      "SAP said the arrangement is intended to give management and capital markets a consistent account of the company’s financial results. ERP teams can watch for how the transition affects coordination between regional finance leaders, commercial finance and investor communications; the announcement does not describe further changes to those teams’ operations."
+     ]
+    },
+    "reused": [
+     "the finance organization led by sap group cfo",
+     "to its customer priorities as its ai software"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-07T18:15:24+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "SAP Reshapes Global Finance Roles for Alexandra Steiger and Sebastian Behrendt",
+   "updated": "2026-12-08T04:03:13+00:00",
+   "url": "https://erpnews.com/sap-global-finance-steiger-behrendt/"
+  },
   "erpnews.com/sap-s4hana-overtakes-ecc-japan-survey": {
    "source": "ERP News",
    "status": "too_old",
@@ -373,6 +745,914 @@
    "updated": "2026-12-07T04:37:27+00:00",
    "url": "https://erpnews.com/sapinsider-cloud-erp-survey-2026/",
    "wp_id": 1426
+  },
+  "infor.com/news/infor-and-anthropic-announce-partnership": {
+   "source": "Infor News",
+   "status": "too_old",
+   "title": "Press Release Infor and Anthropic Announce Partnership That Turns Insights into Actions for Manufacturing Operations November 12, 2026 4 minute read Manufacturers can connect Claude to Infor’s industry-specific applications to ask questions, get answers, and take approved actions within Claude",
+   "updated": "2026-12-08T04:05:57+00:00",
+   "url": "https://www.infor.com/news/infor-and-anthropic-announce-partnership"
+  },
+  "infor.com/news/infor-appoints-yuka-kanemitsu-as-president-and-representative-director-of-infor-japan": {
+   "source": "Infor News",
+   "status": "too_old",
+   "title": "Press Release Infor Appoints Yuka Kanemitsu as President and Representative Director of Infor Japan to Accelerate Industry Cloud Growth and AI-Driven Business Transformation August 5, 2026 3 minute read Experienced technology executive to lead Infor's next phase of growth in Japan, helping customers modernize operations through industry-specific cloud solutions, AI, and deep industry expertise.",
+   "updated": "2026-12-08T04:04:40+00:00",
+   "url": "https://www.infor.com/news/infor-appoints-yuka-kanemitsu-as-president-and-representative-director-of-infor-japan"
+  },
+  "infor.com/news/infor-leader-6th-consecutive-year-2026-gartner-mq-cloud-erp-product-centric": {
+   "source": "Infor News",
+   "status": "too_old",
+   "title": "Bulletin Infor Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud ERP for Product-Centric Enterprises November 6, 2026 Infor has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud ERP for Product-Centric Enterprises, marking its sixth consecutive year as a Leader.",
+   "updated": "2026-12-08T04:07:51+00:00",
+   "url": "https://www.infor.com/news/infor-leader-6th-consecutive-year-2026-gartner-mq-cloud-erp-product-centric"
+  },
+  "infor.com/news/infor-named-leader-2026-gartner-wfm-technology": {
+   "source": "Infor News",
+   "status": "too_old",
+   "title": "Bulletin Infor Named a Leader in the 2026 Gartner® Magic Quadrant™ for Workforce Management (WFM) Technology September 16, 2026 4 minute read Recognition reflects Infor's workforce orchestration capabilities across manufacturing, healthcare and other frontline industries",
+   "updated": "2026-12-08T04:09:25+00:00",
+   "url": "https://www.infor.com/news/infor-named-leader-2026-gartner-wfm-technology"
+  },
+  "infor.com/news/infor-unveils-its-expanded-infor-industry-ai": {
+   "source": "Infor News",
+   "status": "too_old",
+   "title": "Press Release Infor Unveils Its Expanded Infor Industry AI as New Global Research Finds Off-the-Shelf AI Falls Short for Two Out of Three Businesses October 6, 2026 6 minute read Infor's next-generation agentic architecture is built with industry-specific context, security, and auditability that generic AI doesn’t have",
+   "updated": "2026-12-08T04:03:21+00:00",
+   "url": "https://www.infor.com/news/infor-unveils-its-expanded-infor-industry-ai"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/05/microsoft-dynamics-365-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-erp-for-service-centric-enterprises": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Microsoft Dynamics 365 named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud ERP for Service-Centric Enterprises",
+   "updated": "2026-12-08T04:12:12+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/05/microsoft-dynamics-365-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-erp-for-service-centric-enterprises/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/06/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-erp-for-product-centric-enterprises": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud ERP for Product-Centric Enterprises",
+   "updated": "2026-12-08T04:11:35+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/06/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-erp-for-product-centric-enterprises/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/10/microsoft-is-named-a-leader-in-2026-gartner-magic-quadrant-for-crm-customer-engagement-center": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Microsoft is named a Leader in 2026 Gartner® Magic Quadrant™ for CRM Customer Engagement Center",
+   "updated": "2026-12-08T04:10:04+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/10/microsoft-is-named-a-leader-in-2026-gartner-magic-quadrant-for-crm-customer-engagement-center/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
+   "updated": "2026-12-08T04:09:50+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Business Applications in Work IQ is now generally available",
+   "updated": "2026-12-08T04:12:36+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Microsoft Contact Center Intelligence now generally available: Transform customer interactions",
+   "updated": "2026-12-08T04:09:20+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/dynamics-365-activate-erp-crm-migration": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Move beyond legacy ERP and CRM with Dynamics 365 Activate",
+   "updated": "2026-12-08T04:05:13+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/dynamics-365-activate-erp-crm-migration/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/unlock-new-possibilities-for-dynamics-365-erp-with-work-iq-and-business-skills": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "Unlock new possibilities for Dynamics 365 ERP with Work IQ and business skills",
+   "updated": "2026-12-08T04:07:46+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/19/unlock-new-possibilities-for-dynamics-365-erp-with-work-iq-and-business-skills/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/30/dynamics-365-finance-whats-new": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "What’s new in Dynamics 365 Finance: Greater financial agility for a more resilient and profitable business",
+   "updated": "2026-12-08T04:03:56+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/30/dynamics-365-finance-whats-new/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations": {
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "What’s new in Dynamics 365 Human Resources",
+   "updated": "2026-12-08T04:03:16+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/"
+  },
+  "news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "AI Is Changing the First Job: Why Youth Employment Belongs on Every Business Agenda",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/"
+  },
+  "news.sap.com/2026/11/bestseller-turned-fragmented-workforce-data-into-trusted-people-intelligence": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "How Bestseller Turned Fragmented Workforce Data into Trusted People Intelligence",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/bestseller-turned-fragmented-workforce-data-into-trusted-people-intelligence/"
+  },
+  "news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/"
+  },
+  "news.sap.com/2026/11/five-rules-creating-supply-chains-that-can-take-a-hit": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Who Wins the Next Disruption: Five Rules for Creating Supply Chains that Can Take a Hit",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/five-rules-creating-supply-chains-that-can-take-a-hit/"
+  },
+  "news.sap.com/2026/11/gxp-compliance-life-sciences-sap-raising-standard": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "GxP Compliance in Life Sciences Is Non-Negotiable: SAP Is Raising the Standard",
+   "updated": "2026-12-08T04:14:19+00:00",
+   "url": "https://news.sap.com/2026/11/gxp-compliance-life-sciences-sap-raising-standard/"
+  },
+  "news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "How the Atlas Copco Group Makes Skills Visible Throughout the Organization",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization/"
+  },
+  "news.sap.com/2026/11/how-sap-concur-helps-san-francisco-49ers-take-game-global": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "From Melbourne to Mexico: How SAP Concur and AI Help the San Francisco 49ers Take Their Game Global",
+   "updated": "2026-12-08T04:13:03+00:00",
+   "url": "https://news.sap.com/2026/11/how-sap-concur-helps-san-francisco-49ers-take-game-global/"
+  },
+  "news.sap.com/2026/11/how-sap-helps-accelerate-india-growth": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "How SAP Is Helping Accelerate India’s Growth",
+   "updated": "2026-12-08T04:09:47+00:00",
+   "url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/"
+  },
+  "news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "How SAP and Microsoft Innovate Together to Deliver AI Value for the Enterprise",
+   "updated": "2026-12-08T04:12:36+00:00",
+   "url": "https://news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise/"
+  },
+  "news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "How SAP Store Certification Turns into Customer Trust for Vertex",
+   "updated": "2026-12-08T04:12:12+00:00",
+   "url": "https://news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex/"
+  },
+  "news.sap.com/2026/11/interview-sindhu-gangadharan-sap-labs-india": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Interview with Sindhu Gangadharan: “I Want People to Say ‘That Idea Started in India’”",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/interview-sindhu-gangadharan-sap-labs-india/"
+  },
+  "news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Less Code, More Context: How AI Is Reshaping the Developer Role",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role/"
+  },
+  "news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
+   "updated": "2026-12-08T04:10:01+00:00",
+   "url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/"
+  },
+  "news.sap.com/2026/11/order-management-built-straight-into-sap-dataxstream": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Order Management Built Straight into SAP",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/order-management-built-straight-into-sap-dataxstream/"
+  },
+  "news.sap.com/2026/11/sap-completes-acquisition-of-techwolf": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "SAP Completes Acquisition of TechWolf",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/"
+  },
+  "news.sap.com/2026/11/sap-named-leader-idc-marketscape-supply-chain-assessments": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Advancing Supply Chain Planning: SAP Named a Leader in Multiple 2026 IDC MarketScape Assessments",
+   "updated": "2026-12-08T04:13:56+00:00",
+   "url": "https://news.sap.com/2026/11/sap-named-leader-idc-marketscape-supply-chain-assessments/"
+  },
+  "news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "SAP and planqc Bring Quantum Computing into Business Processes",
+   "updated": "2026-12-08T04:11:32+00:00",
+   "url": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/"
+  },
+  "news.sap.com/2026/11/sap-recognized-gartner-peer-insights-talent-acquisition": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "SAP Recognized as a Customers’ Choice in the 2026 Gartner Peer Insights™ Voice of the Customer for Talent Acquisition (Recruiting) Suites",
+   "updated": "2026-12-08T04:13:40+00:00",
+   "url": "https://news.sap.com/2026/11/sap-recognized-gartner-peer-insights-talent-acquisition/"
+  },
+  "news.sap.com/2026/11/sap-store-private-offers-sct-software": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
+   "updated": "2026-12-08T04:09:18+00:00",
+   "url": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/"
+  },
+  "news.sap.com/2026/11/takeda-turns-to-sap-erp-digital-transformation": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Takeda Turns to SAP S/4HANA to Support Digital Transformation",
+   "updated": "2026-12-08T04:13:27+00:00",
+   "url": "https://news.sap.com/2026/11/takeda-turns-to-sap-erp-digital-transformation/"
+  },
+  "news.sap.com/2026/11/thomas-saueressig-to-leave-sap-executive-board": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Thomas Saueressig to Leave SAP Executive Board",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/thomas-saueressig-to-leave-sap-executive-board/"
+  },
+  "news.sap.com/2026/11/why-enterprise-architecture-is-becoming-key-to-successful-ai": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Why Enterprise Architecture Is Becoming Key to Successful AI",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/11/why-enterprise-architecture-is-becoming-key-to-successful-ai/"
+  },
+  "news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
+   "updated": "2026-12-08T04:07:43+00:00",
+   "url": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/"
+  },
+  "news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Helping Build India’s Future with Inclusive Social Impact Investments",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/"
+  },
+  "news.sap.com/2026/12/cop31-after-antalya-economy-leads": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "COP31: After Antalya, the Economy Leads",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/"
+  },
+  "news.sap.com/2026/12/redwood-keeps-sap-background-processes-running": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Keeping SAP’s Background Processes Running",
+   "updated": "2026-12-08T04:03:13+00:00",
+   "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/"
+  },
+  "news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
+   "updated": "2026-12-08T04:05:10+00:00",
+   "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+  },
+  "news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+   "updated": "2026-12-08T04:03:54+00:00",
+   "url": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/"
+  },
+  "news.sap.com/2026/12/sap-holiday-shopping-season-2026": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/"
+  },
+  "news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge": {
+   "source": "SAP News",
+   "status": "too_old",
+   "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/"
+  },
+  "qad.com/press-release/aphena-pharma-solutions-goes-live-on-qad-adaptive-erp-putting-its-enterprise-on-a-modern-foundation-built-for-action": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "Aphena Pharma Solutions Goes Live on QAD Adaptive ERP, Putting Its Enterprise on a Modern Foundation Built for Action",
+   "updated": "2026-12-08T04:04:46+00:00",
+   "url": "https://www.qad.com/press-release/aphena-pharma-solutions-goes-live-on-qad-adaptive-erp-putting-its-enterprise-on-a-modern-foundation-built-for-action"
+  },
+  "qad.com/press-release/qad-recognized-as-a-major-player-in-idc-marketscape-worldwide-ai-enabled-direct-spend-2026-vendor-assessment": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD Recognized as a Major Player in IDC MarketScape: Worldwide AI-Enabled Direct Spend 2026 Vendor Assessment",
+   "updated": "2026-12-08T04:06:03+00:00",
+   "url": "https://www.qad.com/press-release/qad-recognized-as-a-major-player-in-idc-marketscape-worldwide-ai-enabled-direct-spend-2026-vendor-assessment"
+  },
+  "qad.com/press-release/qad-redzone-brings-champions-of-manufacturing-to-munich-accelerates-dach-growth": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD | Redzone Brings Champions of Manufacturing to Munich, Accelerates DACH Growth",
+   "updated": "2026-12-08T04:09:59+00:00",
+   "url": "https://www.qad.com/press-release/qad-redzone-brings-champions-of-manufacturing-to-munich-accelerates-dach-growth"
+  },
+  "qad.com/press-release/qad-redzone-closes-the-gap-between-the-shop-floor-and-the-top-floor": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD | Redzone Closes the Gap Between the Shop Floor and the Top Floor",
+   "updated": "2026-12-08T04:11:44+00:00",
+   "url": "https://www.qad.com/press-release/qad-redzone-closes-the-gap-between-the-shop-floor-and-the-top-floor"
+  },
+  "qad.com/press-release/qad-redzone-joins-the-national-association-of-manufacturers": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD | Redzone Joins the National Association of Manufacturers",
+   "updated": "2026-12-08T04:03:28+00:00",
+   "url": "https://www.qad.com/press-release/qad-redzone-joins-the-national-association-of-manufacturers"
+  },
+  "qad.com/press-release/qad-redzone-partners-with-pwc-belgium-to-accelerate-manufacturing-transformation-across-europe": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD | Redzone Partners with PwC Belgium to Accelerate Manufacturing Transformation Across Europe",
+   "updated": "2026-12-08T04:09:31+00:00",
+   "url": "https://www.qad.com/press-release/qad-redzone-partners-with-pwc-belgium-to-accelerate-manufacturing-transformation-across-europe"
+  },
+  "qad.com/press-release/qad-redzone-unveils-manufacturing-intelligence-vision-and-major-innovations-across-its-manufacturing-platform-at-its-annual-champions-of-manufacturing-event": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD | Redzone Unveils Manufacturing Intelligence Vision and Major Innovations Across Its Manufacturing Platform at its Annual Champions of Manufacturing Event",
+   "updated": "2026-12-08T04:10:13+00:00",
+   "url": "https://www.qad.com/press-release/qad-redzone-unveils-manufacturing-intelligence-vision-and-major-innovations-across-its-manufacturing-platform-at-its-annual-champions-of-manufacturing-event"
+  },
+  "qad.com/press-release/truvant-selects-qad-redzone-to-power-global-transformation-and-build-an-ai-enabled-manufacturing-enterprise": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "Truvant Selects QAD | Redzone to Power Global Transformation and Build an AI-Enabled Manufacturing Enterprise",
+   "updated": "2026-12-08T04:07:57+00:00",
+   "url": "https://www.qad.com/press-release/truvant-selects-qad-redzone-to-power-global-transformation-and-build-an-ai-enabled-manufacturing-enterprise"
+  },
+  "sage.com/en-us/blog/2027-home-health-final-rule-forecast": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "2027 home health final rule: what changes in your forecast",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/2027-home-health-final-rule-forecast/"
+  },
+  "sage.com/en-us/blog/2027-physician-fee-schedule-primary-care-revenue-forecast": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "2027 physician fee schedule: what changes in a primary care group’s forecast",
+   "updated": "2026-12-08T04:12:36+00:00",
+   "url": "https://www.sage.com/en-us/blog/2027-physician-fee-schedule-primary-care-revenue-forecast/"
+  },
+  "sage.com/en-us/blog/ai-accounting": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "AI accounting explained: Uses, benefits, and risks for finance teams",
+   "updated": "2026-12-08T04:03:16+00:00",
+   "url": "https://www.sage.com/en-us/blog/ai-accounting/"
+  },
+  "sage.com/en-us/blog/behavioral-health-cost-reporting-program-level-of-care": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Behavioral health cost reporting by program and level of care",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/behavioral-health-cost-reporting-program-level-of-care/"
+  },
+  "sage.com/en-us/blog/behavioral-health-medicaid-work-requirement-revenue-stress-test": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Medicaid work requirement: how to stress-test a behavioral health revenue forecast",
+   "updated": "2026-12-08T04:14:19+00:00",
+   "url": "https://www.sage.com/en-us/blog/behavioral-health-medicaid-work-requirement-revenue-stress-test/"
+  },
+  "sage.com/en-us/blog/building-the-confidence-to-grow-at-sage-future-for-partners-north-america-fy27": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Building the confidence to grow at Sage Future for Partners North America FY27",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/building-the-confidence-to-grow-at-sage-future-for-partners-north-america-fy27/"
+  },
+  "sage.com/en-us/blog/cash-runway-plan-fqhc-community-health-center-cfo": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Community Health Center Fund through 31 December 2026: a cash runway plan",
+   "updated": "2026-12-08T04:13:56+00:00",
+   "url": "https://www.sage.com/en-us/blog/cash-runway-plan-fqhc-community-health-center-cfo/"
+  },
+  "sage.com/en-us/blog/choosing-financial-management-software-behavioral-health-evaluation-questions": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Financial management software for multi-site behavioral health: what to ask",
+   "updated": "2026-12-08T04:12:12+00:00",
+   "url": "https://www.sage.com/en-us/blog/choosing-financial-management-software-behavioral-health-evaluation-questions/"
+  },
+  "sage.com/en-us/blog/dental-practice-kpis-multi-location-scorecard": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Dental practice KPIs for multi-location groups: a scorecard by location",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/dental-practice-kpis-multi-location-scorecard/"
+  },
+  "sage.com/en-us/blog/enterprise-bi-solutions": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "A buyer’s guide to enterprise business intelligence (BI) solutions",
+   "updated": "2026-12-08T04:13:40+00:00",
+   "url": "https://www.sage.com/en-us/blog/enterprise-bi-solutions/"
+  },
+  "sage.com/en-us/blog/healthcare-finance-system-readiness-check": {
+   "headline": "Healthcare finance teams urged to diagnose close problems before replacing software",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Healthcare finance system readiness: reporting, process, or software?",
+   "updated": "2026-12-08T04:04:35+00:00",
+   "url": "https://www.sage.com/en-us/blog/healthcare-finance-system-readiness-check/",
+   "wp_id": 1451
+  },
+  "sage.com/en-us/blog/how-morning-brew-inc-moves-to-a-two-day-close-as-it-scales": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How quickly does your finance team need franchise-level results to make useful decisions within a quarter? Share your experience in the comments.",
+     "categories": [
+      "Sage Intacct"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Sage Intacct helps Morning Brew Inc. close its books in two days and review business results on the third working day.",
+     "headline": "Morning Brew Inc. gets financial results a day after its two-day close",
+     "image_theme": "finance",
+     "paragraphs": [
+      "Morning Brew Inc. uses Sage Intacct to close its books in two days and give managers access to business insights on the third working day. The finance system supports a company that has expanded from four B2B franchises to more than 20, alongside a flagship newsletter with more than four million daily readers and a social following above 10 million.",
+      "The growth increased transaction volumes and made it harder for the finance team to produce accurate reports across the business. Under the previous system, reporting could require help from consultants or developer time, according to Jordan Schwartz, the company’s finance leader. The team wanted software that could handle its reporting needs without downtime or data being kept in separate silos.",
+      "The finance function also needed to provide a clearer view of performance across the company’s franchises. Andrew Warner, Senior Director of Strategic Finance, said the business needs to assess investment in channels as it pursues further growth. Schwartz works with departments across the company, using financial information to help operators and senior leaders make decisions.",
+      "Morning Brew Inc. selected Sage Intacct because the finance team wanted a system it could use from the start of implementation. Schwartz said the two-day close leaves little room for mistakes or delays. With results available on the third working day, the team can review performance during the quarter and make adjustments when individual franchise profit and loss statements point to opportunities.",
+      "Sage Intacct’s reporting lets the team organize information through parent-child relationships and choose specific dimensions or report across them. The company can add a franchise or cost center without coding, according to the case study. That gives finance a way to extend reporting as the business adds operations, while providing leaders with franchise-level financial views.",
+      "The system also connects to other software through APIs, allowing the team to sync data from multiple systems. A connection between Sage Intacct and the company’s customer relationship management system has helped automate more billing. Warner reported that days sales outstanding improved by more than 27% this year, while finance staff have less manual oversight to perform.",
+      "For Schwartz, the value of those connections includes time saved and better visibility across systems. The finance team can use that capacity to draw conclusions from its data and help inform business operations, rather than spending as much time assembling reports. Kyle Hagge, Chief of Staff, said technology choices need to support employees’ work while fitting the company’s wider software setup.",
+      "The case shows how Morning Brew Inc. has tied faster financial reporting to the needs of a growing portfolio of franchises. Its finance team now has business-day-three information, flexible reporting dimensions and automated billing processes to support its work with operators. Finance teams considering similar changes can assess whether their own close schedule, franchise reporting and system connections provide information quickly enough for decisions during the quarter."
+     ]
+    },
+    "reused": [
+     "from four b2b franchises to more than 20"
+    ]
+   },
+   "primary_category": "Sage Intacct",
+   "published": "2026-12-07T09:29:35+00:00",
+   "source": "Sage News",
+   "status": "deferred",
+   "title": "How Morning Brew Inc. moves to a two-day close as it scales",
+   "updated": "2026-12-08T04:05:52+00:00",
+   "url": "https://www.sage.com/en-us/blog/how-morning-brew-inc-moves-to-a-two-day-close-as-it-scales/"
+  },
+  "sage.com/en-us/blog/investor-reporting-primary-care-groups-finance": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Investor reporting for growing primary care groups: what to have ready",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/investor-reporting-primary-care-groups-finance/"
+  },
+  "sage.com/en-us/blog/labor-cost-per-visit-home-care-weekly-numbers": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Labor cost per visit: how home care finance teams control overtime by branch",
+   "updated": "2026-12-08T04:11:35+00:00",
+   "url": "https://www.sage.com/en-us/blog/labor-cost-per-visit-home-care-weekly-numbers/"
+  },
+  "sage.com/en-us/blog/mid-market-erp-evaluation": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "ERP evaluation checklist: How to choose the right system",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/mid-market-erp-evaluation/"
+  },
+  "sage.com/en-us/blog/monthly-board-finance-pack-community-health-center": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "The monthly board finance pack for community health centers",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/monthly-board-finance-pack-community-health-center/"
+  },
+  "sage.com/en-us/blog/performance-improvement-plan": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Performance Improvement Plan (PIP): How to write one that works, with a free template",
+   "updated": "2026-12-08T04:13:03+00:00",
+   "url": "https://www.sage.com/en-us/blog/performance-improvement-plan/"
+  },
+  "sage.com/en-us/blog/professional-services-cash-flow-challenges": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Growing fast but short on cash? The cash flow challengesfacing professional services firms",
+   "updated": "2026-12-08T04:07:46+00:00",
+   "url": "https://www.sage.com/en-us/blog/professional-services-cash-flow-challenges/"
+  },
+  "sage.com/en-us/blog/revenue-leakage-professional-services": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Revenue leakage in professional services: Where complex billing creates gaps",
+   "updated": "2026-12-08T04:10:04+00:00",
+   "url": "https://www.sage.com/en-us/blog/revenue-leakage-professional-services/"
+  },
+  "sage.com/en-us/blog/sage-intacct-2026-release-4": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "What’s new in Sage Intacct 2026 Release 4?",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/sage-intacct-2026-release-4/"
+  },
+  "sage.com/en-us/blog/senior-living-accounting-census-billed-revenue-reconciliation": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Senior living accounting: does billed revenue match census each month?",
+   "updated": "2026-12-08T04:09:20+00:00",
+   "url": "https://www.sage.com/en-us/blog/senior-living-accounting-census-billed-revenue-reconciliation/"
+  },
+  "sage.com/en-us/blog/senior-living-accounting-software-vs-care-platform": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Senior living accounting software vs care platform: which system owns which number",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://www.sage.com/en-us/blog/senior-living-accounting-software-vs-care-platform/"
+  },
+  "sage.com/en-us/blog/single-audit-readiness-community-health-center-grant-audit-trail-checklist": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Single audit checklist for community health centers: building the grant audit trail",
+   "updated": "2026-12-08T04:09:50+00:00",
+   "url": "https://www.sage.com/en-us/blog/single-audit-readiness-community-health-center-grant-audit-trail-checklist/"
+  },
+  "sage.com/en-us/blog/warehouse-management-system": {
+   "source": "Sage News",
+   "status": "too_old",
+   "title": "Warehouse management systems: A buyer’s guide",
+   "updated": "2026-12-08T04:13:27+00:00",
+   "url": "https://www.sage.com/en-us/blog/warehouse-management-system/"
+  },
+  "syspro.com/press_release/fairline-yachts-selects-syspro-for-precision-operations": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Fairline Yachts Selects Syspro for Precision Operations",
+   "updated": "2026-12-08T04:06:06+00:00",
+   "url": "https://www.syspro.com/press_release/fairline-yachts-selects-syspro-for-precision-operations/"
+  },
+  "syspro.com/press_release/syspro-adds-unified-product-traceability-for-faster-audits-and-compliance-reporting": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Syspro Adds Unified Product Traceability for Faster Audits and Compliance Reporting",
+   "updated": "2026-12-08T04:04:49+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-adds-unified-product-traceability-for-faster-audits-and-compliance-reporting/"
+  },
+  "syspro.com/press_release/syspro-advances-erp-platform-with-new-quality-management-warehouse-traceability-and-supply-chain-performance-capabilities": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Syspro Advances ERP Platform with New Quality Management, Warehouse Traceability and Supply Chain Performance Capabilities",
+   "updated": "2026-12-08T04:09:34+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-advances-erp-platform-with-new-quality-management-warehouse-traceability-and-supply-chain-performance-capabilities/"
+  },
+  "syspro.com/press_release/syspro-and-nuvei-partner-to-embed-integrated-payments-into-erp-for-manufacturing-and-distribution": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Syspro and Nuvei partner to embed integrated payments into ERP for manufacturing and distribution",
+   "updated": "2026-12-08T04:10:15+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-and-nuvei-partner-to-embed-integrated-payments-into-erp-for-manufacturing-and-distribution/"
+  },
+  "syspro.com/press_release/syspro-launches-new-marketplace-to-help-manufacturers-and-distributors-extend-the-value-of-erp": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Syspro Launches New Marketplace to help Manufacturers and Distributors Extend the Value of ERP",
+   "updated": "2026-12-08T04:11:46+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-launches-new-marketplace-to-help-manufacturers-and-distributors-extend-the-value-of-erp/"
+  },
+  "syspro.com/press_release/syspro-launches-torque-the-industrial-ai-platform-that-transforms-manufacturing-decisions-into-auditable-automatic-action": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Syspro Launches Torque: The Industrial AI Platform That Transforms Manufacturing Decisions into Auditable, Automatic Action",
+   "updated": "2026-12-08T04:03:30+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-launches-torque-the-industrial-ai-platform-that-transforms-manufacturing-decisions-into-auditable-automatic-action/"
+  },
+  "syspro.com/press_release/syspro-named-most-innovative-erp-solution-at-the-manufacturing-supplier-innovation-awards-uk-2026": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Syspro Named Most Innovative ERP Solution at the Manufacturing Supplier Innovation Awards UK 2026",
+   "updated": "2026-12-08T04:07:59+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-named-most-innovative-erp-solution-at-the-manufacturing-supplier-innovation-awards-uk-2026/"
+  },
+  "syspro.com/press_release/syspro-recognized-as-a-leader-by-nucleus-research-in-2026-smb-erp-technology-value-matrix": {
+   "source": "SYSPRO News",
+   "status": "too_old",
+   "title": "Syspro Recognized as a Leader by Nucleus Research in 2026 SMB ERP Technology Value Matrix",
+   "updated": "2026-12-08T04:10:01+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-recognized-as-a-leader-by-nucleus-research-in-2026-smb-erp-technology-value-matrix/"
+  },
+  "techcrunch.com/2026/11/06/sequoia-shutting-down-its-scouts-program-marks-the-end-of-an-era": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Sequoia shutting down its Scouts program marks the end of an era",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/11/06/sequoia-shutting-down-its-scouts-program-marks-the-end-of-an-era/"
+  },
+  "techcrunch.com/2026/11/08/sequoia-partners-reportedly-blindsided-when-roelof-botha-joined-spacex-board": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/11/08/sequoia-partners-reportedly-blindsided-when-roelof-botha-joined-spacex-board/"
+  },
+  "techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Proximal Ventures raises debut fund to back startups bringing AI to drug development",
+   "updated": "2026-12-08T04:09:47+00:00",
+   "url": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/"
+  },
+  "techcrunch.com/2026/11/11/olaf-sakkers-is-betting-he-can-beat-the-emerging-manager-squeeze": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Olaf Sakkers is betting he can beat the emerging-manager squeeze",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/11/11/olaf-sakkers-is-betting-he-can-beat-the-emerging-manager-squeeze/"
+  },
+  "techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Norwest pushes deeper into AI with new $4B fund",
+   "updated": "2026-12-08T04:08:40+00:00",
+   "url": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/"
+  },
+  "techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
+   "updated": "2026-12-08T04:06:45+00:00",
+   "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/"
+  },
+  "techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Helsing backer Plural raises $1.1B to fund Europe’s next moonshots",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/"
+  },
+  "techcrunch.com/2026/11/16/serena-williams-winds-down-her-vc-firm-launches-new-fund-targets-200m": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Serena Williams winds down her VC firm, launches new fund, seeks $200M",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/11/16/serena-williams-winds-down-her-vc-firm-launches-new-fund-targets-200m/"
+  },
+  "techcrunch.com/2026/11/17/stripe-backer-atomico-calls-for-europe-to-own-its-success-stories": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Stripe backer Atomico calls for Europe to own its success stories",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/11/17/stripe-backer-atomico-calls-for-europe-to-own-its-success-stories/"
+  },
+  "techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Spend management platform Payhawk announces $280M raise, 2B valuation",
+   "updated": "2026-12-08T04:14:19+00:00",
+   "url": "https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/"
+  },
+  "techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Anthropic rival says companies can (mostly) skip the pricey models",
+   "updated": "2026-12-08T04:13:40+00:00",
+   "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/"
+  },
+  "techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
+   "updated": "2026-12-08T04:13:27+00:00",
+   "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/"
+  },
+  "techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+   "updated": "2026-12-08T04:05:10+00:00",
+   "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
+  },
+  "techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Africa’s LoftyInc Capital closes $60M fund to back early-stage startups",
+   "updated": "2026-12-08T04:13:03+00:00",
+   "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+  },
+  "techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "updated": "2026-12-08T04:03:54+00:00",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+  },
+  "techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+   "updated": "2026-12-08T04:12:12+00:00",
+   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+  },
+  "techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "Khosla Ventures files to raise more than $6B across three new funds",
+   "updated": "2026-12-08T04:12:36+00:00",
+   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+  },
+  "techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "updated": "2026-12-08T04:10:50+00:00",
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+  },
+  "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": {
+   "source": "TechCrunch AI",
+   "status": "too_old",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  "techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "updated": "2026-12-08T04:10:01+00:00",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+  },
+  "techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": {
+   "source": "TechCrunch AI",
+   "status": "too_old",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+  },
+  "techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": {
+   "source": "TechCrunch AI",
+   "status": "too_old",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
+   "source": "TechCrunch AI",
+   "status": "too_old",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  "techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute": {
+   "source": "TechCrunch AI",
+   "status": "too_old",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "updated": "2026-12-08T04:10:01+00:00",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+  },
+  "techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": {
+   "source": "TechCrunch AI",
+   "status": "too_old",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  "techcrunch.com/2026/12/05/jensen-huang-does-not-recall": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Jensen Huang does not recall",
+   "updated": "2026-12-08T04:14:49+00:00",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+  },
+  "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "updated": "2026-12-08T04:14:19+00:00",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  "techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "updated": "2026-12-08T04:09:47+00:00",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  "techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "updated": "2026-12-08T04:13:56+00:00",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "updated": "2026-12-08T04:08:40+00:00",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+  },
+  "techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+   "updated": "2026-12-08T04:13:40+00:00",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  },
+  "techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "updated": "2026-12-08T04:06:45+00:00",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "updated": "2026-12-08T04:13:03+00:00",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  "techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "updated": "2026-12-08T04:10:50+00:00",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+  },
+  "techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "updated": "2026-12-08T04:03:54+00:00",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+  },
+  "techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "updated": "2026-12-08T04:12:12+00:00",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+  },
+  "techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "updated": "2026-12-08T04:13:27+00:00",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+  },
+  "techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "updated": "2026-12-08T04:05:10+00:00",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+  },
+  "techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "updated": "2026-12-08T04:12:36+00:00",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+  },
+  "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
+   "source": "TechCrunch Venture",
+   "status": "too_old",
+   "title": "How Toyota is betting on a future beyond cars",
+   "updated": "2026-12-08T04:13:56+00:00",
+   "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  }
 }
