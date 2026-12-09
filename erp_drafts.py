@@ -6,13 +6,14 @@ erp_drafts.py - collects new ERP news and creates DRAFT posts on erp-news.com.
   2. Skips anything handled before (state/seen.json) or already in WordPress.
   3. Asks OpenAI for an ORIGINAL summary in its own words + the best category.
   4. Checks the summary doesn't reuse long word-for-word phrases from the source.
-  5. Creates a DRAFT post in WordPress (never published) with a credit link.
+  5. Creates a WordPress draft with a unique featured image.
 
 Secrets come from environment variables; everything else from config.yaml.
 """
 from __future__ import annotations
 
 import datetime as dt
+import base64
 import hashlib
 import html
 import json
@@ -562,29 +563,9 @@ def resolve_categories(data, cand, source_text, categories_cfg):
     return final, guessed
 
 
-def pick_image(cfg, theme):
-    """Generic stock image for the story's theme. A theme whose file is not in
-    assets/ yet falls back to the default image, so adding files is enough."""
-    images = cfg.get("images") or {}
-    base = str(images.get("base_url", "")).rstrip("/")
-    for entry in ((images.get("themes") or {}).get(str(theme or "").strip().lower()),
-                  images.get("default")):
-        if not entry or not entry.get("file") or not base:
-            continue
-        if os.path.exists(os.path.join(ROOT, "assets", entry["file"])):
-            return f"{base}/{entry['file']}", entry.get("alt", "")
-    return None, ""
-
-
-def build_content(paragraphs, call_to_action, image, source_url):
-    blocks = []
-    image_url, image_alt = image
-    if image_url:
-        blocks.append('<!-- wp:image {"sizeSlug":"large"} -->\n<figure class="wp-block-image size-large">'
-                      f'<img src="{html.escape(image_url)}" alt="{html.escape(image_alt)}"/>'
-                      '</figure>\n<!-- /wp:image -->')
-    blocks.extend(f"<!-- wp:paragraph -->\n<p>{html.escape(p, quote=False)}</p>\n<!-- /wp:paragraph -->"
-                  for p in paragraphs)
+def build_content(paragraphs, call_to_action, source_url):
+    blocks = [f"<!-- wp:paragraph -->\n<p>{html.escape(p, quote=False)}</p>\n<!-- /wp:paragraph -->"
+              for p in paragraphs]
     blocks.append('<!-- wp:separator -->\n<hr class="wp-block-separator has-alpha-channel-opacity"/>'
                   "\n<!-- /wp:separator -->")
     # The anchor is the hidden duplicate-check fingerprint: keep it on this closing paragraph.
@@ -598,6 +579,34 @@ def build_content(paragraphs, call_to_action, image, source_url):
 def source_fingerprint(url):
     fingerprint = hashlib.sha256(url_key(url).encode()).hexdigest()[:24]
     return f"erp-news-{fingerprint}"
+
+
+def remove_legacy_image(content, base_url):
+    if not base_url:
+        return content
+    pattern = re.compile(r"<!-- wp:image\b[^>]*-->\s*<figure\b.*?</figure>\s*<!-- /wp:image -->\s*",
+                         re.DOTALL)
+    prefix = base_url.rstrip("/") + "/"
+    return pattern.sub(lambda match: "" if f'src="{prefix}' in match[0] else match[0], content)
+
+
+def featured_image(wp, ai, image_config, slug, headline, theme):
+    existing = wp.find_image(slug)
+    if existing:
+        return existing
+    theme_config = (image_config.get("themes") or {}).get(str(theme or "").strip().lower(), {})
+    prompt = (f"Create an original editorial illustration for this ERP news story: {headline}. "
+              "Depict the technology or working environment in a generic, realistic scene. "
+              "Do not imply it is a photograph of the actual event. "
+              f"{theme_config.get('prompt', '')} {image_config.get('style', '')}")
+    result = ai.images.generate(model=image_config["model"], prompt=prompt,
+                                size=image_config.get("size", "1536x1024"),
+                                n=1, output_format="jpeg", output_compression=82)
+    content = base64.b64decode(result.data[0].b64_json, validate=True)
+    if not content.startswith(b"\xff\xd8"):
+        raise ValueError("Image generation returned an invalid JPEG.")
+    alt = theme_config.get("alt") or "Editorial illustration for an enterprise technology story"
+    return wp.upload_image(slug, content, headline, alt)
 
 
 # ---------------------------------------------------------------- WordPress
@@ -688,9 +697,55 @@ class WordPress:
                 return items[0]["id"]
         return None
 
-    def create_draft(self, title, content, excerpt, category_ids):
+    def find_image(self, slug):
+        response = self._request("GET", "/wp/v2/media", params={"slug": slug, "_fields": "id,slug"})
+        response.raise_for_status()
+        return next((item["id"] for item in self._json(response) if item["slug"] == slug), None)
+
+    def upload_image(self, slug, content, title, alt):
+        response = self._request("POST", "/wp/v2/media",
+                                 data={"slug": slug, "title": title, "alt_text": alt},
+                                 files={"file": (f"{slug}.jpg", content, "image/jpeg")})
+        if response.status_code in (401, 403):
+            raise WPError("WordPress denied featured image upload. The draft account needs upload_files.")
+        response.raise_for_status()
+        return self._json(response)["id"]
+
+    def own_drafts(self):
+        page = 1
+        while True:
+            response = self._request("GET", "/wp/v2/posts", params={
+                "context": "edit", "status": "draft", "per_page": 100, "page": page,
+                "_fields": "id,author,status,title,content,featured_media",
+            })
+            response.raise_for_status()
+            yield from (post for post in self._json(response)
+                        if post["author"] == self.user_id and post["status"] == "draft")
+            if page >= int(response.headers.get("X-WP-TotalPages", 1)):
+                return
+            page += 1
+
+    def update_draft_image(self, post_id, image_id, legacy_prefix):
+        route = f"/wp/v2/posts/{post_id}"
+        response = self._request("GET", route, params={"context": "edit"})
+        response.raise_for_status()
+        post = self._json(response)
+        if post["status"] != "draft" or post["author"] != self.user_id:
+            raise WPError(f"Post {post_id} is no longer an editable scraper draft.")
+        original = post["content"]["raw"]
+        content = remove_legacy_image(original, legacy_prefix)
+        payload = {"featured_media": image_id}
+        if content != original:
+            payload["content"] = content
+        response = self._request("POST", route, json=payload)
+        response.raise_for_status()
+        saved = self._json(response)
+        if saved["status"] != "draft" or saved["featured_media"] != image_id:
+            raise WPError(f"WordPress did not confirm the featured image on draft {post_id}.")
+
+    def create_draft(self, title, content, excerpt, category_ids, image_id):
         payload = {"title": title, "content": content, "excerpt": excerpt,
-                   "status": "draft"}  # hard-coded: this tool never publishes
+                   "status": "draft", "featured_media": image_id}
         if category_ids:
             payload["categories"] = category_ids
         r = self._request("POST", "/wp/v2/posts", json=payload)
@@ -701,6 +756,8 @@ class WordPress:
         if post.get("status") != "draft" or post.get("author") != self.user_id:
             raise WPError(f"WordPress returned an unexpected status or author for post {post.get('id')}. "
                           "Inspect the post before retrying.")
+        if post.get("featured_media") != image_id:
+            raise WPError(f"WordPress did not confirm the featured image on draft {post['id']}.")
         return post["id"]
 
     def edit_link(self, post_id):
@@ -722,6 +779,7 @@ def connect_wordpress(cfg, dry_run, check_connections):
     wp = WordPress(url, user, password)
     try:
         me = wp.connect()
+        wp.can_upload_images = bool((me.get("capabilities") or {}).get("upload_files"))
         if not dry_run or check_connections:
             roles = set(me.get("roles", []))
             caps = me.get("capabilities") or {}
@@ -840,8 +898,7 @@ def process_article(cand, key, ctx):
     if len(source_text) < 600:
         notes.append("Limited source material")
     title = clean_text(data["headline"])
-    image = pick_image(ctx["cfg"], data.get("image_theme"))
-    content = build_content(data["paragraphs"], data["call_to_action"], image, cand["url"])
+    content = build_content(data["paragraphs"], data["call_to_action"], cand["url"])
     excerpt = clean_text(data.get("excerpt", ""))[:300]
 
     log.info("  new headline: %s", title)
@@ -851,7 +908,6 @@ def process_article(cand, key, ctx):
         notes.append("Wording needs review")
     if banned:
         notes.append("Style needs review: " + ", ".join(banned[:5]))
-    log.info("  image:        %s (theme: %s)", image[0] or "none", data.get("image_theme") or "-")
     for note in notes:
         log.info("  editorial review: %s", note)
 
@@ -864,7 +920,9 @@ def process_article(cand, key, ctx):
         return entry
 
     cat_ids = [ctx["wp_cats"][c.lower()] for c in categories if c.lower() in ctx["wp_cats"]]
-    post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids)
+    image_id = featured_image(ctx["wp"], ctx["ai"], ctx["cfg"]["images"],
+                              f"{source_fingerprint(cand['url'])}-featured", title, data.get("image_theme"))
+    post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids, image_id)
     entry["edit"] = ctx["wp"].edit_link(post_id)
     state["items"].get(key, {}).pop("draft", None)
     mark(state, key, cand, "drafted", persist, wp_id=post_id, headline=title,
@@ -967,9 +1025,10 @@ def main():
     settings = cfg["settings"]
     dry_run = env_flag("DRY_RUN", True)  # safe default
     check_connections = env_flag("CHECK_CONNECTIONS", False)
+    backfill_images = env_flag("BACKFILL_FEATURED_IMAGES", False)
     state = load_state()
     editorial_date = now_utc().astimezone(EDITORIAL_TZ).date()
-    if (not dry_run and not check_connections and env_flag("SKIP_COMPLETED_DAY", False)
+    if (not dry_run and not check_connections and not backfill_images and env_flag("SKIP_COMPLETED_DAY", False)
             and state.get("last_completed_live_date") == editorial_date.isoformat()):
         message = f"ERP News already completed a live run on {editorial_date} IST."
         log.info(message)
@@ -1001,12 +1060,44 @@ def main():
             ai.models.retrieve(model)
         except openai.APIError as exc:
             sys.exit(f"ERROR: OpenAI model check failed: {short_err(exc)}")
-        message = "WordPress Contributor login, post reads, categories and OpenAI model access verified."
+        drafts = list(wp.own_drafts())
+        missing = sum(not post["featured_media"] for post in drafts)
+        upload_access = "granted" if wp.can_upload_images else "missing"
+        message = (f"WordPress and OpenAI access verified. Media upload permission: {upload_access}. "
+                   f"Scraper drafts: {len(drafts)}. Without a featured image: {missing}.")
         log.info(message)
         summary = os.environ.get("GITHUB_STEP_SUMMARY")
         if summary:
             with open(summary, "a", encoding="utf-8") as f:
                 f.write(f"## Connection check\n\n{message}\n")
+        return
+    if not dry_run and not wp.can_upload_images:
+        sys.exit("ERROR: The WordPress Contributor needs upload_files to add unique featured images.")
+
+    if backfill_images:
+        if not wp:
+            sys.exit("ERROR: WordPress credentials are required to inspect existing drafts.")
+        images = cfg["images"]
+        legacy_url = images.get("base_url")
+        used = set()
+        updated = 0
+        for post in sorted(wp.own_drafts(), key=lambda post: post["id"]):
+            image_id = post["featured_media"]
+            needs_image = not image_id or image_id in used
+            has_inline = remove_legacy_image(post["content"]["raw"], legacy_url) != post["content"]["raw"]
+            if image_id:
+                used.add(image_id)
+            if not (needs_image or has_inline):
+                continue
+            if not dry_run:
+                if needs_image:
+                    image_id = featured_image(wp, ai, images, f"erp-news-draft-{post['id']}-featured",
+                                              clean_text(post["title"]["raw"]), None)
+                    used.add(image_id)
+                wp.update_draft_image(post["id"], image_id, legacy_url)
+            updated += 1
+            log.info("Draft %s %s.", post["id"], "would be updated" if dry_run else "updated")
+        log.info("%d scraper drafts %s.", updated, "would be updated" if dry_run else "updated")
         return
 
     covered_today = daily_coverage(state, editorial_date, cfg["categories"], wp, wp_cats)

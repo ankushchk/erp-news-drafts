@@ -6,6 +6,10 @@ on:
     - cron: "15 3 * * *" # Catch-up at 08:45 IST if today's live run has not completed.
   workflow_dispatch:
     inputs:
+      backfill_featured_images:
+        description: "Set featured images on existing scraper drafts and remove old inline images"
+        type: boolean
+        default: false
       check_connections:
         description: "Check credentials and WordPress permissions only"
         type: boolean
@@ -49,13 +53,14 @@ jobs:
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CHECK_CONNECTIONS: ${{ inputs.check_connections }}
+          BACKFILL_FEATURED_IMAGES: ${{ inputs.backfill_featured_images }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
           MAX_NEW: ${{ inputs.max_new }}
           SKIP_COMPLETED_DAY: ${{ github.event_name == 'schedule' }}
         run: python erp_drafts.py
 
       - name: Remember processed articles
-        if: ${{ always() && !inputs.check_connections && (github.event_name == 'schedule' || !inputs.dry_run) }}
+        if: ${{ always() && !inputs.check_connections && !inputs.backfill_featured_images && (github.event_name == 'schedule' || !inputs.dry_run) }}
         run: |
           git config user.name "erp-drafts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
