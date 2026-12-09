@@ -1098,6 +1098,15 @@ def main():
             updated += 1
             log.info("Draft %s %s.", post["id"], "would be updated" if dry_run else "updated")
         log.info("%d scraper drafts %s.", updated, "would be updated" if dry_run else "updated")
+        if not dry_run:
+            drafts = list(wp.own_drafts())
+            image_ids = {post["featured_media"] for post in drafts if post["featured_media"]}
+            inline = sum(remove_legacy_image(post["content"]["raw"], legacy_url)
+                         != post["content"]["raw"] for post in drafts)
+            log.info("Verified %d scraper drafts, %d unique featured images, %d old inline images.",
+                     len(drafts), len(image_ids), inline)
+            if len(image_ids) != len(drafts) or inline:
+                sys.exit("ERROR: Some scraper drafts still need featured image cleanup.")
         return
 
     covered_today = daily_coverage(state, editorial_date, cfg["categories"], wp, wp_cats)
