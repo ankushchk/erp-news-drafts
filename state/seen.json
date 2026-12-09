@@ -168,6 +168,20 @@
    "updated": "2026-12-06T07:39:49+00:00",
    "url": "https://www.computerweekly.com/feature/Zeiss-brings-data-under-new-lens"
   },
+  "computerweekly.com/news/366640515/nvidia-workforce-to-be-dominated-by-ai-agents-in-a-decade": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Nvidia workforce to be dominated by AI agents in a decade",
+   "updated": "2026-12-09T06:07:40+00:00",
+   "url": "https://www.computerweekly.com/news/366640515/Nvidia-workforce-to-be-dominated-by-AI-agents-in-a-decade"
+  },
+  "computerweekly.com/news/366642385/oracle-is-turning-corporate-software-over-to-ai-agents": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Oracle is turning corporate software over to AI agents",
+   "updated": "2026-12-09T06:07:18+00:00",
+   "url": "https://www.computerweekly.com/news/366642385/Oracle-is-turning-corporate-software-over-to-AI-agents"
+  },
   "computerweekly.com/news/366651372/dreamforce-2026-a-question-of-trust": {
    "source": "Computer Weekly",
    "status": "too_old",
@@ -441,6 +455,16 @@
    "updated": "2026-12-08T04:05:10+00:00",
    "url": "https://erp.today/after-saps-github-incident-security-experts-outline-practical-steps-customers-can-take/"
   },
+  "erp.today/agentic-ai-approval-belongs-at-exceptions-acumatica-says": {
+   "headline": "Acumatica links AI agent oversight to business risk and workflow rules",
+   "primary_category": "ACUMATICA",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Agentic AI Approval Belongs at Exceptions, Acumatica Says",
+   "updated": "2026-12-09T06:05:50+00:00",
+   "url": "https://erp.today/agentic-ai-approval-belongs-at-exceptions-acumatica-says/",
+   "wp_id": 1470
+  },
   "erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois": {
    "headline": "Illinois EPIC Launch Follows State-Specific Changes to SAP Child Support System",
    "primary_category": "SAP",
@@ -451,12 +475,32 @@
    "url": "https://erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois/",
    "wp_id": 1450
   },
+  "erp.today/epicor-brands-explained-work-around-core-erp": {
+   "headline": "Epicor’s specialist software spans quoting, EDI and factory workflows",
+   "primary_category": "EPICOR",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Epicor Brands Explained: Work Around Core ERP",
+   "updated": "2026-12-09T06:09:02+00:00",
+   "url": "https://erp.today/epicor-brands-explained-work-around-core-erp/",
+   "wp_id": 1474
+  },
   "erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds": {
    "source": "ERP Today",
    "status": "too_old",
    "title": "Finance Leaders Report Cash Visibility Gaps, Priority Commerce Study Finds",
    "updated": "2026-12-07T04:38:02+00:00",
    "url": "https://erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds/"
+  },
+  "erp.today/infor-details-governed-case-management-for-high-risk-council-matters": {
+   "headline": "Infor Sets Out a Controlled Process for Sensitive Council Cases",
+   "primary_category": "INFOR",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Infor Details Governed Case Management for High-Risk Council Matters",
+   "updated": "2026-12-09T06:06:24+00:00",
+   "url": "https://erp.today/infor-details-governed-case-management-for-high-risk-council-matters/",
+   "wp_id": 1471
   },
   "erp.today/netsuite-extends-ai-connector-service-in-november-release": {
    "source": "ERP Today",
@@ -491,6 +535,16 @@
    "updated": "2026-12-06T12:07:14+00:00",
    "url": "https://erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers/",
    "wp_id": 1424
+  },
+  "erp.today/sap-expands-finance-roles-as-ai-alters-costs-reporting": {
+   "headline": "SAP Reassigns Finance Leaders Ahead of New AI Revenue Measure",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "SAP Expands Finance Roles as AI Alters Costs, Reporting",
+   "updated": "2026-12-09T06:04:05+00:00",
+   "url": "https://erp.today/sap-expands-finance-roles-as-ai-alters-costs-reporting/",
+   "wp_id": 1468
   },
   "erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions": {
    "headline": "SAP weighs workforce cuts as it links AI gains to a new operating model",
@@ -545,6 +599,16 @@
    "updated": "2026-12-06T07:39:16+00:00",
    "url": "https://erpnews.com/acumatica-joe-gibbs-racing-2027/"
   },
+  "erpnews.com/appficiency-uk-renewables-netsuite": {
+   "headline": "Appficiency Expands UK NetSuite Team to Serve Renewable Energy Firms",
+   "primary_category": "NetSuite",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Appficiency Targets UK Renewable Energy Developers With NetSuite Services",
+   "updated": "2026-12-09T06:10:55+00:00",
+   "url": "https://erpnews.com/appficiency-uk-renewables-netsuite/",
+   "wp_id": 1475
+  },
   "erpnews.com/california-saas-tax-avalara-survey": {
    "source": "ERP News",
    "status": "too_old",
@@ -594,6 +658,49 @@
    "title": "DatologyAI Raises $100 Million to Help Companies Train AI on Their Own Data",
    "updated": "2026-12-08T04:07:43+00:00",
    "url": "https://erpnews.com/datologyai-series-b-enterprise-ai-training/"
+  },
+  "erpnews.com/erp-mes-integration-work-order-changes": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When a customer changes an order after release, which record do you check first to confirm the shop floor has the right instructions? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "low",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Ian Baek says manufacturers should verify order revisions, production instructions and shop-floor records before using AI to judge delivery dates.",
+     "headline": "Baek Urges Manufacturers to Verify ERP and Shop-Floor Data After Order Changes",
+     "image_theme": "manufacturing",
+     "paragraphs": [
+      "Manufacturers should check that customer changes made after production starts are reflected in both planning records and shop-floor instructions before relying on AI to assess delivery dates, says Ian Baek, Ph.D., founder and CEO of ianaiERP. His example involves a custom steel-door order where a revised lock changes the work required. The case illustrates why order details, materials, production steps and shop-floor status need to stay aligned.",
+      "At 9:10 a.m., a customer requests a different lock for 24 doors. The new hardware requires a different cutout and an extra machining step. Six door blanks already have the earlier cutout, while 18 are still waiting; purchasing has ordered the previous locks, and the machining center is booked through Thursday.",
+      "By 9:30, sales has changed the order and told the customer it will check whether Friday shipment is still possible. The planner sees a Friday morning finish in the schedule, but that date reflects a job without the added machining operation. The schedule therefore does not yet establish whether the revised order can ship as promised.",
+      "Baek says product configuration needs to update the bill of materials and the routing together. The bill of materials lists the parts needed, while the routing sets out the operations and work centers required to make the product. If the new lock appears in the materials list but its machining step is absent from the routing, production may receive the right component yet still make the wrong door.",
+      "A change made after work begins can also require different decisions for different quantities. Engineering could approve the revised instructions for the 18 untouched blanks while placing the six cut pieces on hold pending a rework assessment. Purchasing must still address the existing commitment for the earlier locks, and an order-change response through electronic data interchange should distinguish what has been accepted from what remains unconfirmed.",
+      "Baek frames the handoff between enterprise resource planning and manufacturing execution as a key part of the problem. ERP manages planning and transactions, while a manufacturing execution system records activity as production proceeds. He points to ISA-95 as a reference for the information exchanged between those functions, whether they operate in separate systems or on one platform.",
+      "The released work order and its applicable revision should reach the floor with the relevant materials and operation sequence, Baek advises. Production records should identify what began, how many pieces moved through each step, which materials were used and what was put on hold. A planner needs to know which revision was used for the six cut blanks; a job number and timestamp alone may not provide that detail.",
+      "Baek recommends checking the information operators actually use, including the screen or paper traveler at the machine. An engineering approval visible in the office does not confirm that an operator has the current instructions. Teams should find out how an operator retrieves a job again after a change and check that handoff during integration work, even when interface tests have passed.",
+      "An AI assistant should be asked to assess the revised order using records that expose the unresolved issues, Baek says. Its answer should account for the 18 uncut blanks, the six pieces on hold, the supplier's confirmed date for the new locks and the first available machining slot, while identifying any unconfirmed date. Engineering should own the rework decision, and the person responsible for the order should make the customer commitment; any cost estimate should separate known material use, extra machine time and confirmed supplier charges.",
+      "Baek suggests a 15-minute check using a recently changed work order. A planner, operator and buyer can compare the current drawing and instructions, quantities and materials recorded against the earlier revision, and the earliest feasible ship date alongside open purchasing, capacity or rework decisions. If their records disagree, teams can trace the first mismatch, correct the handoff and repeat the check before assessing whether an AI tool can explain its answer from those same records."
+     ]
+    },
+    "reused": [
+     "ian baek ph d founder and ceo of",
+     "18 are still waiting purchasing has ordered the",
+     "locks and the machining center is booked through",
+     "the released work order and its applicable revision",
+     "confirmed date for the new locks and the"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-08T21:50:02+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "The Order Changed. Did the Shop Floor Know?",
+   "updated": "2026-12-09T06:09:52+00:00",
+   "url": "https://erpnews.com/erp-mes-integration-work-order-changes/"
   },
   "erpnews.com/esker-synergy-agent-studio-finance": {
    "draft": {
@@ -650,6 +757,50 @@
    "title": "Klipboard Updates ERP One With AI Agents for Stock Checks and Purchase Orders",
    "updated": "2026-12-06T07:38:57+00:00",
    "url": "https://erpnews.com/klipboard-erp-one-ai-agents/"
+  },
+  "erpnews.com/pirelli-sap-business-network-vendor-managed-inventory": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When suppliers manage replenishment, which shared data points most improve your planning decisions? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Pirelli is sharing inventory, order and shipment records with an initial supplier group through SAP Business Network for Supply Chain.",
+     "headline": "Pirelli Shares Stock and Shipment Data With Suppliers on SAP Network",
+     "image_theme": "supply_chain",
+     "paragraphs": [
+      "Pirelli has begun giving an initial group of suppliers access to inventory balances, purchase orders and shipment updates through SAP Business Network for Supply Chain. The shared records are intended to help suppliers decide when to send more material and whether a delivery already in transit will meet Pirelli’s needs. SAP says the arrangement has reduced manual coordination and helped teams spot supply changes sooner.",
+      "Pirelli, SAP and Accenture worked on the implementation for five months before the first suppliers began using the network in late July 2026. SAP Italy reported the deployment on November 2, and SAP’s December 8 update outlined a repeatable method for adding more suppliers. The companies have not named the first participants or set a date for the next group.",
+      "The project builds on Pirelli’s existing use of vendor-managed inventory, under which a supplier is responsible for maintaining an agreed stock level for a buyer. Before the network rollout, Pirelli and its suppliers relied heavily on separate transactions to exchange information. According to SAP, staff on both sides had to assemble details themselves, slowing their response when supply conditions shifted.",
+      "A purchase order shows what Pirelli has requested, but does not by itself establish how much stock remains or whether an expected delivery has left the supplier. Those details affect the next replenishment decision. If stock is low but an incoming shipment will arrive before the material is used, another dispatch might create excess inventory; if the delivery is delayed, the supplier may need to act sooner.",
+      "The network lets participating suppliers review the records needed for those decisions, while Pirelli procurement staff can follow orders through shipment and identify items that need attention. Luca Galantina, Pirelli’s head of value chain, pointed to manual effort and slow responses to changing conditions as reasons for bringing suppliers and internal teams onto a shared system. Luca Urban, Pirelli’s head of corporate IT, said structured information exchange with strategic suppliers was a significant change for his team.",
+      "SAP’s supplier inventory guidance sets out two possible ways to define replenishment. A buyer can establish minimum and maximum stock quantities, with the supplier planning deliveries to keep inventory inside that band, or set a target based on days of supply so the required quantity reflects anticipated use. Pirelli has not said which approach it applies to specific materials or how frequently the data is updated.",
+      "Pirelli has used SAP for its ERP requirements since the late 1980s, according to SAP Italy. The supplier network extends information exchange beyond the company, and it connects with SAP systems Pirelli already uses. Separately, SAP Italy said on November 23 that Pirelli had begun moving to SAP S/4HANA through RISE with SAP; the announcement did not identify which ERP version supported the supplier connections already in operation.",
+      "Pirelli reported a global supplier base of about 13,000 at its November Supplier Day, but the number alone does not show how much purchasing activity the first network group represents. The company’s 2025 annual report says consumables and services account for most suppliers by count, while raw materials make up the largest purchasing category by value and come from a more concentrated group. Natural and synthetic rubber together represented more than one-third of raw material purchases by value in each year from 2023 to 2025.",
+      "The initial rollout’s business effects remain unclear because Pirelli and SAP have not disclosed the participating suppliers, materials or plants. SAP has reported less manual coordination and earlier detection of supply changes, but has not provided figures for stockouts, urgent shipments or inventory levels for the covered materials. ERP teams following the project can watch for the next supplier group and for operating measures that show whether improved information flow has changed purchasing or production outcomes."
+     ]
+    },
+    "reused": [
+     "in late july 2026 sap italy reported the",
+     "attention luca galantina pirelli’s head of value chain",
+     "since the late 1980s according to sap italy",
+     "to sap s 4hana through rise with sap",
+     "did not identify which erp version supported the",
+     "consumables and services account for most suppliers by",
+     "more than one third of raw material purchases"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-08T19:35:26+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Pirelli Connects Suppliers to SAP Business Network for Inventory Replenishment",
+   "updated": "2026-12-09T06:04:44+00:00",
+   "url": "https://erpnews.com/pirelli-sap-business-network-vendor-managed-inventory/"
   },
   "erpnews.com/rimini-street-share-buybacks-2026": {
    "headline": "Rimini Street Reports About $15 Million in 2026 Stock Repurchases",
@@ -850,43 +1001,15 @@
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/"
   },
   "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How do you keep account pricing and fulfillment rules consistent across ecommerce, sales staff and branch counters? Share your experience in the comments.",
-     "categories": [
-      "MICROSOFT"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Microsoft is adding multi-outlet purchasing, trade counter sales and agent connections to Dynamics 365 Commerce, with several features still in preview.",
-     "headline": "Microsoft adds B2B sales and agent features to Dynamics 365 Commerce",
-     "image_theme": "supply_chain",
-     "paragraphs": [
-      "Microsoft is adding capabilities to Dynamics 365 Commerce for manufacturers and distributors selling through business accounts. The additions cover direct and distributor-led sales, purchasing across multiple outlets, and in-person trade counter transactions. Microsoft also has two agent-related components in preview: a Commerce point-of-sale experience for trade counters and a Commerce server that connects compatible agents with business functions.",
-      "The platform supports manufacturer, distributor and buyer account relationships, including cases where a customer buys from both a manufacturer and a distributor. Sellers can set different prices, product catalogs and inventory for accounts, and direct buyers to approved distributors or wholesalers. The setup is intended to reflect the agreements and channel arrangements that shape B2B orders, rather than treating each transaction as a standalone consumer sale.",
-      "For customers buying on behalf of several branches, stores or franchises, a single contact can place orders for multiple authorized outlets. The system distinguishes the person submitting an order from the organization making the purchase, then applies the selected outlet’s pricing, catalog, credit limit and delivery rules. Order templates, quick entry, bulk ordering and access to previous orders are also available to support repeat purchases.",
-      "The trade counter point-of-sale features, which are in preview, are aimed at wholesalers, distributors and equipment dealers. Staff can find a business account and buyer, assemble large orders using bulk or quick-add functions, and check promised availability at branches and distribution centers. The cart displays item margins, while price changes or discounts that exceed margin limits require manager approval. Staff can also send orders for priority warehouse picking, charge them to a customer account with a purchase order reference, and invoice them at the counter.",
-      "Microsoft connects these sales functions with Dynamics 365 ERP capabilities. A shared pricing engine can apply trade agreements, volume tiers, rebates and customer-specific price lists from quote through invoice. Buyers can view promised stock across warehouses and channels using the ERP inventory service, while orders from different channels are managed in Dynamics 365 Supply Chain Management. Microsoft says this can help demand forecasts reflect actual purchasing activity.",
-      "Kent Building Supplies is one example of the approach. The company’s contractor business handles wholesale prices negotiated by product, project or volume. Through headless commerce, it extends Dynamics 365 accounts receivable, pricing, inventory and loyalty functions into its B2B ecommerce experience, allowing contractors to see their negotiated product prices online.",
-      "Microsoft is also preparing Dynamics 365 Commerce and ERP MCP servers to connect Copilot and compatible agents with business data and processes. The Commerce server is in preview and provides access to functions used for product discovery, stock checks, shopping carts, promotions, checkout and order activity; the ERP server covers information and processes such as pricing, orders and procurement. Business skills and Work IQ can add company procedures and context from email, meetings and documents, while Dynamics 365 security, permissions, rules and audit functions govern agent access. ERP teams evaluating the capabilities should check how their account structures, pricing rules and fulfillment processes are represented, and note which components remain in preview."
-     ]
-    },
-    "reused": [
-     "can apply trade agreements volume tiers rebates and",
-     "orders from different channels are managed in dynamics",
-     "extends dynamics 365 accounts receivable pricing inventory and",
-     "such as pricing orders and procurement business skills"
-    ]
-   },
+   "headline": "Microsoft adds B2B sales and agent features to Dynamics 365 Commerce",
    "primary_category": "MICROSOFT",
    "published": "2026-12-07T17:00:00+00:00",
    "source": "Dynamics 365 Blog",
-   "status": "deferred",
+   "status": "drafted",
    "title": "B2B commerce with Dynamics 365: Simplify complex buying",
-   "updated": "2026-12-08T13:33:12+00:00",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying/"
+   "updated": "2026-12-09T06:06:30+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying/",
+   "wp_id": 1472
   },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available": {
    "source": "Dynamics 365 Blog",
@@ -1356,41 +1479,15 @@
    "wp_id": 1451
   },
   "sage.com/en-us/blog/how-morning-brew-inc-moves-to-a-two-day-close-as-it-scales": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How quickly does your finance team need franchise-level results to make useful decisions within a quarter? Share your experience in the comments.",
-     "categories": [
-      "Sage Intacct"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Sage Intacct helps Morning Brew Inc. close its books in two days and review business results on the third working day.",
-     "headline": "Morning Brew Inc. gets financial results a day after its two-day close",
-     "image_theme": "finance",
-     "paragraphs": [
-      "Morning Brew Inc. uses Sage Intacct to close its books in two days and give managers access to business insights on the third working day. The finance system supports a company that has expanded from four B2B franchises to more than 20, alongside a flagship newsletter with more than four million daily readers and a social following above 10 million.",
-      "The growth increased transaction volumes and made it harder for the finance team to produce accurate reports across the business. Under the previous system, reporting could require help from consultants or developer time, according to Jordan Schwartz, the company’s finance leader. The team wanted software that could handle its reporting needs without downtime or data being kept in separate silos.",
-      "The finance function also needed to provide a clearer view of performance across the company’s franchises. Andrew Warner, Senior Director of Strategic Finance, said the business needs to assess investment in channels as it pursues further growth. Schwartz works with departments across the company, using financial information to help operators and senior leaders make decisions.",
-      "Morning Brew Inc. selected Sage Intacct because the finance team wanted a system it could use from the start of implementation. Schwartz said the two-day close leaves little room for mistakes or delays. With results available on the third working day, the team can review performance during the quarter and make adjustments when individual franchise profit and loss statements point to opportunities.",
-      "Sage Intacct’s reporting lets the team organize information through parent-child relationships and choose specific dimensions or report across them. The company can add a franchise or cost center without coding, according to the case study. That gives finance a way to extend reporting as the business adds operations, while providing leaders with franchise-level financial views.",
-      "The system also connects to other software through APIs, allowing the team to sync data from multiple systems. A connection between Sage Intacct and the company’s customer relationship management system has helped automate more billing. Warner reported that days sales outstanding improved by more than 27% this year, while finance staff have less manual oversight to perform.",
-      "For Schwartz, the value of those connections includes time saved and better visibility across systems. The finance team can use that capacity to draw conclusions from its data and help inform business operations, rather than spending as much time assembling reports. Kyle Hagge, Chief of Staff, said technology choices need to support employees’ work while fitting the company’s wider software setup.",
-      "The case shows how Morning Brew Inc. has tied faster financial reporting to the needs of a growing portfolio of franchises. Its finance team now has business-day-three information, flexible reporting dimensions and automated billing processes to support its work with operators. Finance teams considering similar changes can assess whether their own close schedule, franchise reporting and system connections provide information quickly enough for decisions during the quarter."
-     ]
-    },
-    "reused": [
-     "from four b2b franchises to more than 20"
-    ]
-   },
+   "headline": "Morning Brew Inc. gets financial results a day after its two-day close",
    "primary_category": "Sage Intacct",
    "published": "2026-12-07T09:29:35+00:00",
    "source": "Sage News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "How Morning Brew Inc. moves to a two-day close as it scales",
-   "updated": "2026-12-08T04:05:52+00:00",
-   "url": "https://www.sage.com/en-us/blog/how-morning-brew-inc-moves-to-a-two-day-close-as-it-scales/"
+   "updated": "2026-12-09T06:07:04+00:00",
+   "url": "https://www.sage.com/en-us/blog/how-morning-brew-inc-moves-to-a-two-day-close-as-it-scales/",
+   "wp_id": 1473
   },
   "sage.com/en-us/blog/investor-reporting-primary-care-groups-finance": {
    "source": "Sage News",
@@ -1805,6 +1902,138 @@
    "updated": "2026-12-08T04:12:36+00:00",
    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
   },
+  "techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "updated": "2026-12-09T06:13:43+00:00",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+  },
+  "techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When assessing an AI assistant in business software, how do you balance its capabilities against the cost of running it? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Canva is rolling out Cora, an AI assistant for creating designs, and says its in-house model approach will reduce AI costs by 90%.",
+     "headline": "Canva brings its design tools under a lower-cost AI assistant",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Canva has launched Cora, an AI assistant that can create posters, websites, spreadsheets, presentations and charts using tools across the platform. The company says its approach will cut the cost of AI operations by 90%. Canva is beginning to make Cora available this week to users on free and paid plans, with Standard, Premium and Ultra options for choosing models.",
+      "Cora follows an April update to Canva’s earlier AI assistant, which could use different tools and draw information from connected services including Slack, Gmail, Google Calendar and Drive. Canva said that version prompted a sharp rise in AI use and costs. The company paused the rollout of some AI features as a result.",
+      "The new assistant combines models Canva has developed for image generation and design editing with a model introduced last year to interpret and produce editable designs. Canva says generating designs with this system will cost less than using other companies’ most advanced models. The 90% reduction is the company’s estimate, rather than a reported result from a customer deployment.",
+      "Canva says Cora coordinates platform functions more effectively than its previous setup, which used separate agents for different tasks. The assistant is also designed to follow users’ design guidelines more closely. Users can describe an idea in informal terms, including by speaking, while templates will have a more prominent place in the product and the AI assistant will remain off to the side.",
+      "Canva began building Cora eight months ago, according to the company’s head of AI products, Danny Wu. The development goal was to improve the assistant’s ability to understand design requests before making it affordable to operate at scale. Canva’s earlier approach balanced capability and cost, but the company said it proved expensive.",
+      "To support Cora, Canva also built internal tools and APIs that help the assistant select the right function for a request. That work sits behind the user-facing features: people can request a range of outputs through one assistant rather than needing to find separate AI experiences for different parts of Canva. The rollout covers users across the company’s free and paid plans.",
+      "Canva reports that more than 80 million people have used its AI features, including two-thirds of its paid users. The company also says users are publishing a greater share of their designs. That measure does not establish whether AI prompted the increase, so it offers no direct indication of how much Cora will change publishing activity.",
+      "The launch comes after Canva laid off 22% of its staff and lowered its growth projection for the year, according to the report. The company is also contending with general-purpose chatbots such as Gemini, ChatGPT and Claude, which can produce posters and presentations, as well as design competitors Adobe, Figma and Gamma.",
+      "Canva’s product challenge includes helping users discover what its software can do. Wu said many people do not find features such as whiteboards, presentations and code creation. For business software teams assessing AI assistants, Cora’s rollout offers a case to watch for how product capability, operating cost and feature discovery intersect, though Canva has not reported results showing the new assistant’s effect on usage or growth."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-08T18:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "updated": "2026-12-09T06:07:38+00:00",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  },
+  "techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How much role-specific onboarding would you expect to give an AI agent before assigning it work in your organization? Share your view in the comments.",
+     "categories": [
+      "AI",
+      "VC NEWS"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Concept raised $18 million in seed funding to expand Operator, an AI agent designed for workplace tasks and company-specific onboarding.",
+     "headline": "Concept secures $18 million to expand its workplace AI agent",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Concept has raised $18 million in seed funding to expand the reach of Operator, an AI agent designed to take on work normally done by a person. The startup emerged from stealth on Tuesday and says Operator is already being used at some early-stage companies.",
+      "Andreessen Horowitz led the round. Abstract, Definition and Conviction also participated, along with angel investors Eric Glyman and Karim Atiyeh, co-founders of Ramp.",
+      "Concept describes itself as an applied AI research company. Its product is intended to work as an agent within a business, rather than as a general-purpose assistant, and the company is focusing on giving it the information and role definition needed to operate in a particular organization.",
+      "Operator’s setup involves an onboarding process modeled on bringing a new employee into a company. A business provides the agent with a mission, a job description, relevant tools and access, as well as goals for its first week.",
+      "Concept CEO and co-founder TK Kong has said the company sees an understanding of an organization’s aims and the boundaries of a role as a key gap in current business agents. The startup’s approach centers on preparing agents to fit a company’s operating context.",
+      "The company has also trained Operator to handle workplace communication. Its system is designed to respond to indirect feedback and retain details that could otherwise be overlooked, according to Concept.",
+      "Mecka, a robotics data company, is among Operator’s early users. Concept plans to use the new capital to broaden the agent’s deployment, but the source does not identify further customers, industries or a timetable for expansion.",
+      "For ERP and business software teams, the relevant test will be how Operator performs in day-to-day use, rather than how its onboarding model sounds in principle. Teams assessing workplace agents can watch for evidence that an agent follows its assigned remit, incorporates feedback and retains useful context; Concept’s current deployments are still early."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-08T20:32:13+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "updated": "2026-12-09T06:06:56+00:00",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+  },
+  "techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "updated": "2026-12-09T06:12:22+00:00",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+  },
+  "techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Where would object-level image editing or reusable styles make the most difference in your document or design work? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Google's Nano Banana 3 adds object-level image editing, layer separation and SVG export, with availability across Google's apps and selected creative tools.",
+     "headline": "Google adds object-level editing and layered exports to Nano Banana 3",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Google has released Nano Banana 3, an image generation model with new controls for editing individual objects and separating images into layers. The company is positioning the update for professional image editing, with options to alter selected elements while leaving the rest of a picture unchanged.",
+      "Users can select an object by tapping it, sketching around it or describing it in a prompt. Google says the model can change an object's color or alter font styles without changing other parts of the image, and that it is better than earlier versions at distinguishing objects.",
+      "The model can split an image into multiple layers, create images with transparent backgrounds and isolate subjects as icons or stickers. Users can also export SVG files and edit or rewrite text in different styles.",
+      "Google says Nano Banana 3 can adjust shadows as an object's shape or position changes. The company also reports improved understanding of real-world objects and closer adherence to style guidelines, though it did not provide performance measures in the announcement.",
+      "The model is available in the Gemini app, Google Search, Google Antigravity and Gemini Notebook. Google is also developing a redesigned editor for the Gemini app, where users will be able to produce several image versions at once for comparison and save custom styles for reuse by referring to them.",
+      "Subscribers to Google's Ultra and Pro plans can use the model in Google Pics, Docs and Slides. Google also plans to offer it in Flow and through Google AI Studio's Gemini API, as well as in tools from Adobe, Figma, Comfy and Unreal Engine.",
+      "Google says every image created with Nano Banana 3 will include a Synth ID watermark. The company reports that users have generated more than 50 billion images with Nano Banana models; the first version launched in August 2025, followed by the second version earlier this year."
+     ]
+    },
+    "reused": [
+     "the gemini app google search google antigravity and"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-08T17:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "updated": "2026-12-09T06:15:01+00:00",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+  },
+  "techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": {
+   "headline": "Bites lands $6 million to expand its restaurant-ordering platform",
+   "primary_category": "VC NEWS",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+   "updated": "2026-12-09T06:11:34+00:00",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "wp_id": 1476
+  },
   "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": {
    "draft": {
     "banned": [],
@@ -1841,6 +2070,72 @@
    "updated": "2026-12-08T13:32:27+00:00",
    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
   },
+  "techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "updated": "2026-12-09T06:13:03+00:00",
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+  },
+  "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": {
+   "headline": "Microsoft seeks rules and outside reviews for advanced AI models",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "updated": "2026-12-09T06:05:19+00:00",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "wp_id": 1469
+  },
+  "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "updated": "2026-12-09T06:08:07+00:00",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+  },
+  "techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "updated": "2026-12-09T06:08:23+00:00",
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+  },
+  "techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "updated": "2026-12-09T06:15:24+00:00",
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+  },
+  "techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "updated": "2026-12-09T06:07:16+00:00",
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+  },
+  "techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
+   "updated": "2026-12-09T06:10:16+00:00",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+  },
+  "techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "updated": "2026-12-09T06:15:38+00:00",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+  },
+  "techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "updated": "2026-12-09T06:14:25+00:00",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -1849,5 +2144,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-08"
+ "last_completed_live_date": "2026-12-09"
 }
