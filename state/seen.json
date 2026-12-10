@@ -182,6 +182,13 @@
    "updated": "2026-12-09T06:07:18+00:00",
    "url": "https://www.computerweekly.com/news/366642385/Oracle-is-turning-corporate-software-over-to-AI-agents"
   },
+  "computerweekly.com/news/366644008/dutch-critical-infrastructure-lags-europes-cloud-sovereignty-divide-sap-executive-warns": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Dutch critical infrastructure lags Europe’s cloud sovereignty divide, SAP executive warns",
+   "updated": "2026-12-10T17:04:19+00:00",
+   "url": "https://www.computerweekly.com/news/366644008/Dutch-critical-infrastructure-lags-Europes-cloud-sovereignty-divide-SAP-executive-warns"
+  },
   "computerweekly.com/news/366651372/dreamforce-2026-a-question-of-trust": {
    "source": "Computer Weekly",
    "status": "too_old",
@@ -475,6 +482,49 @@
    "url": "https://erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois/",
    "wp_id": 1450
   },
+  "erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you plan to assess agent credit use when task size and data quality vary across transactions? Share your experience in the comments.",
+     "categories": [
+      "MICROSOFT"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Microsoft will base Copilot Credit use for selected Dynamics 365 agents on task complexity, beginning with ERP and Business Central agents in January 2027.",
+     "headline": "Microsoft to Tie Dynamics 365 Agent Credits to Task Workload",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Microsoft plans to change how it measures Copilot Credit use for selected Dynamics 365 agents, with task complexity determining consumption from January 2027. Under the current approach, each action uses a set credit amount even when one task involves more steps or information sources than another. The revised estimates will allow simpler work to use fewer credits and more demanding work to use more.",
+      "The first changes cover agents in Dynamics 365 Business Central and Dynamics 365 ERP. Microsoft has scheduled a February 2027 move for agents in Dynamics 365 CRM, including the Approvals Agent in Dynamics 365 Project Operations. The credit-based approach matches the model Microsoft uses for other AI services billed through Copilot Credits.",
+      "The January group includes the Business Central Expense Agent, the Payables Agent and the Sales Order Agent. It also covers Dynamics 365 ERP tools such as the Account Reconciliation Agent, Invoice Capture and the Procurement Agent. Each agent has a license requirement: Finance agents require Dynamics 365 Finance Premium, while the Procurement Agent requires Supply Chain Management Premium.",
+      "Microsoft’s published estimates divide most agent tasks into light, medium and heavy scenarios. For the Business Central Payables Agent, processing a one- or two-line invoice from a known vendor without purchase order matching is estimated at 70 to 75 credits. An invoice with at least nine lines, or one involving several purchase orders, a missing order number or uncertain item matches, is estimated at 150 to 300 credits.",
+      "Invoice Capture estimates also vary with the document. A one-page vendor invoice is estimated at 15 to 25 credits, compared with 120 to 140 credits for a five-page invoice. The capability also uses Azure Document Intelligence, which Microsoft estimates at about one credit for each page processed.",
+      "For the Account Reconciliation Agent, Microsoft estimates five credits for each exception. Procurement Agent estimates vary by supplier email: an inbound message citing one or two purchase orders is estimated at 60 to 75 credits, while one citing six to nine is estimated at 80 to 110. Sending an outbound supplier email is estimated at 15 to 25 credits.",
+      "The Expense Agent estimate for Business Central ranges from 10 to 15 credits for a basic receipt to 25 to 30 credits when the task involves itemization, VAT calculations and exception flags. In Project Operations, the Time Entry Agent is estimated at 10 to 20 credits for a timesheet with one to three entries and 30 to 40 credits for one with seven to 10. Microsoft’s estimates rise with the amount and difficulty of the submitted work.",
+      "A separate change concerns calls made by agents to Model Context Protocol tools in Business Central, Dynamics 365 Finance & Operations and Commerce. Microsoft announced usage-based billing for these tools in September, with each call priced at 0.1 Copilot Credits. The change is due in early 2027; Commerce and Finance & Operations tools are scheduled to follow in February.",
+      "For ERP administrators and finance teams, the revised estimates make transaction details relevant to credit use. Microsoft’s examples place longer invoices, multiple purchase orders and ambiguous item matches in higher-use scenarios. Teams reviewing agent consumption can compare their transaction patterns with the published estimates, while administrators retain their existing controls for capacity and spending."
+     ]
+    },
+    "reused": [
+     "dynamics 365 business central and dynamics 365 erp",
+     "the approvals agent in dynamics 365 project operations",
+     "such as the account reconciliation agent invoice capture",
+     "140 credits for a five page invoice the",
+     "20 credits for a timesheet with one to",
+     "tools in business central dynamics 365 finance operations"
+    ]
+   },
+   "primary_category": "MICROSOFT",
+   "published": "2026-12-09T14:29:48+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Dynamics 365 Agent Credit Use Will Vary by Task Complexity From January",
+   "updated": "2026-12-10T17:07:28+00:00",
+   "url": "https://erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january/"
+  },
   "erp.today/epicor-brands-explained-work-around-core-erp": {
    "headline": "Epicor’s specialist software spans quoting, EDI and factory workflows",
    "primary_category": "EPICOR",
@@ -509,6 +559,16 @@
    "updated": "2026-12-06T07:39:18+00:00",
    "url": "https://erp.today/netsuite-extends-ai-connector-service-in-november-release/"
   },
+  "erp.today/netsuite-includes-ai-units-with-11-more-license-types": {
+   "headline": "NetSuite Extends Monthly AI Allowances to 11 More License Groups",
+   "primary_category": "NetSuite",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "NetSuite Includes AI Units With 11 More License Types",
+   "updated": "2026-12-10T17:11:57+00:00",
+   "url": "https://erp.today/netsuite-includes-ai-units-with-11-more-license-types/",
+   "wp_id": 1524
+  },
   "erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings": {
    "headline": "[CHECK WORDING] NSA calls for quicker quantum-safe upgrades across sensitive systems",
    "source": "ERP Today",
@@ -526,6 +586,16 @@
    "updated": "2026-12-06T12:07:27+00:00",
    "url": "https://erp.today/qad-links-planning-accuracy-to-shop-floor-data/",
    "wp_id": 1425
+  },
+  "erp.today/qad-redzone-builds-championai-agents-for-five-frontline-jobs": {
+   "headline": "QAD | Redzone adds five plant-role AI agents to Connected Workforce",
+   "primary_category": "QAD",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "QAD | Redzone Builds ChampionAI Agents for Five Frontline Jobs",
+   "updated": "2026-12-10T17:15:29+00:00",
+   "url": "https://erp.today/qad-redzone-builds-championai-agents-for-five-frontline-jobs/",
+   "wp_id": 1526
   },
   "erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers": {
    "headline": "Sage targets small-business platforms with planned payroll service",
@@ -742,6 +812,44 @@
    "updated": "2026-12-08T04:09:18+00:00",
    "url": "https://erpnews.com/esker-synergy-agent-studio-finance/"
   },
+  "erpnews.com/gartner-cloud-erp-finance-automation-2030": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which finance transactions would you let an ERP system complete on its own, and which would still require approval? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Gartner forecasts that AI-enabled cloud ERP applications could handle 80% of routine transactional finance tasks by 2030.",
+     "headline": "AI-Enabled Cloud ERP Could Execute Four in Five Routine Finance Tasks by 2030",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Gartner expects cloud ERP applications with embedded AI assistants to carry out 80% of routine transactional finance work without human action by 2030. The forecast, published on December 9, applies to activity governed by financial controls and business objectives set by each organization. For CFOs choosing systems now, it raises a practical question: how much authority should an ERP application receive as its capacity to execute finance processes grows?",
+      "Finance systems have long provided accounting records, consolidated financial data and a shared basis for reporting. Gartner says AI is extending their role into carrying out financial processes and interpreting operational information. For example, an application could compare a supplier invoice with purchase and receiving records, flag a short delivery and apply the company’s approval rules. That workflow brings purchasing and finance information together to assess a transaction.",
+      "Some of the underlying functions are already available in ERP products. Microsoft Dynamics 365 Finance, for instance, supports three-way invoice matching and configurable approvals when discrepancies arise. An AI assistant could gather records and suggest how to resolve a mismatch, but whether it can post the invoice depends on the permissions and controls the organization assigns. Buyers therefore need to distinguish between software that explains a problem, recommends an entry or can commit it to the ledger.",
+      "Gartner groups finance organizations into four profiles to guide cloud ERP evaluations. Fast-growing businesses need systems that can handle rising transaction volumes and new business units without a matching increase in finance staff. Their selection process should account for expected changes such as entering markets, adding revenue models or acquiring companies. Setting up new units, carrying financial controls across them and automating repeatable work can affect the long-term value of an ERP investment.",
+      "Organizations with varied operations or extensive legacy systems need to bring financial information together across different business models. Gartner points to integration, analytics, reporting and modular architecture as relevant selection criteria. A company replacing ERP may also need to decide which process differences should remain: a manufacturer’s service operation may have distinct billing and revenue-recognition needs, while separate approval rules for the same purchase across divisions may warrant reconsideration.",
+      "For multinational businesses, the system must support corporate policies alongside local accounting and regulatory requirements. Gartner highlights multiple entities, currencies and accounting standards, as well as coordinated financial close and the ability to respond to regulatory changes. Buyers should assess the work involved in configuring a subsidiary or implementing a local rule, including the demands placed on internal IT teams and implementation partners.",
+      "Companies seeking more autonomous accounting face questions about AI governance. Gartner identifies audit trails, exception handling and oversight of automated accounting activity as key requirements. Finance leaders need to set boundaries between tasks the application may complete and decisions that call for professional judgment; transactions with material financial exposure or significant control issues may still need escalation. As routine work shifts to software, finance staff may spend more time on unusual cases, monitoring safeguards and supporting business decisions.",
+      "ERP procurement teams can test these boundaries during vendor demonstrations by following invoices through a clean match, a partial delivery, a price difference and an amount above an employee’s approval limit. For each case, they can check what the application completes, when it asks for human input and what records it keeps for later examination. Gartner also points to extension tools that let companies address operational needs while limiting costly changes to the ERP core.",
+      "The 80% figure is a forecast for routine transactional finance work, not a measure of current automation or a prediction of finance job cuts. A business case should start with the organization’s transaction volumes, processing costs, exception rates and approval requirements. Those figures can help estimate which tasks a chosen platform may handle, while accounting for the specialist attention that complex cases will continue to require."
+     ]
+    },
+    "reused": [
+     "transaction volumes processing costs exception rates and approval"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-10T11:37:52+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Gartner Predicts AI-Powered Cloud ERP Will Automate 80% of Routine Finance Tasks by 2030",
+   "updated": "2026-12-10T17:16:24+00:00",
+   "url": "https://erpnews.com/gartner-cloud-erp-finance-automation-2030/"
+  },
   "erpnews.com/ikea-made4net-store-fulfillment": {
    "headline": "[CHECK CATEGORY] Ingka says Made4net system is active at 25 IKEA locations",
    "source": "ERP News",
@@ -757,6 +865,44 @@
    "title": "Klipboard Updates ERP One With AI Agents for Stock Checks and Purchase Orders",
    "updated": "2026-12-06T07:38:57+00:00",
    "url": "https://erpnews.com/klipboard-erp-one-ai-agents/"
+  },
+  "erpnews.com/mignow-mig-station-sap-automation": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which SAP migration tasks have taken the most time on your projects, and would you trust AI agents to handle any of them? Share your experience in the comments.",
+     "categories": [
+      "SAP S/4HANA"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "MIGNOW’s MIG Station adds AI agents for SAP code adaptation, migration testing and support, with the company reporting early time savings.",
+     "headline": "MIGNOW adds AI agents for SAP code fixes, testing and support",
+     "image_theme": "ai",
+     "paragraphs": [
+      "MIGNOW has made MIG Station available to its customers, adding AI agents to its software for SAP migration and support work. The Brazilian company introduced the platform at an event in São Paulo on Dec. 8, 2026. It is designed to identify technical problems, suggest or carry out fixes, and adapt custom code.",
+      "The product extends MIGNOW’s automation beyond system conversion. In migration and upgrade projects, teams can use it to address issues found during unit tests, project workshops and user acceptance testing. It also covers custom code remediation, work after conversion, deployment preparation and intensive support after go-live.",
+      "MIGNOW reported that one industrial customer’s legacy code adaptation task took three minutes with the platform, compared with an earlier estimate of 80 hours. The company did not disclose the code’s size or complexity, or how much validation followed the automated work. It also reported an average 40% reduction in project timelines across three customer projects, measured against its usual delivery times for similar engagements.",
+      "The platform is intended for support work after SAP systems enter production as well as for migration projects. MIGNOW said a test with a large food industry company showed MIG Station identifying problems, proposing remedies and fixing routine SAP support tickets in less than 25 minutes. The company also reported that some technical tickets raised during testing and deployment were resolved more than 20 times faster than with previous methods.",
+      "MIG Station uses a different approach from MIGNOW’s existing conversion software, which applies machine learning and knowledge drawn from earlier SAP projects. The new platform uses AI agents that can follow instructions, produce reports and perform technical tasks. Depending on customer settings, the agents can investigate reported problems and either recommend corrective steps or execute them.",
+      "MIGNOW offers three oversight options: autonomous execution, review by MIGNOW specialists, or human approval at each stage. The platform also records actions for auditing and traceability, so customers can inspect what took place in their SAP environments. The company has not provided details on how these options fit with customers’ existing change management processes, separation-of-duties policies or production release controls.",
+      "The launch comes as organizations prepare for SAP Business Suite 7 applications to reach the end of mainstream maintenance in 2027. MIGNOW cited an ISG report on SAP migrations in 2026, which found that 58% of the migrations it examined were behind schedule and over budget. The report identified underestimated complexity, scope growth and limited internal resources as contributors to overruns.",
+      "MIGNOW’s results offer early measures of time saved on particular technical tasks, but they do not establish how those savings affect overall project outcomes. Migration schedules also depend on business process decisions, data readiness, integration testing and user acceptance, according to the source material. ERP teams assessing the platform can ask how its reported results were measured and how its approval settings would work alongside their own controls."
+     ]
+    },
+    "reused": [
+     "at an event in s o paulo on",
+     "routine sap support tickets in less than 25"
+    ]
+   },
+   "primary_category": "SAP S/4HANA",
+   "published": "2026-12-09T16:25:04+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "MIGNOW Launches MIG Station to Automate SAP Migrations, Testing and Support",
+   "updated": "2026-12-10T17:08:08+00:00",
+   "url": "https://erpnews.com/mignow-mig-station-sap-automation/"
   },
   "erpnews.com/pirelli-sap-business-network-vendor-managed-inventory": {
    "draft": {
@@ -829,6 +975,47 @@
    "updated": "2026-12-06T12:06:31+00:00",
    "url": "https://erpnews.com/salesforce-ai-agent-pricing/",
    "wp_id": 1421
+  },
+  "erpnews.com/salesforce-google-geminiforce-crm-integration": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you decide which CRM changes employees should be able to propose through an AI assistant? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Salesforce and Google Cloud’s Geminiforce partnership adds beta access to Salesforce records in Gemini, alongside Slack and Tableau integrations.",
+     "headline": "Salesforce and Google Cloud Add CRM, Slack and Tableau Access to Gemini",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Salesforce and Google Cloud have introduced Geminiforce, a broader partnership that lets sales teams use Gemini to find customer information, examine opportunities and make changes to Salesforce records. Its Salesforce in Gemini plugin is in beta. The announcement also covers expanded Slack integration and access to Tableau analytics within Google’s AI environment.",
+      "The plugin brings live CRM data and prepared sales functions into Gemini, so employees can research accounts, assemble customer briefings and review opportunities without opening Salesforce separately. They can also propose updates to CRM records from Gemini. Salesforce remains the system responsible for the customer data, business rules and permissions applied to those changes.",
+      "The companies plan to extend the connection into individual Google Workspace applications. Proposed features include preparing for customer calls from calendar entries, drafting follow-up messages and transferring meeting notes, commitments and next steps into Salesforce. Those functions are planned rather than part of the beta capabilities described in the announcement.",
+      "Salesforce requires employee approval before a proposed update is saved, and existing Salesforce permissions govern which records a user may view or change. The beta requires a Salesforce Enterprise Edition, Performance Edition, Unlimited Edition or Developer Edition license. It supports Gemini Agent editions Essentials, Team, Standard, Plus and pay-as-you-go, while access also depends on Workspace setup and Salesforce product, API and Model Context Protocol entitlements.",
+      "The Slack connection gives Gemini users a way to search discussions and send messages, including when they are collecting internal context about a customer or account. The companies also plan to let employees mention Gemini in Slack and use the conversation to create Google Docs, Slides, Sheets and Calendar events. Tableau in Gemini is already available, letting users ask questions in ordinary language and produce visualizations from live Tableau data.",
+      "Tableau’s connector retains its metric definitions, governance policies and row-level access limits. Tableau Knowledge can provide context on how an organization defines its measures, helping Gemini interpret questions against those definitions. Together, the CRM, Slack and analytics connections can put an opportunity record, internal account discussions and performance figures within reach during sales preparation.",
+      "KPMG is a strategic design partner and is investing in an internal deployment. The firm has identified more than 20 possible applications, including account research, relationship analysis, marketing campaign work and spotting emerging market trends. KPMG expects to use its internal experience when advising clients, but the companies have not reported measured productivity gains or results from a completed organization-wide deployment.",
+      "For ERP and CRM teams, the announcement adds another route for initiating work on Salesforce data, but does not describe a dedicated ERP connection. A CRM opportunity change could feed forecasting, order management or financial planning processes where a company has configured those integrations; the announcement adds no Gemini functions for ERP orders, inventory checks or invoicing. Teams assessing the beta can review eligible licenses, permissions and administrative settings, then establish which record changes may flow into connected systems. Salesforce and Google Cloud have not said when the plugin will move beyond beta."
+     ]
+    },
+    "reused": [
+     "meeting notes commitments and next steps into salesforce",
+     "essentials team standard plus and pay as you",
+     "to create google docs slides sheets and calendar",
+     "a strategic design partner and is investing in",
+     "applications including account research relationship analysis marketing campaign"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-10T14:08:07+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Salesforce and Google Cloud Launch Geminiforce, Bringing CRM Updates Into Gemini",
+   "updated": "2026-12-10T17:17:55+00:00",
+   "url": "https://erpnews.com/salesforce-google-geminiforce-crm-integration/"
   },
   "erpnews.com/sap-ai-agents-japan": {
    "source": "ERP News",
@@ -921,6 +1108,26 @@
    "updated": "2026-12-08T04:03:13+00:00",
    "url": "https://erpnews.com/sap-global-finance-steiger-behrendt/"
   },
+  "erpnews.com/sap-palantir-ai-data-migration-cloud-erp": {
+   "headline": "SAP releases Palantir migration software for SAP S/4HANA projects",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "SAP Makes Palantir’s AI-Powered Data Migration Tool Generally Available for Cloud ERP",
+   "updated": "2026-12-10T17:04:17+00:00",
+   "url": "https://erpnews.com/sap-palantir-ai-data-migration-cloud-erp/",
+   "wp_id": 1519
+  },
+  "erpnews.com/sap-professional-services-retirement-january-2027": {
+   "headline": "SAP Plans January 2027 Overhaul of Professional Services Portfolio",
+   "primary_category": "SAP",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "SAP to Retire More Than 50 Professional Service Offerings in January 2027",
+   "updated": "2026-12-10T17:12:45+00:00",
+   "url": "https://erpnews.com/sap-professional-services-retirement-january-2027/",
+   "wp_id": 1525
+  },
   "erpnews.com/sap-s4hana-overtakes-ecc-japan-survey": {
    "source": "ERP News",
    "status": "too_old",
@@ -936,6 +1143,47 @@
    "updated": "2026-12-07T04:37:27+00:00",
    "url": "https://erpnews.com/sapinsider-cloud-erp-survey-2026/",
    "wp_id": 1426
+  },
+  "erpnews.com/techem-sap-s4hana-cloud-energy-services": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When connecting building or operational data to ERP, how do you decide which service decisions an AI agent can support and which require employee review? Share your experience in the comments.",
+     "categories": [
+      "SAP S/4HANA"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Techem selected SAP S/4HANA Cloud Public Edition for a program linking ERP processes with building energy data and AI-assisted customer services.",
+     "headline": "Techem Names SAP Cloud ERP as Foundation for Energy Data Services",
+     "image_theme": "cloud_platform",
+     "paragraphs": [
+      "Techem has chosen SAP S/4HANA Cloud Public Edition as the ERP base for a technology program linking its business processes with data from connected building energy devices. The agreement also covers SAP Business Data Cloud and SAP Business AI Platform, with the aim of developing services that can anticipate customer needs.",
+      "Techem and SAP signed the agreement in the second quarter of 2026, and disclosed the selection on December 9. The arrangement names SAP as Techem’s strategic technology partner. Techem is a European building energy services provider with a network of about 70 million devices across Europe.",
+      "The planned system combines the cloud ERP with tools for working with enterprise and energy data in AI applications. Techem expects this setup to help shorten the time needed to develop digital services and support specialized AI agents that analyze energy information and assist customer service teams.",
+      "Techem intends to use data from its device network to spot unusual consumption patterns, anticipate service requirements and offer property owners and tenants guidance on energy use. The company also plans to build commercial services to help customers identify ways to reduce energy consumption, operating costs and carbon emissions.",
+      "The project would extend Techem’s existing monitoring work toward more predictive service. Its Energy Monitoring service in Italy already gives property managers monthly consumption reports, device status information and alerts for anomalies, including cases of zero consumption. The proposed AI agents are intended to help assess when such patterns may call for attention and when customers may need assistance.",
+      "That move entails more than detecting an irregular meter reading: the service process must also determine whether action is needed and how to help the customer. SAP has said the planned AI design will include human accountability, transparency and security. The companies have not described which decisions agents could make on their own or when staff would need to step in.",
+      "Several rollout details remain undisclosed. Techem and SAP have not identified the first business functions in scope, how many devices will feed the new environment initially, which existing systems may be replaced or which countries are planned for deployment. They have also provided no go-live date, implementation schedule or contract value, so the stated service and efficiency gains remain program objectives."
+     ]
+    },
+    "reused": [
+     "sap business data cloud and sap business ai",
+     "enterprise and energy data in ai applications techem",
+     "digital services and support specialized ai agents that",
+     "to reduce energy consumption operating costs and carbon",
+     "monthly consumption reports device status information and alerts",
+     "human accountability transparency and security the companies have"
+    ]
+   },
+   "primary_category": "SAP S/4HANA",
+   "published": "2026-12-09T15:22:04+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Techem Selects SAP S/4HANA Cloud to Power AI-Driven Building Energy Services",
+   "updated": "2026-12-10T17:09:55+00:00",
+   "url": "https://erpnews.com/techem-sap-s4hana-cloud-energy-services/"
   },
   "infor.com/news/infor-and-anthropic-announce-partnership": {
    "source": "Infor News",
@@ -1011,6 +1259,16 @@
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying/",
    "wp_id": 1472
   },
+  "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365": {
+   "headline": "Microsoft previews ERP Copilot and rental tools, expands Dynamics 365 agents",
+   "primary_category": "MICROSOFT",
+   "source": "Dynamics 365 Blog",
+   "status": "drafted",
+   "title": "Delivering the next wave of agentic business processes in Dynamics 365",
+   "updated": "2026-12-10T17:05:11+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/",
+   "wp_id": 1520
+  },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available": {
    "source": "Dynamics 365 Blog",
    "status": "too_old",
@@ -1068,44 +1326,12 @@
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new/"
   },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Which customer-service tasks in Outlook or Teams would you trust an agent to handle, and which should require human review? Share your view in the comments.",
-     "categories": [
-      "MICROSOFT"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Microsoft has put Service Agent in Microsoft 365 into public preview, with tools for handling customer requests across apps and connecting to CRM systems.",
-     "headline": "Microsoft opens its cross-app service agent to public preview",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Microsoft has released Service Agent in Microsoft 365 in Frontier Public Preview. The agent is designed to help employees handle customer requests within Microsoft 365 apps, coordinating follow-up and issue resolution while giving organizations oversight of its work.",
-      "The product is aimed at service tasks that fall to employees outside dedicated support teams. Microsoft says customer interactions often take place in tools such as Outlook and Teams, where staff may otherwise rely on manual processes and scattered information to respond. The agent is intended to bring service functions into those existing workspaces.",
-      "Service Agent can sort incoming requests, draft or send responses, manage follow-ups and track issues toward resolution in Outlook and Teams. Organizations can choose whether a person reviews its work or whether it acts without that step, depending on the task being assigned.",
-      "Administrators and managers can provide approved company knowledge, communication guidance and escalation procedures for the agent to follow. Managers can review its actions and decisions, examine performance data and make corrections. The system can use those corrections as guidance for later interactions and identify areas where its knowledge is incomplete.",
-      "The agent is built to work continuously with its own identity, memory, skills, tools and monitoring. Shared mailboxes and team collaboration features are intended to bring requests, relevant information and specialist input into a common workflow, rather than leaving coordination to individual employees.",
-      "Organizations can also connect service activity to CRM and other business systems. Microsoft cites Dynamics 365 scenarios and integrations using Model Context Protocol through Agent 365. Teams can define task-specific skills by describing a job in natural language, reviewing the proposed inputs and sample output, then approving the skill for use.",
-      "Grupo Águia Branca is using the agent to coordinate work between teams, manage follow-ups and route questions to specialists, according to Thiago do Couto, the company’s Head of Data and Artificial Intelligence. He said the company has received requests to extend the tool to other customer-facing groups.",
-      "Microsoft says the product is built on Agent 365 and WorkIQ, with identity and security controls for autonomous service activity. It is also making capabilities behind Service Agent available to supported agents across its portfolio, which come with their own identities, protected resources and access to productivity applications.",
-      "The preview is available through the Microsoft Frontier Program. A participating tenant needs a Microsoft 365 Copilot or E7 license, and administrators must set a Copilot Credits spending policy that covers the agent and its accountable user. They can activate it in the Microsoft 365 admin center, then create an instance from the agent templates in Microsoft Teams and configure it for their needs.",
-      "Service Agent in Microsoft Copilot remains available under existing user licensing for employees who want to ask questions, find customer information or start CRM actions in Copilot Chat. Microsoft says future work will focus on spotting service needs during everyday tasks, keeping CRM and other records current, reusing knowledge from communications, and coordinating activity across email, Teams, service and sales."
-     ]
-    },
-    "reused": [
-     "service agent in microsoft 365 in frontier public",
-     "continuously with its own identity memory skills tools",
-     "needs service agent in microsoft copilot remains available"
-    ]
-   },
    "primary_category": "MICROSOFT",
    "published": "2026-12-07T16:00:00+00:00",
    "source": "Dynamics 365 Blog",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Service Agent in Microsoft 365: Scale customer service across your organization",
-   "updated": "2026-12-08T13:33:54+00:00",
+   "updated": "2026-12-10T17:13:27+00:00",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365/"
   },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service": {
@@ -1117,6 +1343,45 @@
    "updated": "2026-12-08T13:31:50+00:00",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service/",
    "wp_id": 1454
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which of these Commerce changes would make the biggest difference to your store or B2B sales operations? Share your view in the comments.",
+     "categories": [
+      "MICROSOFT"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Microsoft’s Dynamics 365 Commerce updates add agent-based selling, B2B tools, POS changes and pricing and fulfillment controls.",
+     "headline": "Microsoft expands Dynamics 365 Commerce with agent-led sales and B2B features",
+     "image_theme": "retail",
+     "paragraphs": [
+      "Microsoft has outlined a set of updates for Dynamics 365 Commerce, including features in version 10.0.50, aimed at retailers, manufacturers and distributors. The plans span agent-led shopping, business-to-business sales, point-of-sale tools, pricing controls and order fulfillment. Some capabilities are generally available, while others remain in preview or are planned, and Microsoft cautions that delivery schedules may change.",
+      "Commerce and ERP teams can use natural-language requests to access information and carry out supported tasks through Copilot Cowork. The Dynamics 365 ERP apps plugin for Copilot Cowork and the Dynamics 365 ERP MCP server are generally available, supporting tasks such as reviewing store results, examining register shifts, configuring new locations and creating promotions. The Receipt Designing Business Skill is also available to help staff prepare receipts for different markets and locales.",
+      "Microsoft is making Commerce functions available to AI agents through the Dynamics 365 Commerce MCP server, which is in public preview and runs on Commerce Scale Unit. Retailers can use it to build agent-based experiences across online stores, physical locations and conversational channels, with functions covering product search, stock checks, carts, discounts, checkout and order tracking. A preview POS agent template on GitHub also offers a starting point for conversational store tasks, while the server can be extended with an organization’s own business functions.",
+      "For physical stores, version 10.0.50 is set to bring Tap to Pay to compatible NFC-enabled Android devices through the Adyen companion app, without separate payment equipment. Microsoft is also extending its React-based POS screens to inventory and customer records, adding a receipt designer and enabling label printing from POS. The changes build on earlier mobile POS work for iOS and Android, including offline use and Tap to Pay on iPhone.",
+      "B2B sellers gain tools for managing buyers and counter sales. A multioutlet feature in preview lets a purchasing manager move between authorized buying entities under one login, with the relevant prices, catalogs, credit limits and fulfillment rules applied for each. Trade counter POS, also in preview, is designed for large orders, bulk entry, negotiated prices, account-based payments and warehouse release at the sales counter.",
+      "Microsoft cited hardwood flooring maker MIRAGE as an example of digital commerce supporting direct dealer sales. The company’s Dynamics 365 Commerce dealer portal handles about 45% of stock inquiries through self-service, and order processing time has been cut by more than half. Italian chocolate and gelato maker Venchi reported saving 1,500 hours a year through fulfillment automation; Microsoft said accounting and inventory improvements also helped reduce its cost of goods sold by 2% year over year.",
+      "Pricing updates include configurable rules based on customer, product and sales-order fields, plus approval steps when a manual price change or discount breaches a set margin threshold. Advanced Price Reports can identify affected products after a pricing change, and pricing and promotion schedules can be supplied to Dynamics 365 Demand Planning. Inventory Visibility and Distributed Order Management enhancements are intended to help teams check stock across legal entities and choose fulfillment sources using availability and configured rules; planned transfer-aware availability will also show expected arrival dates for stock moving between locations.",
+      "Microsoft is expanding Commerce Scale Unit availability to Sweden and France, and a separate Headless Commerce license is available for companies using their own storefronts or channels. Commerce environment administration through the Power Platform admin center is in preview, with general availability planned for early 2027. Teams evaluating the update should distinguish available functions from preview and planned items, and check Microsoft’s release information before scheduling deployments; product publishing and developer guidance are also being updated to support larger assortments and Commerce extensions."
+     ]
+    },
+    "reused": [
+     "the dynamics 365 erp apps plugin for copilot",
+     "cowork and the dynamics 365 erp mcp server",
+     "through the adyen companion app without separate payment"
+    ]
+   },
+   "primary_category": "MICROSOFT",
+   "published": "2026-12-08T17:00:00+00:00",
+   "source": "Dynamics 365 Blog",
+   "status": "deferred",
+   "title": "What’s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
+   "updated": "2026-12-10T17:08:50+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/"
   },
   "news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda": {
    "source": "SAP News",
@@ -1272,6 +1537,13 @@
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://news.sap.com/2026/11/why-enterprise-architecture-is-becoming-key-to-successful-ai/"
   },
+  "news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
+   "updated": "2026-12-10T17:08:08+00:00",
+   "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/"
+  },
   "news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws": {
    "source": "SAP News",
    "status": "too_old",
@@ -1293,6 +1565,13 @@
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/"
   },
+  "news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
+   "updated": "2026-12-10T17:04:20+00:00",
+   "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/"
+  },
   "news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future": {
    "source": "SAP News",
    "status": "blocked_by_robots",
@@ -1307,6 +1586,13 @@
    "updated": "2026-12-08T13:32:27+00:00",
    "url": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/"
   },
+  "news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Promocean Puts AI to Work on Procurement with SAP Business AI",
+   "updated": "2026-12-10T17:12:45+00:00",
+   "url": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/"
+  },
   "news.sap.com/2026/12/redwood-keeps-sap-background-processes-running": {
    "source": "SAP News",
    "status": "blocked_by_robots",
@@ -1320,6 +1606,13 @@
    "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
    "updated": "2026-12-08T04:05:10+00:00",
    "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+  },
+  "news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+   "updated": "2026-12-10T17:09:55+00:00",
+   "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/"
   },
   "news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger": {
    "source": "SAP News",
@@ -1341,6 +1634,20 @@
    "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/"
+  },
+  "news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
+   "updated": "2026-12-10T17:13:27+00:00",
+   "url": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/"
+  },
+  "news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Innovation Creates the Opportunity and Adoption Creates the Value: What’s New in SAP Services and Support",
+   "updated": "2026-12-10T17:13:47+00:00",
+   "url": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
   },
   "qad.com/press-release/aphena-pharma-solutions-goes-live-on-qad-adaptive-erp-putting-its-enterprise-on-a-modern-foundation-built-for-action": {
    "source": "QAD News",
@@ -1369,6 +1676,13 @@
    "title": "QAD | Redzone Closes the Gap Between the Shop Floor and the Top Floor",
    "updated": "2026-12-08T04:11:44+00:00",
    "url": "https://www.qad.com/press-release/qad-redzone-closes-the-gap-between-the-shop-floor-and-the-top-floor"
+  },
+  "qad.com/press-release/qad-redzone-expands-championai-into-five-frontline-champions": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD | Redzone Expands ChampionAI into Five Frontline Champions",
+   "updated": "2026-12-10T17:05:59+00:00",
+   "url": "https://www.qad.com/press-release/qad-redzone-expands-championai-into-five-frontline-champions"
   },
   "qad.com/press-release/qad-redzone-joins-the-national-association-of-manufacturers": {
    "source": "QAD News",
@@ -1419,6 +1733,16 @@
    "updated": "2026-12-08T04:03:16+00:00",
    "url": "https://www.sage.com/en-us/blog/ai-accounting/"
   },
+  "sage.com/en-us/blog/audit-ready-agentic-ai-saas-finance": {
+   "headline": "Finance teams need controls before giving AI agents greater authority",
+   "primary_category": "AI",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Agentic AI in finance: is your SaaS audit-ready and set up for AI governance?",
+   "updated": "2026-12-10T17:05:57+00:00",
+   "url": "https://www.sage.com/en-us/blog/audit-ready-agentic-ai-saas-finance/",
+   "wp_id": 1521
+  },
   "sage.com/en-us/blog/behavioral-health-cost-reporting-program-level-of-care": {
    "source": "Sage News",
    "status": "too_old",
@@ -1460,6 +1784,16 @@
    "title": "Dental practice KPIs for multi-location groups: a scorecard by location",
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://www.sage.com/en-us/blog/dental-practice-kpis-multi-location-scorecard/"
+  },
+  "sage.com/en-us/blog/ehr-general-ledger-reconciliation-behavioral-health": {
+   "headline": "Behavioral health providers need clear rules for monthly revenue close",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "EHR to general ledger reconciliation for behavioral health",
+   "updated": "2026-12-10T17:10:44+00:00",
+   "url": "https://www.sage.com/en-us/blog/ehr-general-ledger-reconciliation-behavioral-health/",
+   "wp_id": 1522
   },
   "sage.com/en-us/blog/enterprise-bi-solutions": {
    "source": "Sage News",
@@ -2136,6 +2470,448 @@
    "updated": "2026-12-09T06:14:25+00:00",
    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
   },
+  "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which communication channels and pricing model would matter most when assessing an AI agent service for your business systems? Share your view in the comments.",
+     "categories": [
+      "VC NEWS",
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "AgentPhone raised $4.5 million to expand its AI-agent calling and messaging service, which it says handles more than one million daily interactions.",
+     "headline": "AgentPhone secures $4.5 million to expand AI communications service",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "AgentPhone has raised $4.5 million in seed funding to grow its communications infrastructure for AI agents. The company plans to use the money to hire its first engineers, enter more countries, add communication options and scale its business. AgentPhone says its service handles more than one million calls and text messages per day, while revenue has at least doubled each month for the past six months.",
+      "Brothers Manav Modi and Meet Modi founded the startup to let developers and businesses set up AI agents that can contact people through familiar communication services. AgentPhone supports SMS, RCS, iMessage and WhatsApp, along with voice calls. The company’s aim is to let agents start using these channels without a person handling the initial phone-service registration.",
+      "The founders initially worked on a product called Relay, which was intended to give users an additional number controlled by AI. During development, they ran into compliance issues, limitations in provider APIs and sign-up procedures that could not be completed without a human. They shifted their focus from the Relay product to building the communications infrastructure agents could use.",
+      "AgentPhone says it works directly with carriers and spent more than six months getting approvals and building a technology stack designed for AI agents. Developers can provide an agent with a prompt to start the registration process. They can connect their own voice infrastructure or use AgentPhone’s, and the service links calling and messaging options through a web API and webhook.",
+      "The platform is available in the U.S., Canada and the U.K., with expansion to other countries on the company’s agenda. AgentPhone reports 7,500 customers, including large businesses as well as smaller developers and hobbyists. About one-quarter of those customers pay for the service, and the company says business agents account for more of the usage volume than consumer projects.",
+      "Customers are charged according to message volume and call minutes, so costs depend on how much they use the service. AgentPhone also has some subscription products that do not carry per-message charges, and the founders have said they want to develop subscription options further. The company says its usage-based approach lets customers decide how much to use and add credits as needed.",
+      "Investors in the round include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund and Rebel Fund. AgentPhone went through Y Combinator after the founders changed direction toward building the infrastructure layer. The company says it hopes to establish itself as a carrier next year, alongside its current plans to widen its geographic and channel coverage.",
+      "For ERP teams considering AI agents that communicate with customers or employees, the current service details raise practical questions about channel availability, geographic reach and usage-based costs. The source information does not describe integrations with ERP products, so teams would need to establish how AgentPhone could fit with their existing applications before relying on it. Its planned expansion and carrier ambitions are developments to track.",
+      "The service is aimed at developers and businesses building agents that need to place calls or exchange messages, rather than at a particular ERP product or vendor. Its reported customer base includes companies in HR and real estate, as well as smaller builders. Whether the company’s approach gains traction with enterprise software teams will depend in part on how its support for channels, countries and pricing develops."
+     ]
+    },
+    "reused": [
+     "raised 4 5 million in seed funding to",
+     "in the u s canada and the u",
+     "include robinhood ventures swift ventures yc pioneer fund"
+    ]
+   },
+   "primary_category": "VC NEWS",
+   "published": "2026-12-09T15:25:26+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "updated": "2026-12-10T17:19:57+00:00",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+  },
+  "techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do your teams assess AI tools that use data from internal systems to support regulated work? Share your view in the comments.",
+     "categories": [
+      "AI",
+      "VC NEWS"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Life sciences AI startup Valkai reached a $1.5 billion valuation in a Series B led by Index Ventures, bringing total funding above $250 million.",
+     "headline": "Valkai secures $1.5B valuation in Series B led by Index Ventures",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Valkai has reached a $1.5 billion valuation after announcing a Series B round led by Index Ventures. The life sciences AI startup did not disclose how much it raised in the round, but says its total funding now exceeds $250 million.",
+      "The company is nearly two years old and is run by founder Vignesh Rajendran, who is 29. Sequoia Capital and Andreessen Horowitz are also backers.",
+      "Valkai’s system is designed for life sciences companies. It draws on information held in separate internal systems to support drug development and related administrative work.",
+      "The system can help design drug trials, document evidence and prepare regulatory filings, according to the company’s description. Valkai also says it assists with paperwork that can slow work in the pharmaceutical industry.",
+      "AbbVie and Bausch + Lomb are among Valkai’s customers. The company has not provided details in the announcement about how those organizations use the system.",
+      "Index Ventures believes the tool could help drugmakers bring medicines to market months sooner. That is the investor’s view of the potential benefit, rather than a reported outcome from a customer deployment.",
+      "For ERP and IT teams at pharmaceutical companies, the system’s use of data from internal systems is a point to track when assessing how AI may support regulated workflows. The announcement does not detail specific integrations or how the product fits with existing company processes."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-09T22:19:32+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "updated": "2026-12-10T17:13:47+00:00",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+  },
+  "techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Do you track AI usage and per-unit prices together when reviewing your organization’s spending? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Enterprise AI token use rose sharply while spending stayed level, as prices fell and companies adjusted their provider choices.",
+     "headline": "Enterprise AI usage climbs while spending growth cools",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Enterprise use of AI is increasing, but the growth in spending is not keeping pace. Research by Citadel Securities and Ramp found that since late July, token consumption rose 89% while total spending on tokens stayed roughly level.",
+      "The gap reflects sharp price reductions among AI providers. The average amount paid for a token fell 47%, as competition pushed prices down. The figures suggest that rising usage alone may not produce higher revenue for providers.",
+      "Ramp’s data also points to a change in how companies spend as they gain experience with AI. A typical business increases its AI spending by an average of 23.6% per month during its first year of use. By month 18, monthly growth has slowed to 6.8%.",
+      "That pattern may indicate that early experimentation gives way to more measured adoption. As companies learn where AI fits their work, they can make more selective decisions about spending. The data does not specify which business functions account for the changes.",
+      "Provider choices are also shifting. Within a year of adopting AI, almost 70% of businesses use multiple providers, according to Ramp. About 8% change providers each month, a sign that enterprise spending is not necessarily locked in after an initial selection.",
+      "November figures show a month-to-month split between two major providers. Spending on tokens from OpenAI fell 6.2%, while spending with Anthropic increased 5.5%. Across all model providers, spending edged up 0.6%.",
+      "Open-source models account for a small share of tracked business spending: about 1%, excluding self-hosted use. Ramp lead economist Ara Kharazian said their influence on pricing may be greater than that share suggests, because they can limit what larger providers are able to charge.",
+      "For ERP teams evaluating AI, the findings point to several measures to track together: usage, unit prices, total spend and provider changes. Higher consumption does not automatically mean higher costs or greater provider revenue, so teams should assess their own spending patterns rather than rely on usage growth alone."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-09T20:04:30+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "updated": "2026-12-10T17:16:58+00:00",
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+  },
+  "techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "updated": "2026-12-10T17:18:25+00:00",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+  },
+  "techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "updated": "2026-12-10T17:19:07+00:00",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
+  },
+  "techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "updated": "2026-12-10T17:25:13+00:00",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+  },
+  "techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Would a shared, permission-based library help your team reuse internal tools instead of rebuilding them? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Anthropic is testing a Claude page where eligible business customers can discover and adapt artifacts shared within their organization.",
+     "headline": "Anthropic opens a shared discovery page for Claude-created work",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Anthropic is adding an Explore page to Claude so users can find and reuse artifacts made by colleagues. The feature is intended to help teams build on work already created inside their organization rather than start from scratch.",
+      "Artifacts can include documents, dashboards and small applications. Anthropic introduced them in 2024, and users can adapt an existing item to suit their own work or their team’s needs, such as modifying a task tracker.",
+      "The company-level page is for customers on Claude Team and Enterprise plans. It is turned on by default for Team customers, while an Enterprise account owner must enable it.",
+      "Users can make an artifact discoverable to colleagues by selecting “Show on Explore” when they publish it. The page displays only items that other people in the organization already have permission to access.",
+      "Administrators can also feature selected artifacts on the page, giving them greater visibility. That may help employees find commonly used resources, although the source does not describe any ranking system or measures of use.",
+      "Anthropic is also introducing a public page with examples created by people at the company and other creators. Among the examples are a group card for teammates to sign and a “kudos garden” for recognizing colleagues.",
+      "The new page is in beta and can be accessed through Claude’s browser and desktop versions, but not its mobile app. It is unavailable in the EU and U.K., and organizations using Claude’s HIPAA-ready setup cannot use the feature."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-09T19:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "updated": "2026-12-10T17:24:55+00:00",
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+  },
+  "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your organization decide whether automated activity is legitimate or a fraud risk? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Foil has introduced fraud detection and agent browsing tools aimed at helping businesses manage both malicious bots and legitimate online agents.",
+     "headline": "Foil introduces tools to distinguish harmful bots from online agents",
+     "image_theme": "security",
+     "paragraphs": [
+      "Foil has entered the market with software intended to help businesses identify harmful automated activity while allowing legitimate agents to use the internet. The startup says its aim is to support automation in buying and selling without exposing companies to fraud.",
+      "The company has outlined two products. Foil Detection is designed to identify fraud for businesses, while Foil Agent Browser routes agent traffic through specialized network connections so agents can browse the internet with fewer interruptions.",
+      "The products address different sides of the same problem: companies need to detect malicious automated activity, but also need to make room for software agents that perform tasks on people’s behalf. Foil’s approach is to provide tools for both detection and agent access, rather than treating all bot activity as harmful.",
+      "Nikita Bier, formerly X’s head of product, is a co-founder. Alan Meier, Foil’s CEO and another co-founder, previously led fraud and identity at Plaid for more than four years. He also established Cognito, an identity verification company later acquired by Plaid.",
+      "Other co-founders include Christopher Park, who previously worked at X; Nick Gara, a former stealth browser engineer; and Anton Samwell, a former Plaid executive. The group brings experience in product, fraud, identity and browser engineering, according to the company.",
+      "Foil enters a field that already includes other efforts to establish trust online as automated activity grows. World, formerly Worldcoin, is one of the competitors identified in the company’s market; it offers a tool intended to support agent-led commerce.",
+      "For ERP and business software teams, Foil’s announcement is relevant to the broader question of how online systems distinguish authorized automation from fraud. The company has not described specific ERP integrations, customer deployments or product performance, so teams considering its tools will need more information about those areas."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-09T22:26:39+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "updated": "2026-12-10T17:23:31+00:00",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+  },
+  "techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When considering custom-built ERP software, which checks would your team require before moving a core process away from a packaged system? Share your view in the comments.",
+     "categories": [
+      "VC NEWS",
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Hercules raised $41 million to expand its AI platform for custom business applications, including ERP systems used by logistics and construction firms.",
+     "headline": "Hercules raises $41 million to build AI-powered business software",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "Hercules has secured $41 million in a Series A round to expand a platform for building business applications with AI. The San Francisco startup is targeting established companies that want software for operations such as customer management, enterprise resource planning and supply chain management. Founder Brendan Falk says Hercules is aiming at markets served by providers including Salesforce, SAP and ServiceNow, rather than competing chiefly with other AI coding platforms.",
+      "General Catalyst led the investment, with Andreessen Horowitz also taking part. Andreessen Horowitz had previously put $5 million into Hercules in a seed round in 2025, which had not been disclosed before; Falk said the new financing brings total funding to $46 million. Hercules was started in 2025 by Falk and Grant Gurvis, who was a founding engineer at Fig, Falk’s previous developer tools company, which he sold to Amazon in 2023.",
+      "The company is concentrating on businesses in manufacturing, construction, logistics and wholesale. Falk’s view is that companies with established operations are more likely to keep using software that supports their work than people building applications around an untested business idea. Hercules offers a way for employees without software development skills to create applications by describing what they need to an AI assistant.",
+      "The platform includes tools for building CRM, ERP and supply chain systems, rather than focusing on general-purpose websites or prototypes. Hercules has developed its own services for application hosting, identity and access management, payments, email delivery, file storage and access to AI models. Falk says this means customers can build and deploy applications without opening accounts with multiple providers, managing API keys or connecting separate services themselves.",
+      "Businesses can export the code for applications made with Hercules and run it elsewhere. Falk argues that staying on Hercules costs less and avoids the work of managing infrastructure, while the company’s own systems give it control over application costs, performance and capacity. He also said some applications built on the platform exceed one million lines of code and have passed 10,000 code changes.",
+      "Hercules says its customers include companies in logistics, industrial equipment distribution and construction. McHale Komatsu, a Komatsu equipment distributor in the U.K. and Ireland, moved its customer relationship management system from Salesforce to Hercules, according to Falk. The move provides an example of the platform being used to replace an established business application rather than to build a standalone prototype.",
+      "Petony Transportes, a freight company, had received a $230,000 proposal from a software agency to develop an ERP system over eight months. Its founder, Pedro Amaral, instead built the system with Hercules and put it into service in two months, Falk said; he also attributed 20% revenue growth at the company to the system. MMA Plumbing, which serves about 4,000 customers a year, used Hercules to develop a 46-module ERP system in place of products from vendors including Exact and Visma.",
+      "Falk says some Hercules customers spend more on the platform than they did on their previous software, while reporting revenue increases of 20% or more. He said the company’s annualized revenue run rate grew from about $1 million in January to tens of millions of dollars in November, without disclosing exact revenue, valuation, staffing or customer totals. To address concerns about using AI-generated software for core operations, Hercules offers automated checks covering security, software architecture, testing, scalability and database design, as well as technical help with migrations, integrations, bug fixes and security improvements. Quentin Clark, formerly chief technology officer at SAP and Dropbox, is joining the board as part of the funding round."
+     ]
+    },
+    "reused": [
+     "management enterprise resource planning and supply chain management",
+     "hosting identity and access management payments email delivery",
+     "customer relationship management system from salesforce to hercules",
+     "system over eight months its founder pedro amaral",
+     "1 million in january to tens of millions",
+     "chief technology officer at sap and dropbox is"
+    ]
+   },
+   "primary_category": "VC NEWS",
+   "published": "2026-12-09T17:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "updated": "2026-12-10T17:26:02+00:00",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+  },
+  "techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How would you divide work between an individual AI assistant and a shared team agent? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Google is adding personal and team AI subagents to Workspace, alongside expanded Gemini support for connected apps and model selection.",
+     "headline": "Google expands Workspace Gemini with personal and team AI agents",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Google has added Minis, a new type of AI subagent, to its enterprise Gemini offering. The assistants are designed to work within Google Workspace and take on tasks users assign through prompts.",
+      "Personal Minis act as extensions of an individual user’s Gemini agent. Google says they operate with that user’s credentials and can reach only the systems and information the user has permitted.",
+      "Each Mini has its own email address and Google Drive account. That setup lets users work with an assistant through those tools and assign it tasks that span connected services.",
+      "Google describes two forms of Mini: one for an individual and another for team use. The team version is intended to support handoffs between systems and work involving multiple users.",
+      "The launch is part of a wider update to Gemini in Workspace. The agent, introduced in October, can work across Google services and third-party applications, including Slack.",
+      "Google says the Gemini agent can draw on company information, use context from earlier work and apply policies and data limits across apps. Those capabilities accompany the new assistants, rather than being limited to Minis.",
+      "The update also adds model selection for individual tasks. Users can choose a model themselves or set Gemini to select one automatically based on which it considers most efficient for the task.",
+      "For organizations, the announced changes make task delegation and access boundaries key points to assess when considering Gemini workflows. Google’s description ties Minis’ reach to the systems and information each user permits, while the broader agent is designed to work across connected apps."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-09T14:30:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "updated": "2026-12-10T17:26:34+00:00",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+  },
+  "techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "updated": "2026-12-10T17:13:27+00:00",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+  },
+  "techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "updated": "2026-12-10T17:24:10+00:00",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  },
+  "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "updated": "2026-12-10T17:22:36+00:00",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+  },
+  "techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "updated": "2026-12-10T17:24:27+00:00",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+  },
+  "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "What evidence would your team need before trusting an AI model to control equipment or other physical processes? Share your view in the comments.",
+     "categories": [
+      "AI",
+      "VC NEWS"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "World Mechanics raised $30 million to develop tools for examining and verifying AI models used in robots and other physical systems.",
+     "headline": "World Mechanics secures $30 million for robot AI research",
+     "image_theme": "ai",
+     "paragraphs": [
+      "World Mechanics has raised $30 million to develop ways to inspect how AI models for robots and other machines work internally. The San Francisco research company is applying interpretability methods, used mainly with language models, to physical AI systems, with the aim of helping companies examine and verify model behavior.",
+      "The need arises as generative AI moves into control of physical machines. Unlike traditional programs built from defined instructions, end-to-end neural networks can be difficult to assess, particularly when a robot faces conditions that differ from its training examples. Simulation can test many scenarios, but it may not explain what a model is responding to or how it reaches a decision.",
+      "World Mechanics plans to analyze the internal organization of neural networks rather than rely only on their visible outputs. Physical AI models can use video, laser sensor readings and touch data alongside language. Some of that information may not be expressed in a model’s verbal reasoning, even when it affects the model’s actions.",
+      "The company is working with businesses in security, healthcare and aerospace on tools to examine, debug and verify their models. One application is surgical robotics: if an artery disappears from a camera view during training, researchers could check whether the model continues to represent it internally. That could help identify whether the system retains relevant information when an object is temporarily obscured.",
+      "World Mechanics co-founders are Sonia Joseph, previously a Meta AI researcher; Constantin Venhoff, who worked at Meta and Anthropic during his PhD; and Ananya Kachru, formerly of consulting firm Incandesecent. Founded this year, the company is based in San Francisco and is organized as a public benefit corporation. Its funding round was led by a16z, with Radical Ventures, Laude Ventures and other investors also participating.",
+      "The team is also exploring ways to improve model performance and reduce the amount of training required. Its research areas include directing models to use particular internal components for specific tasks, incorporating interpretability during early training, and using simulated what-if cases to study how a model’s response changes. Other approaches include built-in assumptions that can make physical concepts easier for a model to learn.",
+      "Those methods have roots in language-model research but have not been widely applied to physical AI, according to the company. World Mechanics is pursuing research while working with industry partners, including manufacturing, aerospace and energy businesses that are interested in using AI in their systems. The company has also received interest from robotics firms, though it has not named them.",
+      "For manufacturing IT and ERP teams, the practical issue to watch is whether internal model analysis becomes a usable part of evaluating AI systems connected to industrial operations. World Mechanics is developing tools with partners, but the source does not describe a commercial release or an integration with ERP software. Its progress will show whether interpretability can help companies check model behavior before relying on AI in physical processes."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-09T21:17:22+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "updated": "2026-12-10T17:14:46+00:00",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+  },
+  "techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "updated": "2026-12-10T17:06:43+00:00",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+  },
+  "techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which business apps would you connect to an assistant first, and what approval controls would your team require? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Meta is adding business app connections to Muse and testing the assistant in eligible Meta One plans with expanded usage and team access.",
+     "headline": "Meta expands Muse connections and starts subscription-plan testing",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Meta is adding connections between its Muse AI assistant and more business software, including tools from Adobe and HubSpot. The company will also test Muse in eligible Meta One professional subscription plans, where subscribers will get additional usage and features.",
+      "Muse already connects with apps such as Shopify and Slack. The new additions include services for design, customer management, accounting, HR, social media and customer support, with Meta saying it expects to add further connections over time.",
+      "Meta says Muse can draw information from multiple connected services and use it to carry out workflows, from spotting business opportunities to taking action on them. The aim is to give the assistant context across several parts of a business rather than limit it to a single chat interaction.",
+      "Businesses decide which accounts and information Muse can access. Meta says the assistant will not publish content, send messages or spend money without user approval, a control business teams should consider when deciding which accounts to connect.",
+      "Muse is available to try without charge. Meta’s announcement is aimed at small businesses using tools for sales, operations and marketing, including those that want the assistant to work with information already held in their business apps.",
+      "Meta One professional plans start at $14.99 per month and include features such as a verified badge, access to Meta’s AI customer agent, and publishing and analytics tools. Muse will be tested with eligible subscribers, with the features available depending on the plan.",
+      "The subscription version will include increased usage allowances, a separate workspace for business activity and team access for as many as 20 people, depending on the subscription tier. Meta says current Meta One subscribers will not pay an additional fee for Muse; it previously expanded the assistant to small businesses in late September."
+     ]
+    },
+    "reused": [
+     "muse in eligible meta one professional subscription plans",
+     "a verified badge access to meta’s ai customer"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-10T16:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "updated": "2026-12-10T17:20:42+00:00",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  },
+  "techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When evaluating an AI service, how much weight do you give to the infrastructure and capacity plans behind it? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Nscale is slowing work at its West Virginia data center campus as it seeks financing, putting planned capacity for Anthropic in question.",
+     "headline": "Nscale slows West Virginia campus work while seeking new financing",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Nscale is reducing activity at its Monarch Compute Campus in West Virginia while it works to secure financing, putting the project’s schedule in doubt. The developer said work could remain paused into 2027, although it hopes to complete financing in the first quarter.",
+      "The planned campus is designed for 8 gigawatts of data center capacity. Work had already been expected to stop temporarily over the holidays, but Nscale’s financing difficulties may extend the interruption beyond that break.",
+      "The pause affects plans involving Anthropic, which was set to receive about one-third of Monarch’s initial 1.38-gigawatt capacity. Anthropic has said it would spend up to $45 billion to use Nvidia chips hosted at the site.",
+      "Nscale’s financing challenge comes as Nvidia reconsiders its role in funding data center projects. The chipmaker has helped developers obtain financing, and has also made large investments in AI companies. This year, it reportedly committed more than $40 billion in equity investments.",
+      "Nvidia has also offered to support resale prices for its GPUs if a data center owner fails. Such arrangements have prompted concern about the links between AI companies, infrastructure providers and chip suppliers, and what could happen if investment in AI weakens.",
+      "In a delayed quarterly report, Nvidia warned that some of its cloud computing partners had faced delays or changes in planned fundraising. It also cited difficulties obtaining land and power, completing data center infrastructure on schedule, and matching supply with demand. Nvidia cautioned investors about relying on its internal financial controls.",
+      "Nscale, a U.K.-based developer, had reportedly planned to go public in November but postponed its IPO until next year. The company has attributed the longer financing process for Monarch to market conditions.",
+      "For organizations planning AI workloads, the project is a reminder to track changes to the infrastructure and capacity behind announced service plans. ERP teams assessing AI services can watch for updates on Monarch’s financing and whether the planned capacity for Anthropic changes."
+     ]
+    },
+    "reused": [
+     "third of monarch’s initial 1 38 gigawatt capacity",
+     "anthropic has said it would spend up to",
+     "45 billion to use nvidia chips hosted at"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-10T14:58:02+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "updated": "2026-12-10T17:21:35+00:00",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  "techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
+   "headline": "Conduct raises $100 million at a $1.35 billion valuation",
+   "primary_category": "VC NEWS",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "updated": "2026-12-10T17:11:30+00:00",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "wp_id": 1523
+  },
+  "techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "updated": "2026-12-10T17:09:15+00:00",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -2144,5 +2920,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-09"
+ "last_completed_live_date": "2026-12-10"
 }
