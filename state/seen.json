@@ -1008,42 +1008,15 @@
    "url": "https://erpnews.com/microsoft-copilot-chat-dynamics-365-erp/"
   },
   "erpnews.com/mignow-mig-station-sap-automation": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Which SAP migration tasks have taken the most time on your projects, and would you trust AI agents to handle any of them? Share your experience in the comments.",
-     "categories": [
-      "SAP S/4HANA"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "MIGNOW’s MIG Station adds AI agents for SAP code adaptation, migration testing and support, with the company reporting early time savings.",
-     "headline": "MIGNOW adds AI agents for SAP code fixes, testing and support",
-     "image_theme": "ai",
-     "paragraphs": [
-      "MIGNOW has made MIG Station available to its customers, adding AI agents to its software for SAP migration and support work. The Brazilian company introduced the platform at an event in São Paulo on Dec. 8, 2026. It is designed to identify technical problems, suggest or carry out fixes, and adapt custom code.",
-      "The product extends MIGNOW’s automation beyond system conversion. In migration and upgrade projects, teams can use it to address issues found during unit tests, project workshops and user acceptance testing. It also covers custom code remediation, work after conversion, deployment preparation and intensive support after go-live.",
-      "MIGNOW reported that one industrial customer’s legacy code adaptation task took three minutes with the platform, compared with an earlier estimate of 80 hours. The company did not disclose the code’s size or complexity, or how much validation followed the automated work. It also reported an average 40% reduction in project timelines across three customer projects, measured against its usual delivery times for similar engagements.",
-      "The platform is intended for support work after SAP systems enter production as well as for migration projects. MIGNOW said a test with a large food industry company showed MIG Station identifying problems, proposing remedies and fixing routine SAP support tickets in less than 25 minutes. The company also reported that some technical tickets raised during testing and deployment were resolved more than 20 times faster than with previous methods.",
-      "MIG Station uses a different approach from MIGNOW’s existing conversion software, which applies machine learning and knowledge drawn from earlier SAP projects. The new platform uses AI agents that can follow instructions, produce reports and perform technical tasks. Depending on customer settings, the agents can investigate reported problems and either recommend corrective steps or execute them.",
-      "MIGNOW offers three oversight options: autonomous execution, review by MIGNOW specialists, or human approval at each stage. The platform also records actions for auditing and traceability, so customers can inspect what took place in their SAP environments. The company has not provided details on how these options fit with customers’ existing change management processes, separation-of-duties policies or production release controls.",
-      "The launch comes as organizations prepare for SAP Business Suite 7 applications to reach the end of mainstream maintenance in 2027. MIGNOW cited an ISG report on SAP migrations in 2026, which found that 58% of the migrations it examined were behind schedule and over budget. The report identified underestimated complexity, scope growth and limited internal resources as contributors to overruns.",
-      "MIGNOW’s results offer early measures of time saved on particular technical tasks, but they do not establish how those savings affect overall project outcomes. Migration schedules also depend on business process decisions, data readiness, integration testing and user acceptance, according to the source material. ERP teams assessing the platform can ask how its reported results were measured and how its approval settings would work alongside their own controls."
-     ]
-    },
-    "reused": [
-     "at an event in s o paulo on",
-     "routine sap support tickets in less than 25"
-    ]
-   },
+   "headline": "MIGNOW adds AI agents for SAP code fixes, testing and support",
    "primary_category": "SAP S/4HANA",
    "published": "2026-12-09T16:25:04+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "MIGNOW Launches MIG Station to Automate SAP Migrations, Testing and Support",
-   "updated": "2026-12-10T17:08:08+00:00",
-   "url": "https://erpnews.com/mignow-mig-station-sap-automation/"
+   "updated": "2026-12-11T19:29:09+00:00",
+   "url": "https://erpnews.com/mignow-mig-station-sap-automation/",
+   "wp_id": 1536
   },
   "erpnews.com/pirelli-sap-business-network-vendor-managed-inventory": {
    "draft": {
@@ -3199,5 +3172,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-11"
+ "last_completed_live_date": "2026-12-12"
 }
