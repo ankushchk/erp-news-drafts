@@ -483,47 +483,25 @@
    "wp_id": 1450
   },
   "erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How do you plan to assess agent credit use when task size and data quality vary across transactions? Share your experience in the comments.",
-     "categories": [
-      "MICROSOFT"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Microsoft will base Copilot Credit use for selected Dynamics 365 agents on task complexity, beginning with ERP and Business Central agents in January 2027.",
-     "headline": "Microsoft to Tie Dynamics 365 Agent Credits to Task Workload",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Microsoft plans to change how it measures Copilot Credit use for selected Dynamics 365 agents, with task complexity determining consumption from January 2027. Under the current approach, each action uses a set credit amount even when one task involves more steps or information sources than another. The revised estimates will allow simpler work to use fewer credits and more demanding work to use more.",
-      "The first changes cover agents in Dynamics 365 Business Central and Dynamics 365 ERP. Microsoft has scheduled a February 2027 move for agents in Dynamics 365 CRM, including the Approvals Agent in Dynamics 365 Project Operations. The credit-based approach matches the model Microsoft uses for other AI services billed through Copilot Credits.",
-      "The January group includes the Business Central Expense Agent, the Payables Agent and the Sales Order Agent. It also covers Dynamics 365 ERP tools such as the Account Reconciliation Agent, Invoice Capture and the Procurement Agent. Each agent has a license requirement: Finance agents require Dynamics 365 Finance Premium, while the Procurement Agent requires Supply Chain Management Premium.",
-      "Microsoft’s published estimates divide most agent tasks into light, medium and heavy scenarios. For the Business Central Payables Agent, processing a one- or two-line invoice from a known vendor without purchase order matching is estimated at 70 to 75 credits. An invoice with at least nine lines, or one involving several purchase orders, a missing order number or uncertain item matches, is estimated at 150 to 300 credits.",
-      "Invoice Capture estimates also vary with the document. A one-page vendor invoice is estimated at 15 to 25 credits, compared with 120 to 140 credits for a five-page invoice. The capability also uses Azure Document Intelligence, which Microsoft estimates at about one credit for each page processed.",
-      "For the Account Reconciliation Agent, Microsoft estimates five credits for each exception. Procurement Agent estimates vary by supplier email: an inbound message citing one or two purchase orders is estimated at 60 to 75 credits, while one citing six to nine is estimated at 80 to 110. Sending an outbound supplier email is estimated at 15 to 25 credits.",
-      "The Expense Agent estimate for Business Central ranges from 10 to 15 credits for a basic receipt to 25 to 30 credits when the task involves itemization, VAT calculations and exception flags. In Project Operations, the Time Entry Agent is estimated at 10 to 20 credits for a timesheet with one to three entries and 30 to 40 credits for one with seven to 10. Microsoft’s estimates rise with the amount and difficulty of the submitted work.",
-      "A separate change concerns calls made by agents to Model Context Protocol tools in Business Central, Dynamics 365 Finance & Operations and Commerce. Microsoft announced usage-based billing for these tools in September, with each call priced at 0.1 Copilot Credits. The change is due in early 2027; Commerce and Finance & Operations tools are scheduled to follow in February.",
-      "For ERP administrators and finance teams, the revised estimates make transaction details relevant to credit use. Microsoft’s examples place longer invoices, multiple purchase orders and ambiguous item matches in higher-use scenarios. Teams reviewing agent consumption can compare their transaction patterns with the published estimates, while administrators retain their existing controls for capacity and spending."
-     ]
-    },
-    "reused": [
-     "dynamics 365 business central and dynamics 365 erp",
-     "the approvals agent in dynamics 365 project operations",
-     "such as the account reconciliation agent invoice capture",
-     "140 credits for a five page invoice the",
-     "20 credits for a timesheet with one to",
-     "tools in business central dynamics 365 finance operations"
-    ]
-   },
+   "headline": "Microsoft to Tie Dynamics 365 Agent Credits to Task Workload",
    "primary_category": "MICROSOFT",
    "published": "2026-12-09T14:29:48+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Dynamics 365 Agent Credit Use Will Vary by Task Complexity From January",
-   "updated": "2026-12-10T17:07:28+00:00",
-   "url": "https://erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january/"
+   "updated": "2026-12-11T18:30:27+00:00",
+   "url": "https://erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january/",
+   "wp_id": 1529
+  },
+  "erp.today/dynamics-365-finance-reconciliation-agent": {
+   "headline": "Dynamics 365 Finance Agent Spots Ledger Differences During the Accounting Period",
+   "primary_category": "Dynamics 365 Finance",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Dynamics 365 Finance Agent Moves Reconciliation Ahead of the Month-End Close",
+   "updated": "2026-12-11T18:31:09+00:00",
+   "url": "https://erp.today/dynamics-365-finance-reconciliation-agent/",
+   "wp_id": 1530
   },
   "erp.today/epicor-brands-explained-work-around-core-erp": {
    "headline": "Epicor’s specialist software spans quoting, EDI and factory workflows",
@@ -551,6 +529,46 @@
    "updated": "2026-12-09T06:06:24+00:00",
    "url": "https://erp.today/infor-details-governed-case-management-for-high-risk-council-matters/",
    "wp_id": 1471
+  },
+  "erp.today/morning-brew-inc-runs-two-day-close-on-sage-intacct": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you keep reporting dimensions and cost centers manageable as new business units are added? Share your experience in the comments.",
+     "categories": [
+      "Sage Intacct"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Morning Brew says Sage Intacct helps it close in two days, report by franchise and automate more billing through a CRM connection.",
+     "headline": "Morning Brew completes its finance close in two days with Sage Intacct",
+     "image_theme": "finance",
+     "paragraphs": [
+      "Morning Brew Inc. says its finance team closes the books in two days using Sage Intacct. The media company has grown beyond its daily business newsletter to include consumer and B2B franchises, podcasts, video, social channels and events. Sage says the ERP system’s reporting structure and connection to the company’s customer relationship management system support finance operations across that expanding portfolio.",
+      "The company’s reporting needs have changed as it added franchises. When Jordan Schwartz joined as vice president of finance in 2021, Morning Brew had four B2B franchises. Sage says finance reporting previously required outside consultants or developer time, and the team wanted a system that could support its work without downtime, separate data stores or delays for software updates.",
+      "Sage Intacct uses dimensions, which let finance staff tag ledger data by categories such as franchise or department and then use those tags to produce reports. Morning Brew can create parent-child relationships and report across multiple dimensions. Schwartz says the team can add a cost center directly rather than asking developers to code one, a change that makes it easier to reflect new business structures in the system.",
+      "The company receives business insights by the third business day, Schwartz says. That timing gives finance a chance to review individual franchise profit and loss results and make adjustments within the quarter. He also says a two-day close leaves little margin for error, so the team has to balance speed with control and data quality.",
+      "Morning Brew is also connecting Sage Intacct with its CRM to automate more billing, according to Andrew Warner, senior director of strategic finance. Sage attributes the billing automation and reduced manual oversight to the API connection and CRM integration. Schwartz says the integration lets the team check and synchronize information between systems, and that maintaining a steady flow of data was a factor in the company’s decision to use Intacct.",
+      "Warner reports that days sales outstanding has fallen by more than 27% this year. The measure tracks the average time a business takes to collect payment after a sale. The reported improvement links the ERP and CRM work to receivables as well as the accounting close, although Sage’s account does not provide a starting figure or a specific number of days saved.",
+      "Sage points to other customer results and product features related to close times. The United Service Organizations reduced bank reconciliation from five or six days to about three and shortened its monthly close by roughly a day and a half, Sage says. Sage has also added Close Analytics to Intacct, a tool that tracks close duration by entity and reporting period while a close is in progress.",
+      "Sage’s Intacct product lineup includes agents for accounts payable, period close and assurance, as well as a Finance Intelligence Agent. At a partner event in Atlanta on November 5, Sage described plans for AI Workspaces that will build on those agents. The account does not specify a release date or describe additional capabilities for the planned workspaces.",
+      "For finance teams evaluating a similar setup, Morning Brew’s example centers on two operational questions: whether ledger categories can expand with the business without developer work, and whether billing data can move between the CRM and ERP with less manual handling. Sage’s reported close and receivables results provide measures teams can compare with their own processes, while Close Analytics offers a way to monitor close duration by entity and period."
+     ]
+    },
+    "reused": [
+     "bank reconciliation from five or six days to",
+     "about three and shortened its monthly close by",
+     "agents for accounts payable period close and assurance"
+    ]
+   },
+   "primary_category": "Sage Intacct",
+   "published": "2026-12-10T17:22:44+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Morning Brew Inc. Runs Two-Day Close on Sage Intacct",
+   "updated": "2026-12-11T18:39:48+00:00",
+   "url": "https://erp.today/morning-brew-inc-runs-two-day-close-on-sage-intacct/"
   },
   "erp.today/netsuite-extends-ai-connector-service-in-november-release": {
    "source": "ERP Today",
@@ -616,6 +634,16 @@
    "url": "https://erp.today/sap-expands-finance-roles-as-ai-alters-costs-reporting/",
    "wp_id": 1468
   },
+  "erp.today/sap-maps-ai-tools-across-s-4hana-migration-phases": {
+   "headline": "SAP Outlines AI Support for S/4HANA Moves From Process Review to Testing",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "SAP Maps AI Tools Across S/4HANA Migration Phases",
+   "updated": "2026-12-11T18:29:17+00:00",
+   "url": "https://erp.today/sap-maps-ai-tools-across-s-4hana-migration-phases/",
+   "wp_id": 1527
+  },
   "erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions": {
    "headline": "SAP weighs workforce cuts as it links AI gains to a new operating model",
    "source": "ERP Today",
@@ -624,6 +652,70 @@
    "updated": "2026-12-07T04:48:41+00:00",
    "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
    "wp_id": 1428
+  },
+  "erp.today/sap-technology-leaders-planned-2026-around-growth-and-ai-but-pivoted-to-protecting-the-business-sapinsider-research-finds": {
+   "headline": "SAP Study Finds Security Took Priority Over Growth and AI Plans",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "SAP Technology Leaders Planned 2026 Around Growth and AI, but Pivoted to Protecting the Business, SAPinsider Research Finds",
+   "updated": "2026-12-11T18:32:44+00:00",
+   "url": "https://erp.today/sap-technology-leaders-planned-2026-around-growth-and-ai-but-pivoted-to-protecting-the-business-sapinsider-research-finds/",
+   "wp_id": 1532
+  },
+  "erp.today/stellantis-standardizes-global-hr-on-workday-hcm": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When consolidating HR systems, which integration or employee-training issue has taken the most work in your experience? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "low",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Stellantis has completed a two-year Workday HCM rollout covering 260,000 employees across 14 brands, with HR data migrated from more than 50 systems.",
+     "headline": "Stellantis Finishes Workday HCM Rollout Across 14 Brands",
+     "image_theme": "people_hr",
+     "paragraphs": [
+      "Stellantis has completed a two-year implementation of Workday Human Capital Management (HCM) for its global HR program, One HR. The system now covers 260,000 employees across 14 brands, with Accenture leading the deployment and helping train employees.",
+      "The project addressed differences in HR systems and local practices across 39 countries. Stellantis was formed in 2021 through the merger of FCA Group and Groupe PSA, and Workday described the resulting HR setup as fragmented. The new program brings the company’s HR processes and data into a shared system.",
+      "The rollout moved data from more than 50 source systems into a single HR environment. Workday HCM supports Core HR, Recruiting, Talent, Performance and Advanced Compensation, giving the program a broad scope across employee and talent processes.",
+      "The system also connects with payroll platforms, company-wide identity management and more than 100 downstream systems. Those links allow HR data to be used by other tools, while payroll remains connected through existing platforms rather than being described as part of this HCM deployment.",
+      "Accenture worked with Stellantis to adjust operating processes to fit business needs and took part in employee training. Roberta Marracino, Accenture’s Talent Lead for Italy and Greece, said the system gives the company better visibility into employee skills and makes the employee experience simpler. She also pointed to its capacity to adjust as employees’ work changes.",
+      "The collaboration between Stellantis and Accenture on skills-based talent approaches dates to 2023. Fabrizio Rotondi, Workday’s Country Manager for Italy, presented the HCM platform as a shared base for staff to use improved data and simpler processes as the automotive business changes.",
+      "Workday says having HR data together gives Stellantis a foundation for applying AI to routine work and decisions. It argues that access to relevant data, along with security controls and operating rules, can support AI outputs that are accurate and auditable. Accenture also described responsible adoption and risk management as considerations for using AI.",
+      "Workday’s wider HCM offering includes agents for talent acquisition, organization development, workforce management, payroll and decision intelligence, coordinated through its Sana AI interface. At Workday Rising in October, the company made Decision Intelligence available to HCM customers. It lets teams ask questions in ordinary language and model different staffing choices.",
+      "The announcement does not say that Stellantis has put those Workday agents into production. It describes the completed HR platform as a base for future AI use, rather than reporting a specific agent deployment at the automaker. That distinction matters when comparing the project’s delivered HCM functions with capabilities Workday offers across its products.",
+      "Workday also announced on November 18 a staged expansion of native Workday Payroll into seven additional markets. Its payroll customers can ask about pay results through Workday Payroll Agent in Sana, but Stellantis’s implementation is described as connected to payroll platforms, not as a Workday Payroll deployment. ERP teams can use the project’s stated scope to assess the migration, integrations and employee training involved in a global HR consolidation."
+     ]
+    },
+    "reused": [
+     "formed in 2021 through the merger of fca",
+     "core hr recruiting talent performance and advanced compensation",
+     "roberta marracino accenture’s talent lead for italy and",
+     "2023 fabrizio rotondi workday’s country manager for italy",
+     "talent acquisition organization development workforce management payroll and",
+     "pay results through workday payroll agent in sana"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-11T14:44:31+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Stellantis Standardizes Global HR on Workday HCM",
+   "updated": "2026-12-11T18:37:26+00:00",
+   "url": "https://erp.today/stellantis-standardizes-global-hr-on-workday-hcm/"
+  },
+  "erp.today/syspro-u-s-licenses-expire-december-31-as-subscription-becomes-sole-model": {
+   "headline": "Syspro Sets December 31 Subscription Deadline for U.S. ERP Customers",
+   "primary_category": "SYSPRO",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Syspro U.S. Licenses Expire December 31 as Subscription Becomes Sole Model",
+   "updated": "2026-12-11T18:39:03+00:00",
+   "url": "https://erp.today/syspro-u-s-licenses-expire-december-31-as-subscription-becomes-sole-model/",
+   "wp_id": 1535
   },
   "erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports": {
    "headline": "Syspro outlines traceability tools ahead of EU battery passport rules",
@@ -642,6 +734,16 @@
    "title": "Unit4 Links CFO AI Planning to Workforce Data",
    "updated": "2026-12-06T07:38:23+00:00",
    "url": "https://erp.today/unit4-links-cfo-ai-planning-to-workforce-data/"
+  },
+  "erp.today/unit4-renames-financials-by-coda-as-coda-by-unit4": {
+   "headline": "Unit4 Rebrands Its Standalone Finance Software as Coda by Unit4",
+   "primary_category": "UNIT4",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Unit4 Renames Financials by Coda as Coda by Unit4",
+   "updated": "2026-12-11T18:31:54+00:00",
+   "url": "https://erp.today/unit4-renames-financials-by-coda-as-coda-by-unit4/",
+   "wp_id": 1531
   },
   "erp.today/why-erp-systems-require-a-unique-ai-strategy": {
    "headline": "ERP-Connected AI Calls for Controls Beyond General Enterprise Guidance",
@@ -865,6 +967,45 @@
    "title": "Klipboard Updates ERP One With AI Agents for Stock Checks and Purchase Orders",
    "updated": "2026-12-06T07:38:57+00:00",
    "url": "https://erpnews.com/klipboard-erp-one-ai-agents/"
+  },
+  "erpnews.com/microsoft-copilot-chat-dynamics-365-erp": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Would in-app access to purchasing records change how your team handles routine requisitions or order exceptions? Share your experience in the comments.",
+     "categories": [
+      "MICROSOFT"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Microsoft is testing in-app Copilot Chat for ERP queries and supported purchasing transactions, with access governed by user permissions and administrator controls.",
+     "headline": "Microsoft Previews In-App Copilot for Finance and Supply Chain ERP Users",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Microsoft has started a public preview of Copilot Chat within Dynamics 365 Finance and Dynamics 365 Supply Chain Management. The feature lets users ask questions about live ERP information and, for supported tasks, prepare changes to business records using conversational prompts. Its initial focus is procure-to-pay, including purchase requisitions, purchase orders, product receipts and vendor invoices.",
+      "The assistant uses the page and business record a user is viewing to interpret requests, along with the current legal entity and ERP environment. It can retrieve and summarize information only within the user's existing access rights. Microsoft says users must review and confirm supported transaction changes before those changes are saved.",
+      "For purchasing teams, the feature is designed to help investigate orders without manually assembling details from several related records. A buyer can ask which purchase orders need attention, then check delayed delivery dates, received quantities, open quantities or items expected during the coming week. Copilot can return a table, chart or written summary, and may link to the underlying Dynamics 365 records for review.",
+      "Users can also ask how a change to an individual purchase order could affect later procurement steps. The same conversational approach supports comparisons across legal entities, subject to each user's permissions. For example, procurement staff can examine a supplier's purchases across subsidiaries, while finance staff can look for the largest outstanding customer balance in one entity or across the entities they can access.",
+      "Microsoft is extending the feature beyond questions and summaries. For supported operations, users can request draft purchase requisitions, new purchase orders or updates to existing records; the assistant presents proposed transactions for confirmation. The Dynamics 365 ERP Model Context Protocol server connects Copilot to application data, forms and business operations, while Dynamics 365 applies its existing validation rules, business requirements and user permissions when carrying out supported changes.",
+      "TecAlliance tested the assistant during Microsoft's private preview. The automotive aftermarket data and digital solutions provider used it to draft purchase requisitions from supplier offers, with buyers checking extracted details, adding company-specific financial dimensions and approving the requests. TecAlliance currently requires requisitions and purchase orders only above a set purchasing threshold; its business applications lead estimated the company could lower that threshold by as much as 90% without adding procurement staff. That is a potential policy change, not a reported production result.",
+      "Availability depends on licensing, environment eligibility, administrator settings and company policies. Microsoft recommends starting with procurement users in a sandbox and restricting initial access to read-only use, then considering broader role-based access as response quality and transaction handling are assessed. Administrators also need to review data processing terms and data residency commitments because requests send customer data and application context to Microsoft 365 Copilot for processing.",
+      "The experience is also offered through Microsoft Copilot outside the ERP applications, but the in-app version can use the record and company already open on screen. In the standalone setting, users must identify the relevant record or company and choose the ERP environment. Microsoft is testing further finance and supply chain scenarios, including reusable instructions for recurring tasks, but has not announced when the embedded feature will become generally available."
+     ]
+    },
+    "reused": [
+     "dynamics 365 finance and dynamics 365 supply chain",
+     "purchase requisitions purchase orders product receipts and vendor",
+     "could lower that threshold by as much as"
+    ]
+   },
+   "primary_category": "MICROSOFT",
+   "published": "2026-12-10T19:06:27+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Microsoft Brings Copilot Chat Directly Into Dynamics 365 Finance and Supply Chain Management",
+   "updated": "2026-12-11T18:38:10+00:00",
+   "url": "https://erpnews.com/microsoft-copilot-chat-dynamics-365-erp/"
   },
   "erpnews.com/mignow-mig-station-sap-automation": {
    "draft": {
@@ -1269,6 +1410,16 @@
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/",
    "wp_id": 1520
   },
+  "microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/10/microsoft-named-a-leader-in-the-2026-idc-marketscape-for-ai-enabled-manufacturing-erp": {
+   "headline": "IDC assessment puts Microsoft among leaders in manufacturing ERP with AI",
+   "primary_category": "Dynamics 365 Supply Chain Management",
+   "source": "Dynamics 365 Blog",
+   "status": "drafted",
+   "title": "Microsoft named a Leader in the 2026 IDC MarketScape for AI-Enabled Manufacturing ERP",
+   "updated": "2026-12-11T18:30:06+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/10/microsoft-named-a-leader-in-the-2026-idc-marketscape-for-ai-enabled-manufacturing-erp/",
+   "wp_id": 1528
+  },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/business-applications-work-iq-generally-available": {
    "source": "Dynamics 365 Blog",
    "status": "too_old",
@@ -1345,43 +1496,88 @@
    "wp_id": 1454
   },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce": {
+   "primary_category": "MICROSOFT",
+   "published": "2026-12-08T17:00:00+00:00",
+   "source": "Dynamics 365 Blog",
+   "status": "too_old",
+   "title": "What’s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
+   "updated": "2026-12-11T18:36:05+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/10/microsoft-copilot-in-dynamics-365-erp-apps-now-in-public-preview-chat-with-copilot-in-the-apps-you-use-every-day": {
    "draft": {
     "banned": [],
     "data": {
-     "call_to_action": "Which of these Commerce changes would make the biggest difference to your store or B2B sales operations? Share your view in the comments.",
+     "call_to_action": "Which procure-to-pay task in your ERP would benefit most from an assistant that can find information but requires approval before changing records? Share your experience in the comments.",
      "categories": [
       "MICROSOFT"
      ],
      "category_confidence": "high",
      "editorial_value": "standard",
      "erp_relevant": true,
-     "excerpt": "Microsoft’s Dynamics 365 Commerce updates add agent-based selling, B2B tools, POS changes and pricing and fulfillment controls.",
-     "headline": "Microsoft expands Dynamics 365 Commerce with agent-led sales and B2B features",
-     "image_theme": "retail",
+     "excerpt": "Microsoft has opened an in-app Copilot chat preview for Dynamics 365 ERP, starting with procure-to-pay tasks and permission-governed data access.",
+     "headline": "Microsoft previews Copilot chat inside Dynamics 365 ERP apps",
+     "image_theme": "ai",
      "paragraphs": [
-      "Microsoft has outlined a set of updates for Dynamics 365 Commerce, including features in version 10.0.50, aimed at retailers, manufacturers and distributors. The plans span agent-led shopping, business-to-business sales, point-of-sale tools, pricing controls and order fulfillment. Some capabilities are generally available, while others remain in preview or are planned, and Microsoft cautions that delivery schedules may change.",
-      "Commerce and ERP teams can use natural-language requests to access information and carry out supported tasks through Copilot Cowork. The Dynamics 365 ERP apps plugin for Copilot Cowork and the Dynamics 365 ERP MCP server are generally available, supporting tasks such as reviewing store results, examining register shifts, configuring new locations and creating promotions. The Receipt Designing Business Skill is also available to help staff prepare receipts for different markets and locales.",
-      "Microsoft is making Commerce functions available to AI agents through the Dynamics 365 Commerce MCP server, which is in public preview and runs on Commerce Scale Unit. Retailers can use it to build agent-based experiences across online stores, physical locations and conversational channels, with functions covering product search, stock checks, carts, discounts, checkout and order tracking. A preview POS agent template on GitHub also offers a starting point for conversational store tasks, while the server can be extended with an organization’s own business functions.",
-      "For physical stores, version 10.0.50 is set to bring Tap to Pay to compatible NFC-enabled Android devices through the Adyen companion app, without separate payment equipment. Microsoft is also extending its React-based POS screens to inventory and customer records, adding a receipt designer and enabling label printing from POS. The changes build on earlier mobile POS work for iOS and Android, including offline use and Tap to Pay on iPhone.",
-      "B2B sellers gain tools for managing buyers and counter sales. A multioutlet feature in preview lets a purchasing manager move between authorized buying entities under one login, with the relevant prices, catalogs, credit limits and fulfillment rules applied for each. Trade counter POS, also in preview, is designed for large orders, bulk entry, negotiated prices, account-based payments and warehouse release at the sales counter.",
-      "Microsoft cited hardwood flooring maker MIRAGE as an example of digital commerce supporting direct dealer sales. The company’s Dynamics 365 Commerce dealer portal handles about 45% of stock inquiries through self-service, and order processing time has been cut by more than half. Italian chocolate and gelato maker Venchi reported saving 1,500 hours a year through fulfillment automation; Microsoft said accounting and inventory improvements also helped reduce its cost of goods sold by 2% year over year.",
-      "Pricing updates include configurable rules based on customer, product and sales-order fields, plus approval steps when a manual price change or discount breaches a set margin threshold. Advanced Price Reports can identify affected products after a pricing change, and pricing and promotion schedules can be supplied to Dynamics 365 Demand Planning. Inventory Visibility and Distributed Order Management enhancements are intended to help teams check stock across legal entities and choose fulfillment sources using availability and configured rules; planned transfer-aware availability will also show expected arrival dates for stock moving between locations.",
-      "Microsoft is expanding Commerce Scale Unit availability to Sweden and France, and a separate Headless Commerce license is available for companies using their own storefronts or channels. Commerce environment administration through the Power Platform admin center is in preview, with general availability planned for early 2027. Teams evaluating the update should distinguish available functions from preview and planned items, and check Microsoft’s release information before scheduling deployments; product publishing and developer guidance are also being updated to support larger assortments and Commerce extensions."
+      "Microsoft has opened a public preview of Copilot chat embedded in its Dynamics 365 ERP applications. The feature is available in supported environments running Dynamics 365 Finance or Dynamics 365 Supply Chain Management, subject to licensing, administrator settings and other published requirements. Users can open Copilot from a side pane and ask questions about the work and records in front of them.",
+      "The assistant can use live ERP information that the signed-in user is allowed to access. It is also available through Microsoft Copilot, where users can connect to an ERP environment without opening the application itself. Unlike the side pane, that experience does not receive the current page or record as context, so users need to identify the relevant company or record in their request.",
+      "Microsoft says the preview is aimed initially at procure-to-pay work, spanning purchase requisitions, purchase orders, product receipts and vendor invoices. Users can ask for information such as overdue order lines, outstanding amounts, upcoming deliveries or vendor purchasing activity across legal entities. Responses can appear as summaries, tables or charts, with links to underlying ERP records when that function is supported.",
+      "Some supported tasks go beyond retrieving information. Copilot can prepare or update records, including requisitions and purchase orders, but it presents proposed changes for the user to review and confirm before saving. Existing user permissions and application checks still apply, and Microsoft advises organizations to begin with read-only access while they assess the preview.",
+      "Microsoft cited private-preview work at TecAlliance, a company serving the independent automotive aftermarket. Its employees identified different potential uses by role: sales staff wanted checks on newly created subscriptions, while leaders sought customer balance information across one or more legal entities. Procurement staff tested creating a draft requisition from a vendor offer, which they could review and complete with company-specific details before approval.",
+      "The feature connects Microsoft Copilot to ERP data and business functions through the Dynamics 365 ERP MCP server. Microsoft says the server uses the signed-in user’s identity and existing security assignments, including record-level controls, rather than adding a separate ERP permission system. Administrators can control access by assigning a Copilot privilege to selected roles and can limit which AI clients connect to ERP data.",
+      "Turning on the feature also has data-handling implications. Microsoft says user interactions, including application context such as the current form, selected record, legal entity and environment, are sent from Dynamics 365 to Microsoft 365 for processing. Administrators should review the applicable Microsoft 365 terms, data residency commitments and their organization’s policies before enabling the preview.",
+      "Teams looking to test the feature need to meet the licensing requirements, enable Copilot Chat in the Feature management workspace and assign access to an initial user group. Microsoft recommends trying it in a sandbox, starting with procurement roles and checking access with users who do and do not have the relevant role. Users should verify generated answers and proposed changes; preview features and availability may change.",
+      "Microsoft says it is assessing further finance and supply chain scenarios. It is also exploring reusable instructions called business skills, which could guide Copilot on the data and steps needed for a task. These capabilities remain under development and validation."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "MICROSOFT",
+   "published": "2026-12-10T16:00:00+00:00",
+   "source": "Dynamics 365 Blog",
+   "status": "deferred",
+   "title": "Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day",
+   "updated": "2026-12-11T18:33:32+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/10/microsoft-copilot-in-dynamics-365-erp-apps-now-in-public-preview-chat-with-copilot-in-the-apps-you-use-every-day/"
+  },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you make sure customer service coaching reflects evidence from real interactions and leads to measurable improvement? Share your experience in the comments.",
+     "categories": [
+      "MICROSOFT"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Microsoft’s preview for Dynamics 365 links service evaluations with scorecards, tailored training, simulated practice and tracking of quality changes.",
+     "headline": "Microsoft previews quality-based training tools for Dynamics 365 service teams",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Microsoft has made a new capability for the Quality Evaluation Agent available in public preview for Dynamics 365 Customer Service and Dynamics 365 Contact Center. It links completed service evaluations with supervisor coaching, representative training and performance tracking. The aim is to give teams a defined process for acting on quality findings instead of leaving supervisors to assemble coaching material manually.",
+      "The capability draws on evaluation results to identify strengths, areas for improvement and patterns over time. Supervisors can use those findings to guide coaching and assign practice related to a representative’s needs. Microsoft says the approach is intended to reduce time spent gathering evaluation evidence and make development more consistent across a team.",
+      "Weekly or monthly scorecards combine quality measures with AI-generated observations about performance and trends. The observations are tied to the interactions used in the evaluations, giving representatives examples behind the feedback. Supervisors can check and revise a scorecard before sharing it, while representatives can acknowledge it or respond with comments.",
+      "A team dashboard brings together quality trends, AI-generated coaching recommendations and scorecards that require attention. That view is intended to help supervisors decide where to focus their time. The workflow also gives supervisors and representatives a shared record of scorecards and development activity.",
+      "Copilot can recommend development steps based on an individual’s coaching insights. If a supervisor needs to create training, they can choose internal knowledge articles and a skill area as the basis for a knowledge check or a scenario-based exercise. Supervisors can review and edit generated material before making it available to their team.",
+      "The training options include simulated customer conversations, quizzes based on knowledge articles and article reviews selected for a representative’s development needs. In scenario exercises, an AI coach takes the customer role and provides feedback, allowing representatives to rehearse situations in a simulated setting. The quiz option checks understanding of selected material, while article review directs representatives to relevant guidance.",
+      "An Impact view compares results against the same quality criteria before coaching, after training and through a later follow-up period. Supervisors can use those comparisons to see how quality measures change across the stages. Microsoft presents this as a way to assess whether coaching and training are producing progress on the criteria being tracked.",
+      "The tools are aimed at supervisors who manage evaluations and development, as well as representatives receiving feedback and assigned training. Microsoft says targeted practice can also support new and seasonal representatives as they build skills. The system connects coaching suggestions to an organization’s own knowledge material rather than relying only on general training content.",
+      "The capability is in public preview and supports English during the preview period. Microsoft includes it in the Enterprise and Premium editions of Dynamics 365 Customer Service, with no additional add-on; AI-created scorecard insights, coaching recommendations and training content consume Microsoft Copilot credits. Administrators enable the feature in the Workforce Engagement Management (preview) app, where supervisors manage scorecards, training and impact, while representatives review scorecards, comment and complete assigned work."
      ]
     },
     "reused": [
-     "the dynamics 365 erp apps plugin for copilot",
-     "cowork and the dynamics 365 erp mcp server",
-     "through the adyen companion app without separate payment"
+     "available in public preview for dynamics 365 customer",
+     "the same quality criteria before coaching after training"
     ]
    },
    "primary_category": "MICROSOFT",
-   "published": "2026-12-08T17:00:00+00:00",
+   "published": "2026-12-11T16:30:00+00:00",
    "source": "Dynamics 365 Blog",
    "status": "deferred",
-   "title": "What’s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
-   "updated": "2026-12-10T17:08:50+00:00",
-   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/"
+   "title": "Turn quality insights into growth with coaching and development in the Quality Evaluation Agent",
+   "updated": "2026-12-11T18:40:34+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/"
   },
   "news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda": {
    "source": "SAP News",
@@ -1607,6 +1803,13 @@
    "updated": "2026-12-08T04:05:10+00:00",
    "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
   },
+  "news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
+   "updated": "2026-12-11T18:29:17+00:00",
+   "url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/"
+  },
   "news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions": {
    "source": "SAP News",
    "status": "blocked_by_robots",
@@ -1777,6 +1980,16 @@
    "title": "Financial management software for multi-site behavioral health: what to ask",
    "updated": "2026-12-08T04:12:12+00:00",
    "url": "https://www.sage.com/en-us/blog/choosing-financial-management-software-behavioral-health-evaluation-questions/"
+  },
+  "sage.com/en-us/blog/comparing-healthcare-finance-system-quotes": {
+   "headline": "Healthcare finance buyers advised to compare full system costs",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Comparing healthcare finance system quotes like for like",
+   "updated": "2026-12-11T18:35:10+00:00",
+   "url": "https://www.sage.com/en-us/blog/comparing-healthcare-finance-system-quotes/",
+   "wp_id": 1533
   },
   "sage.com/en-us/blog/dental-practice-kpis-multi-location-scorecard": {
    "source": "Sage News",
@@ -2812,6 +3025,37 @@
    "updated": "2026-12-10T17:14:46+00:00",
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
   },
+  "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "updated": "2026-12-11T18:34:24+00:00",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+  },
+  "techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "updated": "2026-12-11T18:36:34+00:00",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+  },
+  "techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
+   "headline": "Google engineer leaves after 14 years, citing AI safety concerns",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "updated": "2026-12-11T18:36:05+00:00",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "wp_id": 1534
+  },
+  "techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "updated": "2026-12-11T18:43:04+00:00",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+  },
   "techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
    "source": "TechCrunch AI",
    "status": "not_relevant",
@@ -2895,6 +3139,13 @@
    "updated": "2026-12-10T17:21:35+00:00",
    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
   },
+  "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "updated": "2026-12-11T18:42:14+00:00",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
   "techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
    "headline": "Conduct raises $100 million at a $1.35 billion valuation",
    "primary_category": "VC NEWS",
@@ -2905,12 +3156,40 @@
    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
    "wp_id": 1523
   },
+  "techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+   "updated": "2026-12-11T18:38:28+00:00",
+   "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/"
+  },
   "techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place": {
    "source": "TechCrunch AI",
    "status": "not_relevant",
    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
    "updated": "2026-12-10T17:09:15+00:00",
    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+  },
+  "techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Jensen Huang had another bad day in Congress",
+   "updated": "2026-12-11T18:41:36+00:00",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+  },
+  "techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "updated": "2026-12-11T18:30:21+00:00",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+  },
+  "techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "updated": "2026-12-11T18:41:18+00:00",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
   },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
@@ -2920,5 +3199,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-10"
+ "last_completed_live_date": "2026-12-11"
 }
