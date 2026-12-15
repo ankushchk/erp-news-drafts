@@ -343,6 +343,13 @@
    "updated": "2026-12-06T07:40:00+00:00",
    "url": "https://www.computerweekly.com/opinion/Software-architecture-as-the-first-line-of-climate-defence"
   },
+  "computerweekly.com/podcast/sap-ecc-6-support-a-computer-weekly-downtime-upload-podcast": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "SAP ECC 6 support: A Computer Weekly Downtime Upload podcast",
+   "updated": "2026-12-15T21:57:00+00:00",
+   "url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast"
+  },
   "deltek.com/company/news/deltek-announces-fy-2027-top-opportunities-for-federal-contractors": {
    "source": "Deltek News",
    "status": "too_old",
@@ -391,6 +398,16 @@
    "title": "Media & Analyst Coverage",
    "updated": "2026-12-08T04:04:42+00:00",
    "url": "https://www.deltek.com/company/news/in-the-news/"
+  },
+  "deltek.com/company/news/new-workplace-honors-for-deltek-2026": {
+   "headline": "Deltek Earns New Employee-Feedback Rankings in Massachusetts and Oregon",
+   "primary_category": "DELTEK",
+   "source": "Deltek News",
+   "status": "drafted",
+   "title": "New Workplace Honors Cap a Year of Recognition for Deltek",
+   "updated": "2026-12-15T22:05:12+00:00",
+   "url": "https://www.deltek.com/company/news/new-workplace-honors-for-deltek-2026/",
+   "wp_id": 1591
   },
   "deltek.com/company/news/nucleus-research-recognizes-deltek-as-an-expert-2026": {
    "source": "Deltek News",
@@ -472,6 +489,20 @@
    "url": "https://erp.today/agentic-ai-approval-belongs-at-exceptions-acumatica-says/",
    "wp_id": 1470
   },
+  "erp.today/ai-cyber-risk-assessment-minor-vulnerabilities": {
+   "source": "ERP Today",
+   "status": "not_relevant",
+   "title": "Minor Vulnerabilities Add Up When AI Maps the Attack Chain",
+   "updated": "2026-12-15T22:06:52+00:00",
+   "url": "https://erp.today/ai-cyber-risk-assessment-minor-vulnerabilities/"
+  },
+  "erp.today/an-erp-program-should-make-the-next-transformation-easier": {
+   "source": "ERP Today",
+   "status": "not_relevant",
+   "title": "An ERP Program Should Make the Next Transformation Easier",
+   "updated": "2026-12-15T22:15:28+00:00",
+   "url": "https://erp.today/an-erp-program-should-make-the-next-transformation-easier/"
+  },
   "erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois": {
    "headline": "Illinois EPIC Launch Follows State-Specific Changes to SAP Child Support System",
    "primary_category": "SAP",
@@ -519,6 +550,50 @@
    "title": "Finance Leaders Report Cash Visibility Gaps, Priority Commerce Study Finds",
    "updated": "2026-12-07T04:38:02+00:00",
    "url": "https://erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds/"
+  },
+  "erp.today/google-begins-global-gemini-agent-rollout-for-business": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How would your team decide which ERP data an agent can access under an employee’s permissions? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Google is rolling out its Gemini business agent with Mini agents, administrative controls, model options and connections to business applications.",
+     "headline": "Google Adds Gemini Agent Access, Governance and App Connections for Companies",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Google began a phased international release of its Gemini agent on December 9, bringing the business assistant to web and mobile users. Announced at Gemini at Work in October, the service is aimed at organizations ranging from small firms to large enterprises. Google Cloud CEO Thomas Kurian presented the release as an expansion of model options, administrative controls and self-service access.",
+      "The agent runs in Google’s cloud and can continue working after a user closes a laptop. Google describes it as a tool for tasks that include answering questions and writing or executing code, and says it can be used with Slack, Google Workspace and other business applications. Access is being staged: new Workspace customers who sign up themselves get it first, existing customers are due to follow over the coming weeks, and large enterprises will work with their account teams.",
+      "Google’s specialized agents, called Minis, are also entering preview. A personal Mini operates for one user and can reach only the files and tools that person has authorized. A team Mini has a Workspace account of its own, including an email address under an agents domain, a calendar and Drive storage.",
+      "Those separate team accounts do not automatically grant access to private material, according to Google’s Workspace team. A user must share a folder, forward an email thread or invite the Mini into Chat before it can reach that information. People can call on a team Mini in Chat or in a Doc comment, while changes it makes in Docs appear as suggested edits in the margin and are recorded in version history.",
+      "The Workspace preview starts with team Minis; Google plans to add personal Minis in stages over the following weeks. Logitech Chief AI Officer Eric Porres described the capability as moving Workspace use toward delegating work to an agent rather than only asking it for information. For IT departments, the distinct identities and access boundaries of the two Mini types are part of the product’s design, not just user-facing features.",
+      "Google is providing a separate administration console for agents. IT teams can define when an agent needs human approval and review usage and spending. During preview, team Mini creation is disabled by default for enterprise organizations, although administrators can turn it on for selected groups.",
+      "Agent identities can connect with Microsoft Entra ID or Google Cloud Identity, with support for team Minis in Entra due later. Code execution and web browsing are confined to temporary isolated environments, and an agent gateway handles traffic to external tools. Google said it plans further data residency and compliance options for regulated sectors in early 2027. Gemini 4 Neon is the agent’s default optimized model; administrators can opt in to Anthropic’s Claude Opus 5.5 and Claude Sonnet 5.5, while OpenAI models are planned for a later preview.",
+      "The launch also adds more ways to connect the agent with business applications. Google introduced more than 20 partner plugins and over 300 Model Context Protocol connectors for Team and Enterprise plans. Connectors provide access to application data and actions, while plugins add skills from the application provider; both use the permissions assigned to each user. The initial plugin list includes Oracle NetSuite, Workday, ServiceNow and Salesforce. Salesforce’s beta plugin can create customer briefs and pitch decks using live Salesforce data, with call preparation and follow-up functions planned.",
+      "For ERP teams, the practical questions are how agent identities fit existing access rules and which systems they can reach under a user’s permissions. Google’s Knowledge Catalog, now in preview and enabled by default in the agent, was previously identified as including SAP among its data sources. Teams assessing the release can review the staged availability, decide whether to enable team Mini creation for any groups, and examine which connectors and plugins match their application controls."
+     ]
+    },
+    "reused": [
+     "follow over the coming weeks and large enterprises",
+     "an agents domain a calendar and drive storage",
+     "with microsoft entra id or google cloud identity",
+     "administrators can opt in to anthropic’s claude opus",
+     "300 model context protocol connectors for team and",
+     "list includes oracle netsuite workday servicenow and salesforce",
+     "live salesforce data with call preparation and follow"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-15T17:53:46+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Google Begins Global Gemini Agent Rollout for Business",
+   "updated": "2026-12-15T22:08:56+00:00",
+   "url": "https://erp.today/google-begins-global-gemini-agent-rollout-for-business/"
   },
   "erp.today/infor-details-governed-case-management-for-high-risk-council-matters": {
    "headline": "Infor Sets Out a Controlled Process for Sensitive Council Cases",
@@ -596,6 +671,61 @@
    "url": "https://erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings/",
    "wp_id": 1427
   },
+  "erp.today/oracle-cloud-infrastructure-revenue-climbs-146-in-fiscal-q2": {
+   "headline": "Oracle Reports 146% OCI Growth as Infrastructure Deals Expand",
+   "primary_category": "ORACLE",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Oracle Cloud Infrastructure Revenue Climbs 146% in Fiscal Q2",
+   "updated": "2026-12-15T21:59:00+00:00",
+   "url": "https://erp.today/oracle-cloud-infrastructure-revenue-climbs-146-in-fiscal-q2/",
+   "wp_id": 1583
+  },
+  "erp.today/palantir-brings-thinking-machines-open-weights-models-and-fine-tuning-to-aip": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which operational decisions in your ERP environment would be useful and appropriate to turn into model training data? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Palantir is adding Inkling models and Tinker fine-tuning to AIP, with customers able to train models on their own decision records and data.",
+     "headline": "AIP Customers Gain Inkling Models and Tinker Training Tools",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Palantir Technologies and Thinking Machines Lab have agreed to make Thinking Machines’ Inkling models and Tinker fine-tuning service available through Palantir Artificial Intelligence Platform (AIP). Select Inkling models are already offered to commercial customers, while Tinker is available to customers who opt in. The partnership gives organizations a route to adapt models using their own operational information and run the resulting models in AIP.",
+      "The available models are Inkling 2 Small and Inkling 2 Mini, for customers on eligible enrollments. An enrollment administrator must enable the Palantir-hosted Thinking Machines models and accept their terms before users can access them. The models use open weights, meaning their trained parameters are available for organizations to run and adapt rather than relying only on a fixed model.",
+      "The fine-tuning process starts with decision records captured in Palantir’s Ontology. The system records decisions made by people and agents across an organization, and Palantir views those records as material that can help train a model. Customers use Foundry to assemble the records into training sets, addressing a step Palantir identifies as a frequent obstacle in fine-tuning.",
+      "Thinking Machines’ Tinker service manages training on a customer’s own data, using the assembled sets to fine-tune an Inkling model. The resulting model runs in AIP under the customer’s current permissions and audit controls. Customers retain ownership of the trained model weights, as well as the data, decision records and other assets used in the process.",
+      "Palantir and Thinking Machines Lab plan to demonstrate the workflow at AIPCon, Palantir’s customer conference. The example will focus on wildfire prevention and a utility’s decisions about when to shut off power to protect the public. The companies have also identified hospital clinical operations, supply chain material allocation and insurance underwriting as possible applications for the same approach.",
+      "Foundry already connects to SAP systems, giving the partnership an ERP data context. Palantir documentation describes a connector that brings data and metadata from SAP S/4HANA, SAP ECC and SAP Business Warehouse into Foundry. The connector operates in the SAP application layer and follows standard SAP security policies.",
+      "Palantir’s Ontology can represent business entities such as purchase orders and suppliers, the rules around decisions concerning them, and the actions that may follow. In a supply chain control tower example, Foundry reads inventory information from SAP S/4HANA and can initiate reorder transactions that are written back to SAP. At SAP Sapphire 2026 in May, SAP and Palantir also expanded work on AI-supported migration to SAP Cloud ERP, combining AIP with SAP applications and SAP Business AI capabilities.",
+      "ERP teams considering the workflow should first check whether their enrollment is eligible and whether an administrator has enabled access to the hosted models and accepted the terms. They can also assess which decision records are suitable for training, how existing permissions and audit controls apply, and who will own the resulting model weights. Organizations already bringing SAP data into Foundry can evaluate the workflow in that environment; the companies have not described it as a required part of SAP systems."
+     ]
+    },
+    "reused": [
+     "through palantir artificial intelligence platform aip select inkling",
+     "a utility’s decisions about when to shut off",
+     "hospital clinical operations supply chain material allocation and",
+     "documentation describes a connector that brings data and",
+     "metadata from sap s 4hana sap ecc and",
+     "in the sap application layer and follows standard",
+     "entities such as purchase orders and suppliers the",
+     "at sap sapphire 2026 in may sap and",
+     "on ai supported migration to sap cloud erp"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-15T17:45:56+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Palantir Brings Thinking Machines Open-Weights Models and Fine-Tuning to AIP",
+   "updated": "2026-12-15T22:13:06+00:00",
+   "url": "https://erp.today/palantir-brings-thinking-machines-open-weights-models-and-fine-tuning-to-aip/"
+  },
   "erp.today/qad-links-planning-accuracy-to-shop-floor-data": {
    "headline": "[CHECK WORDING] QAD advocates feeding factory performance data into supply plans",
    "source": "ERP Today",
@@ -623,6 +753,13 @@
    "updated": "2026-12-06T12:07:14+00:00",
    "url": "https://erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers/",
    "wp_id": 1424
+  },
+  "erp.today/sap-december-2026-patch-day-github-incident": {
+   "source": "ERP Today",
+   "status": "too_old",
+   "title": "SAP’s December Patch Day Arrives With the GitHub Incident Unresolved",
+   "updated": "2026-12-15T21:55:40+00:00",
+   "url": "https://erp.today/sap-december-2026-patch-day-github-incident/"
   },
   "erp.today/sap-expands-finance-roles-as-ai-alters-costs-reporting": {
    "headline": "SAP Reassigns Finance Leaders Ahead of New AI Revenue Measure",
@@ -664,47 +801,12 @@
    "wp_id": 1532
   },
   "erp.today/stellantis-standardizes-global-hr-on-workday-hcm": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When consolidating HR systems, which integration or employee-training issue has taken the most work in your experience? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "low",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Stellantis has completed a two-year Workday HCM rollout covering 260,000 employees across 14 brands, with HR data migrated from more than 50 systems.",
-     "headline": "Stellantis Finishes Workday HCM Rollout Across 14 Brands",
-     "image_theme": "people_hr",
-     "paragraphs": [
-      "Stellantis has completed a two-year implementation of Workday Human Capital Management (HCM) for its global HR program, One HR. The system now covers 260,000 employees across 14 brands, with Accenture leading the deployment and helping train employees.",
-      "The project addressed differences in HR systems and local practices across 39 countries. Stellantis was formed in 2021 through the merger of FCA Group and Groupe PSA, and Workday described the resulting HR setup as fragmented. The new program brings the company’s HR processes and data into a shared system.",
-      "The rollout moved data from more than 50 source systems into a single HR environment. Workday HCM supports Core HR, Recruiting, Talent, Performance and Advanced Compensation, giving the program a broad scope across employee and talent processes.",
-      "The system also connects with payroll platforms, company-wide identity management and more than 100 downstream systems. Those links allow HR data to be used by other tools, while payroll remains connected through existing platforms rather than being described as part of this HCM deployment.",
-      "Accenture worked with Stellantis to adjust operating processes to fit business needs and took part in employee training. Roberta Marracino, Accenture’s Talent Lead for Italy and Greece, said the system gives the company better visibility into employee skills and makes the employee experience simpler. She also pointed to its capacity to adjust as employees’ work changes.",
-      "The collaboration between Stellantis and Accenture on skills-based talent approaches dates to 2023. Fabrizio Rotondi, Workday’s Country Manager for Italy, presented the HCM platform as a shared base for staff to use improved data and simpler processes as the automotive business changes.",
-      "Workday says having HR data together gives Stellantis a foundation for applying AI to routine work and decisions. It argues that access to relevant data, along with security controls and operating rules, can support AI outputs that are accurate and auditable. Accenture also described responsible adoption and risk management as considerations for using AI.",
-      "Workday’s wider HCM offering includes agents for talent acquisition, organization development, workforce management, payroll and decision intelligence, coordinated through its Sana AI interface. At Workday Rising in October, the company made Decision Intelligence available to HCM customers. It lets teams ask questions in ordinary language and model different staffing choices.",
-      "The announcement does not say that Stellantis has put those Workday agents into production. It describes the completed HR platform as a base for future AI use, rather than reporting a specific agent deployment at the automaker. That distinction matters when comparing the project’s delivered HCM functions with capabilities Workday offers across its products.",
-      "Workday also announced on November 18 a staged expansion of native Workday Payroll into seven additional markets. Its payroll customers can ask about pay results through Workday Payroll Agent in Sana, but Stellantis’s implementation is described as connected to payroll platforms, not as a Workday Payroll deployment. ERP teams can use the project’s stated scope to assess the migration, integrations and employee training involved in a global HR consolidation."
-     ]
-    },
-    "reused": [
-     "formed in 2021 through the merger of fca",
-     "core hr recruiting talent performance and advanced compensation",
-     "roberta marracino accenture’s talent lead for italy and",
-     "2023 fabrizio rotondi workday’s country manager for italy",
-     "talent acquisition organization development workforce management payroll and",
-     "pay results through workday payroll agent in sana"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-11T14:44:31+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Stellantis Standardizes Global HR on Workday HCM",
-   "updated": "2026-12-11T18:37:26+00:00",
+   "updated": "2026-12-15T22:17:06+00:00",
    "url": "https://erp.today/stellantis-standardizes-global-hr-on-workday-hcm/"
   },
   "erp.today/syspro-u-s-licenses-expire-december-31-as-subscription-becomes-sole-model": {
@@ -764,6 +866,45 @@
    "url": "https://erp.today/workday-plans-native-payroll-expansion-across-seven-markets/",
    "wp_id": 1419
   },
+  "erpnews.com/abacus-ransomware-attack-edi-disruption": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your team keep purchase orders and invoices moving when an EDI service is unavailable? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "low",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Abacus restored EDI document exchanges after a ransomware incident, while several platform functions remained disrupted and some employee and partner data was taken.",
+     "headline": "Abacus Restores EDI Following Intrusion, Reports No Evidence of Customer Data Theft",
+     "image_theme": "security",
+     "paragraphs": [
+      "Abacus Research AG said a ransomware incident disrupted its electronic document services last week, but the company has restored EDI and e-business exchanges. Abacus received a ransom demand and said it did not pay.",
+      "An overnight alert on December 9 prompted a rapid response, according to Abacus. The company said its actions stopped the attackers from encrypting its servers.",
+      "The incident affected the automated exchange of business documents between trading partners, including purchase orders and invoices. Abacus EDI links buyers’ and suppliers’ ERP systems, so isolating a server supporting those services interrupted exchanges even though customers could still use their ERP software.",
+      "Abacus disconnected several internal servers from its network when it first disclosed the incident on December 9. The company said on December 10 that it was taking longer than expected to restore the affected server in a secure environment apart from its corporate infrastructure.",
+      "Document exchange returned on the morning of December 14 after Abacus reinstalled the services in a new environment. External security specialists assisted the company’s internal team with the recovery.",
+      "The restoration did not cover the entire platform. On December 14, Abacus listed document transfer as operational, while account management, its document portal and the partner API still had major outages.",
+      "Abacus also reported that attackers accessed its mail server and took a small number of emails and contact details associated with company employees and distribution partners. It did not say how many people were affected or disclose the amount sought in the ransom demand.",
+      "The company said it had found no indication that customer information was taken, and that customers’ ERP systems were not affected. It also said customer documents, including invoices and purchase orders, are encrypted before being held temporarily on its servers.",
+      "Abacus had informed Switzerland’s National Cyber Security Centre and the Federal Data Protection and Information Commissioner. For organizations using its EDI services, the status of the remaining platform functions is the main recovery detail to monitor alongside the return of document transfers."
+     ]
+    },
+    "reused": [
+     "the automated exchange of business documents between trading",
+     "switzerland’s national cyber security centre and the federal"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-14T20:39:33+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Abacus Confirms Ransomware Attack, Says It Paid No Ransom",
+   "updated": "2026-12-15T22:10:42+00:00",
+   "url": "https://erpnews.com/abacus-ransomware-attack-edi-disruption/"
+  },
   "erpnews.com/acumatica-joe-gibbs-racing-2027": {
    "source": "ERP News",
    "status": "too_old",
@@ -781,12 +922,61 @@
    "url": "https://erpnews.com/appficiency-uk-renewables-netsuite/",
    "wp_id": 1475
   },
+  "erpnews.com/azercell-sap-successfactors-hr-automation": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When moving HR processes to the cloud, how do you decide which customizations to retain and which to replace with standard features? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Azercell says SAP SuccessFactors has freed an estimated 340 HR hours a month, while payroll remains in its on-premises SAP system.",
+     "headline": "Azercell Reports Monthly HR Time Savings After SuccessFactors Rollout",
+     "image_theme": "people_hr",
+     "paragraphs": [
+      "Azercell Telecom says its move to SAP SuccessFactors HCM has freed an estimated 340 hours of HR capacity each month. The Azerbaijan-based telecommunications operator reworked HR processes after 23 years of using a heavily customized, on-premises SAP system. The implementation covers 1,274 employees, according to the company case study published by SAP.",
+      "The earlier SAP ERP Human Capital Management environment had accumulated changes over more than two decades. Azercell found that maintaining those modifications and adjusting them as requirements shifted had become difficult, while integrations and manual work also affected data quality. The project required the company to decide which processes needed company-specific treatment and which could use the standard cloud software.",
+      "Azercell made SAP SuccessFactors Employee Central the main self-service point for employees and managers. Applications now share employee information across areas including hiring, induction, performance reviews, succession and training. The company’s implementation partner, Vesacons, attributed the monthly 340-hour estimate to Employee Central, and reported as much as 546 more hours freed annually through digital learning.",
+      "The new system did not replace every part of the existing HR environment. Azercell kept its on-premises SAP ERP HCM system for payroll and statutory requirements, connecting it to SuccessFactors. This leaves payroll processing in the older system while employees use the cloud application for selected HR services.",
+      "About 900 employees can view monthly payslips in Employee Central, either in a browser or on a mobile device. The arrangement gives staff access to pay information through the newer platform without moving payroll processing out of the retained SAP environment. The case describes this as a split between cloud-based employee access and on-premises payroll operations.",
+      "Azercell also used SAP Business Technology Platform to build an application for tracking physical books borrowed from the company library. The system records outstanding loans and brings them up during employee offboarding. That application addresses a company-specific administrative need alongside the standard SuccessFactors processes.",
+      "During the first 24 months, the company handled more than 15,000 workflows through SuccessFactors, or roughly 625 a month. Around 1,000 users took part in approval activity using employee and manager self-service features. In a separate announcement dated August 31, 2026, Azercell said automation covered 80% to 90% of its key HR processes.",
+      "SAP estimated the project’s annual business benefits at €672,000. The case study did not provide a detailed calculation or explain how the monthly time-saving figure was measured, so the estimates do not offer a breakdown of the benefits by process. ERP teams assessing similar projects can compare these reported figures with the scope of work moved to the new platform and the processes left in the existing system.",
+      "SAP also reported that Azercell activated Joule in SuccessFactors, and said the company was the first in Azerbaijan to do so. Azercell plans to assess further AI functions for hiring, employee services and HR analytics, as well as possible AI agent support for HR decisions using connected business application data. The reported time savings are linked to Employee Central and digital learning; SAP has not supplied separate productivity figures for Joule."
+     ]
+    },
+    "reused": [
+     "employee and manager self service features in a",
+     "to employee central and digital learning sap has"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-13T21:43:09+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Azercell Saves an Estimated 340 HR Hours a Month With SAP SuccessFactors",
+   "updated": "2026-12-15T22:03:50+00:00",
+   "url": "https://erpnews.com/azercell-sap-successfactors-hr-automation/"
+  },
   "erpnews.com/california-saas-tax-avalara-survey": {
    "source": "ERP News",
    "status": "too_old",
    "title": "Only 27% of Respondents in Avalara Survey Say Their Tax Engines Are Ready for California’s SaaS Tax",
    "updated": "2026-12-06T07:38:52+00:00",
    "url": "https://erpnews.com/california-saas-tax-avalara-survey/"
+  },
+  "erpnews.com/ceec-brazil-sap-cloud-erp-12-weeks": {
+   "headline": "CEEC Brazil Consolidates Seven Companies on SAP Cloud ERP After 12-Week Project",
+   "primary_category": "SAP",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "How CEEC Brazil Moved Seven Legal Entities to SAP Cloud ERP in 12 Weeks",
+   "updated": "2026-12-15T22:00:14+00:00",
+   "url": "https://erpnews.com/ceec-brazil-sap-cloud-erp-12-weeks/",
+   "wp_id": 1585
   },
   "erpnews.com/datologyai-series-b-enterprise-ai-training": {
    "draft": {
@@ -914,6 +1104,20 @@
    "updated": "2026-12-08T04:09:18+00:00",
    "url": "https://erpnews.com/esker-synergy-agent-studio-finance/"
   },
+  "erpnews.com/eu-e-invoicing-standard-transition-2027": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "EU Public Buyers Must Accept Two E-Invoicing Standards for One Year",
+   "updated": "2026-12-15T22:18:22+00:00",
+   "url": "https://erpnews.com/eu-e-invoicing-standard-transition-2027/"
+  },
+  "erpnews.com/galenica-sap-s4hana-migration-sales-outlook": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "Galenica Faces Sales Fallout After SAP S/4HANA Switch",
+   "updated": "2026-12-15T22:06:52+00:00",
+   "url": "https://erpnews.com/galenica-sap-s4hana-migration-sales-outlook/"
+  },
   "erpnews.com/gartner-cloud-erp-finance-automation-2030": {
    "draft": {
     "banned": [],
@@ -961,12 +1165,65 @@
    "url": "https://erpnews.com/ikea-made4net-store-fulfillment/",
    "wp_id": 1422
   },
+  "erpnews.com/intelligent-workflow-automation-replace-bpa": {
+   "source": "ERP News",
+   "status": "not_relevant",
+   "title": "Intelligent Workflow Automation Will Extinguish and Replace BPA",
+   "updated": "2026-12-15T22:17:26+00:00",
+   "url": "https://erpnews.com/intelligent-workflow-automation-replace-bpa/"
+  },
   "erpnews.com/klipboard-erp-one-ai-agents": {
    "source": "ERP News",
    "status": "too_old",
    "title": "Klipboard Updates ERP One With AI Agents for Stock Checks and Purchase Orders",
    "updated": "2026-12-06T07:38:57+00:00",
    "url": "https://erpnews.com/klipboard-erp-one-ai-agents/"
+  },
+  "erpnews.com/manual-reporting-enterprise-software-ai-data-readiness": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How much time does your team spend preparing operational reports, and what would you need to see before changing that process? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "A Nucleo survey found UK and Irish organizations report 14.8 weekly hours of manual reporting alongside limited data confidence and AI readiness.",
+     "headline": "UK and Irish Firms Report Heavy Manual Reporting Despite Software Spend",
+     "image_theme": "general",
+     "paragraphs": [
+      "Organizations in the UK and Ireland spend an average of £198,000 a year on operational and data platforms, but staff still devote 14.8 hours per week to preparing reports by hand, according to the Nucleo Data Index 2026. The survey, commissioned by Dublin-based data and systems consultancy Nucleo, gathered responses from 250 senior IT and operations leaders. Its findings point to continuing gaps in reporting speed, data confidence and the results organizations say they get from technology spending.",
+      "Manual reporting was common across the sample: 249 respondents said their teams spend at least five hours a week on it. More than one in three reported a weekly workload of 16 to 30 hours. At the survey's average rate, the work would add up to nearly 770 hours over a year, although the research did not determine how much could be automated or what share comes from ERP systems.",
+      "Respondents estimated that their operational and data software achieves 52% of its intended aims. Only 12.8% said they can see key operational measures in real time, while 10% expressed full confidence in their data's accuracy. The study considered operational and data platforms as a broad group, rather than measuring individual ERP products or vendors.",
+      "For ERP decision-makers, these figures offer measures to compare with their own reporting processes and system objectives. Time spent collecting, reconciling and checking information before managers can use it represents a continuing workload after a system is in place. The survey does not show that ERP software caused the reported delays, but it does not separate ERP-related reporting from other platform work.",
+      "The reported outcomes from wider technology programs were also limited: 4.8% of respondents said recent transformation programs had fully succeeded. Nucleo founder and CEO Bobby Brown attributed weak results to insufficient focus on the underlying data and the employees expected to work with new systems. The survey records executives' assessments and does not independently evaluate individual projects.",
+      "AI adoption is already under way among many of the organizations surveyed. Some 52.8% said they had AI in production, and a further 35.2% said they were running pilots; 88% were pursuing AI initiatives overall. Yet only 6.4% judged their data fully prepared for AI in quality, accessibility and governance, while 26.8% called it mostly ready.",
+      "Another 43.2% described their data as moderately prepared, and 23.6% rated it minimally prepared. Security concerns, regulatory uncertainty and data-governance weaknesses ranked ahead of doubts about financial returns as obstacles to AI adoption. Just 6.4% named an unclear return on investment as their main barrier.",
+      "The results differed between the two countries. In Ireland, 62.5% of respondents said their organization had AI in production or had expanded its use, compared with 41.2% in the UK. Irish respondents were also more likely to say few or none of their transformation programs had met their objectives: 22.8%, compared with 8.8% in the UK. The survey did not establish a connection between AI uptake and those project outcomes.",
+      "Opinion Matters conducted the research in October 2026 for Nucleo. It included 132 C-suite executives and 118 directors, with 114 participants in the UK and 136 in Ireland. Their organizations had annual revenue above £12.5 million or €15 million, and came from utilities, energy and water, professional services, membership organizations, financial services and fintech, and real estate and facilities management. ERP teams reviewing the results can compare their own reporting hours, data confidence and project outcomes with the measures reported here, while recognizing that the survey does not isolate ERP performance."
+     ]
+    },
+    "reused": [
+     "in the uk and ireland spend an average",
+     "of 198 000 a year on operational and",
+     "commissioned by dublin based data and systems consultancy",
+     "said their teams spend at least five hours",
+     "in ireland 62 5 of respondents said their",
+     "its use compared with 41 2 in the",
+     "few or none of their transformation programs had",
+     "utilities energy and water professional services membership organizations",
+     "financial services and fintech and real estate and"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-14T15:45:20+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Teams Still Spend Nearly 15 Hours a Week on Manual Reporting, Survey Finds",
+   "updated": "2026-12-15T22:16:19+00:00",
+   "url": "https://erpnews.com/manual-reporting-enterprise-software-ai-data-readiness/"
   },
   "erpnews.com/microsoft-copilot-chat-dynamics-365-erp": {
    "draft": {
@@ -1138,6 +1395,16 @@
    "updated": "2026-12-06T07:39:18+00:00",
    "url": "https://erpnews.com/sap-ai-agents-japan/"
   },
+  "erpnews.com/sap-cloud-erp-private-alibaba-cloud-china": {
+   "headline": "SAP's Private ERP Edition Becomes Available Through Alibaba Cloud in China",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "SAP Cloud ERP Private Launches on Alibaba Cloud in China",
+   "updated": "2026-12-15T21:56:58+00:00",
+   "url": "https://erpnews.com/sap-cloud-erp-private-alibaba-cloud-china/",
+   "wp_id": 1581
+  },
   "erpnews.com/sap-december-2026-security-update": {
    "draft": {
     "banned": [],
@@ -1258,6 +1525,48 @@
    "url": "https://erpnews.com/sapinsider-cloud-erp-survey-2026/",
    "wp_id": 1426
   },
+  "erpnews.com/syspro-acquires-phoenix-systems-canada": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "What would your ERP team want clarified first when a software vendor acquires its implementation partner? Share your view in the comments.",
+     "categories": [
+      "SYSPRO"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Syspro plans to acquire Canadian partner Phoenix Systems, bringing its ERP services, customer relationships and Advantage Plus modules into the company.",
+     "headline": "Syspro Plans to Take Direct Control of Phoenix Systems’ Canadian ERP Business",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "Syspro has agreed to bring Phoenix Systems, a Canadian implementation and support partner, into the company. The transaction would give Syspro a direct relationship with manufacturers and distributors that Phoenix serves. Announced on December 14, the deal has no disclosed financial terms or closing date.",
+      "Phoenix has worked with Syspro software for four decades and serves customers in North America. Its manufacturing clients operate in food and beverage, industrial machinery, fabricated metals and electronics. The agreement would put Phoenix’s customer relationships and services under Syspro ownership if the transaction is completed.",
+      "The partner’s work includes ERP implementation, dedicated account managers, technical assistance and custom development. Those responsibilities reach beyond the initial software installation, giving Phoenix an ongoing role in helping customers use and maintain Syspro ERP. Syspro has not described how it will organize those services after the acquisition.",
+      "Phoenix also created Advantage Plus modules for Syspro ERP. The extensions cover inventory cycle counting, stocktaking and payment fraud prevention. Bringing the business into Syspro would also bring these tools into the vendor’s organization, but the company has not said whether their development plans or availability will change.",
+      "Customers still need clarity on practical arrangements. Syspro has not explained whether existing support agreements or software licensing will be altered, or how it will handle the future development of Phoenix’s proprietary extensions. Those details are relevant to organizations that rely on Phoenix for support, custom work or the Advantage Plus modules.",
+      "The planned purchase follows Syspro’s acquisition of UK partner NexSys. Private equity firm Advent took ownership of Syspro in October 2024, and the company says the Phoenix agreement is its seventh acquisition in the following two years. The sequence includes partner businesses as well as companies that add capabilities to Syspro’s product offering.",
+      "Syspro’s other purchases include DataSCOPE, riteSOFT and Evocon. Those companies have added capabilities in warehouse management, mobile operations and production monitoring. Phoenix would add a regional implementation and support operation, extending the company’s direct presence in Canada rather than adding one of those named product areas.",
+      "Syspro also plans to use its presence in Canada to increase adoption of Torque among manufacturers. Introduced in September 2026, the industrial AI platform connects ERP and shop floor systems to identify operational problems, suggest responses and carry out actions within set authorization limits. CEO Leanne Taylor said the company intends to make industrial AI a focus in the years ahead, with Torque as its offering for manufacturers across North America.",
+      "Syspro has not provided a schedule for introducing Torque to Phoenix customers. ERP teams affected by the deal can look for updates on the transaction’s timing, support and licensing arrangements, the status of Advantage Plus, and any plans for Torque deployments. The company has not yet detailed changes to these areas."
+     ]
+    },
+    "reused": [
+     "food and beverage industrial machinery fabricated metals and",
+     "inventory cycle counting stocktaking and payment fraud prevention",
+     "private equity firm advent took ownership of syspro",
+     "capabilities in warehouse management mobile operations and production",
+     "connects erp and shop floor systems to identify"
+    ]
+   },
+   "primary_category": "SYSPRO",
+   "published": "2026-12-14T20:34:15+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Syspro Agrees to Acquire Canadian ERP Partner Phoenix Systems",
+   "updated": "2026-12-15T22:13:48+00:00",
+   "url": "https://erpnews.com/syspro-acquires-phoenix-systems-canada/"
+  },
   "erpnews.com/techem-sap-s4hana-cloud-energy-services": {
    "draft": {
     "banned": [],
@@ -1298,6 +1607,13 @@
    "title": "Techem Selects SAP S/4HANA Cloud to Power AI-Driven Building Energy Services",
    "updated": "2026-12-10T17:09:55+00:00",
    "url": "https://erpnews.com/techem-sap-s4hana-cloud-energy-services/"
+  },
+  "erpnews.com/workday-ai-growth-flat-headcount": {
+   "source": "ERP News",
+   "status": "too_old",
+   "title": "Workday CEO Bets on AI to Grow Faster Without Adding Staff",
+   "updated": "2026-12-15T22:08:56+00:00",
+   "url": "https://erpnews.com/workday-ai-growth-flat-headcount/"
   },
   "infor.com/news/infor-and-anthropic-announce-partnership": {
    "source": "Infor News",
@@ -1478,78 +1794,21 @@
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/"
   },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/10/microsoft-copilot-in-dynamics-365-erp-apps-now-in-public-preview-chat-with-copilot-in-the-apps-you-use-every-day": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Which procure-to-pay task in your ERP would benefit most from an assistant that can find information but requires approval before changing records? Share your experience in the comments.",
-     "categories": [
-      "MICROSOFT"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Microsoft has opened an in-app Copilot chat preview for Dynamics 365 ERP, starting with procure-to-pay tasks and permission-governed data access.",
-     "headline": "Microsoft previews Copilot chat inside Dynamics 365 ERP apps",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Microsoft has opened a public preview of Copilot chat embedded in its Dynamics 365 ERP applications. The feature is available in supported environments running Dynamics 365 Finance or Dynamics 365 Supply Chain Management, subject to licensing, administrator settings and other published requirements. Users can open Copilot from a side pane and ask questions about the work and records in front of them.",
-      "The assistant can use live ERP information that the signed-in user is allowed to access. It is also available through Microsoft Copilot, where users can connect to an ERP environment without opening the application itself. Unlike the side pane, that experience does not receive the current page or record as context, so users need to identify the relevant company or record in their request.",
-      "Microsoft says the preview is aimed initially at procure-to-pay work, spanning purchase requisitions, purchase orders, product receipts and vendor invoices. Users can ask for information such as overdue order lines, outstanding amounts, upcoming deliveries or vendor purchasing activity across legal entities. Responses can appear as summaries, tables or charts, with links to underlying ERP records when that function is supported.",
-      "Some supported tasks go beyond retrieving information. Copilot can prepare or update records, including requisitions and purchase orders, but it presents proposed changes for the user to review and confirm before saving. Existing user permissions and application checks still apply, and Microsoft advises organizations to begin with read-only access while they assess the preview.",
-      "Microsoft cited private-preview work at TecAlliance, a company serving the independent automotive aftermarket. Its employees identified different potential uses by role: sales staff wanted checks on newly created subscriptions, while leaders sought customer balance information across one or more legal entities. Procurement staff tested creating a draft requisition from a vendor offer, which they could review and complete with company-specific details before approval.",
-      "The feature connects Microsoft Copilot to ERP data and business functions through the Dynamics 365 ERP MCP server. Microsoft says the server uses the signed-in user’s identity and existing security assignments, including record-level controls, rather than adding a separate ERP permission system. Administrators can control access by assigning a Copilot privilege to selected roles and can limit which AI clients connect to ERP data.",
-      "Turning on the feature also has data-handling implications. Microsoft says user interactions, including application context such as the current form, selected record, legal entity and environment, are sent from Dynamics 365 to Microsoft 365 for processing. Administrators should review the applicable Microsoft 365 terms, data residency commitments and their organization’s policies before enabling the preview.",
-      "Teams looking to test the feature need to meet the licensing requirements, enable Copilot Chat in the Feature management workspace and assign access to an initial user group. Microsoft recommends trying it in a sandbox, starting with procurement roles and checking access with users who do and do not have the relevant role. Users should verify generated answers and proposed changes; preview features and availability may change.",
-      "Microsoft says it is assessing further finance and supply chain scenarios. It is also exploring reusable instructions called business skills, which could guide Copilot on the data and steps needed for a task. These capabilities remain under development and validation."
-     ]
-    },
-    "reused": []
-   },
    "primary_category": "MICROSOFT",
    "published": "2026-12-10T16:00:00+00:00",
    "source": "Dynamics 365 Blog",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day",
-   "updated": "2026-12-11T18:33:32+00:00",
+   "updated": "2026-12-15T22:00:14+00:00",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/10/microsoft-copilot-in-dynamics-365-erp-apps-now-in-public-preview-chat-with-copilot-in-the-apps-you-use-every-day/"
   },
   "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How do you make sure customer service coaching reflects evidence from real interactions and leads to measurable improvement? Share your experience in the comments.",
-     "categories": [
-      "MICROSOFT"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Microsoft’s preview for Dynamics 365 links service evaluations with scorecards, tailored training, simulated practice and tracking of quality changes.",
-     "headline": "Microsoft previews quality-based training tools for Dynamics 365 service teams",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Microsoft has made a new capability for the Quality Evaluation Agent available in public preview for Dynamics 365 Customer Service and Dynamics 365 Contact Center. It links completed service evaluations with supervisor coaching, representative training and performance tracking. The aim is to give teams a defined process for acting on quality findings instead of leaving supervisors to assemble coaching material manually.",
-      "The capability draws on evaluation results to identify strengths, areas for improvement and patterns over time. Supervisors can use those findings to guide coaching and assign practice related to a representative’s needs. Microsoft says the approach is intended to reduce time spent gathering evaluation evidence and make development more consistent across a team.",
-      "Weekly or monthly scorecards combine quality measures with AI-generated observations about performance and trends. The observations are tied to the interactions used in the evaluations, giving representatives examples behind the feedback. Supervisors can check and revise a scorecard before sharing it, while representatives can acknowledge it or respond with comments.",
-      "A team dashboard brings together quality trends, AI-generated coaching recommendations and scorecards that require attention. That view is intended to help supervisors decide where to focus their time. The workflow also gives supervisors and representatives a shared record of scorecards and development activity.",
-      "Copilot can recommend development steps based on an individual’s coaching insights. If a supervisor needs to create training, they can choose internal knowledge articles and a skill area as the basis for a knowledge check or a scenario-based exercise. Supervisors can review and edit generated material before making it available to their team.",
-      "The training options include simulated customer conversations, quizzes based on knowledge articles and article reviews selected for a representative’s development needs. In scenario exercises, an AI coach takes the customer role and provides feedback, allowing representatives to rehearse situations in a simulated setting. The quiz option checks understanding of selected material, while article review directs representatives to relevant guidance.",
-      "An Impact view compares results against the same quality criteria before coaching, after training and through a later follow-up period. Supervisors can use those comparisons to see how quality measures change across the stages. Microsoft presents this as a way to assess whether coaching and training are producing progress on the criteria being tracked.",
-      "The tools are aimed at supervisors who manage evaluations and development, as well as representatives receiving feedback and assigned training. Microsoft says targeted practice can also support new and seasonal representatives as they build skills. The system connects coaching suggestions to an organization’s own knowledge material rather than relying only on general training content.",
-      "The capability is in public preview and supports English during the preview period. Microsoft includes it in the Enterprise and Premium editions of Dynamics 365 Customer Service, with no additional add-on; AI-created scorecard insights, coaching recommendations and training content consume Microsoft Copilot credits. Administrators enable the feature in the Workforce Engagement Management (preview) app, where supervisors manage scorecards, training and impact, while representatives review scorecards, comment and complete assigned work."
-     ]
-    },
-    "reused": [
-     "available in public preview for dynamics 365 customer",
-     "the same quality criteria before coaching after training"
-    ]
-   },
    "primary_category": "MICROSOFT",
    "published": "2026-12-11T16:30:00+00:00",
    "source": "Dynamics 365 Blog",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Turn quality insights into growth with coaching and development in the Quality Evaluation Agent",
-   "updated": "2026-12-11T18:40:34+00:00",
+   "updated": "2026-12-15T22:18:22+00:00",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/"
   },
   "news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda": {
@@ -1727,6 +1986,13 @@
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/"
   },
+  "news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+   "updated": "2026-12-15T22:00:14+00:00",
+   "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/"
+  },
   "news.sap.com/2026/12/cop31-after-antalya-economy-leads": {
    "source": "SAP News",
    "status": "too_old",
@@ -1747,6 +2013,20 @@
    "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
    "updated": "2026-12-08T13:31:04+00:00",
    "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/"
+  },
+  "news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Meyer Turku Sets Course for SAP Cloud ERP",
+   "updated": "2026-12-15T21:57:00+00:00",
+   "url": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/"
+  },
+  "news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "The Most Expensive Holiday Gift Is the One Nobody Wants",
+   "updated": "2026-12-15T22:24:07+00:00",
+   "url": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/"
   },
   "news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration": {
    "source": "SAP News",
@@ -2099,6 +2379,16 @@
    "title": "Fairline Yachts Selects Syspro for Precision Operations",
    "updated": "2026-12-08T04:06:06+00:00",
    "url": "https://www.syspro.com/press_release/fairline-yachts-selects-syspro-for-precision-operations/"
+  },
+  "syspro.com/press_release/syspro-acquires-phoenix-systems-to-establish-direct-presence-in-canada": {
+   "headline": "Syspro plans to bring Canadian partner Phoenix Systems into the company",
+   "primary_category": "SYSPRO",
+   "source": "SYSPRO News",
+   "status": "drafted",
+   "title": "Syspro Acquires Phoenix Systems to Establish Direct Presence in Canada",
+   "updated": "2026-12-15T22:01:37+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-acquires-phoenix-systems-to-establish-direct-presence-in-canada/",
+   "wp_id": 1587
   },
   "syspro.com/press_release/syspro-adds-unified-product-traceability-for-faster-audits-and-compliance-reporting": {
    "source": "SYSPRO News",
@@ -3164,6 +3454,367 @@
    "updated": "2026-12-11T18:41:18+00:00",
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
   },
+  "techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor": {
+   "source": "TechCrunch AI",
+   "status": "too_old",
+   "title": "Google may have paused its work with data-labeling startup Mercor",
+   "updated": "2026-12-15T22:24:07+00:00",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  "techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Claude users’ biggest request is AI safety",
+   "updated": "2026-12-15T22:17:06+00:00",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+  },
+  "techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "updated": "2026-12-15T22:24:07+00:00",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+  },
+  "techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "updated": "2026-12-15T22:18:36+00:00",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  "techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+   "updated": "2026-12-15T22:18:22+00:00",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
+  },
+  "techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "updated": "2026-12-15T22:22:38+00:00",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+  },
+  "techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "What inventory or customer-service tasks would you trust a conversational agent to handle without a direct ERP connection? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Google is rolling out a Gemini agent that can handle tasks across its apps, while Gemini Live adds video questions and inventory updates.",
+     "headline": "Google expands Gemini with task-running agent and new Live features",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Google is adding a task-running agent to Gemini, with connections to Google apps and the ability to handle requests across email, calendars, files and the web. The launch also brings new functions to Gemini Live, including video-based questions and inventory updates for store managers.",
+      "The new agent will appear in a dedicated tab and keep activity in a single conversation thread, carrying context from earlier messages. Google says it can use information from Calendar, Gmail and Drive to research products, track them and place orders through Universal Commerce Protocol.",
+      "Users can also ask the agent to review email or contact businesses by phone. It can check whether a store has an item, ask about service prices or book an appointment, then provide a recap of what it did.",
+      "On Android, a connection to Google Messages will let the agent draw on text conversations, summarize them and help compose replies. Google says the feature is being made available in the United States.",
+      "Gemini Live is gaining video input on iOS and Android in more than 70 languages. Users can point it at items and ask questions or request a shopping list; store managers can use the feature to update inventory.",
+      "A single request can start tasks involving Gmail, Calendar, Drive, Docs, Sheets and the web, and users can revise instructions while speaking. Google says the agent can keep working after a phone is locked and send updates when tasks progress.",
+      "The Gemini agent is rolling out on Android, iOS, the web, macOS and Windows in the United States, Canada, Australia and South Korea, with more countries planned for next year. Google has also started an enterprise rollout, while its other Gemini offerings include Minis and Tasks, a work-automation feature previously called Sparks.",
+      "For ERP and retail technology teams, the inventory function is a business-facing use case, but Google has not named an ERP connection among the integrations described. Teams assessing it will need to distinguish what the agent can do through Google apps from any workflows that depend on their own business systems."
+     ]
+    },
+    "reused": [
+     "gmail calendar drive docs sheets and the web"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-14T17:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "updated": "2026-12-15T22:23:25+00:00",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+  },
+  "techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "updated": "2026-12-15T22:14:35+00:00",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+  },
+  "techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "updated": "2026-12-15T22:22:02+00:00",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+  },
+  "techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When assessing an ERP provider, how much weight do you give to its infrastructure spending and customer commitments? Share your view in the comments.",
+     "categories": [
+      "ORACLE"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Oracle says it has financing arranged through fiscal 2030 as data center spending drives a quarterly cash-flow deficit.",
+     "headline": "Oracle outlines financing plan for AI expansion through fiscal 2030",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Oracle says it has financing arranged for its investment program through fiscal 2030, apart from refinancing existing debt. The announcement came with its fiscal 2027 second-quarter results and news that an AI data center campus in Abilene, Texas, was completed ahead of schedule.",
+      "Quarterly revenue rose 38% to $22.1 billion, above the $21.3 billion analysts had expected. Net income came in just below $5 billion, down 19% from a year earlier, when results included a pretax gain of $2.7 billion from selling Oracle’s stake in Ampere.",
+      "Oracle reaffirmed its fiscal 2027 outlook for revenue above $90 billion and non-GAAP earnings per share exceeding $8.10. Its remaining performance obligations reached $638 billion, an increase of $115 billion year over year, though analysts had expected $689 billion.",
+      "Those obligations represent contracted cloud-service revenue that Oracle has not yet recorded. A substantial portion depends on the company building and delivering data center capacity, linking future revenue to the pace of its infrastructure work.",
+      "Oracle’s funding plan draws on customers and suppliers as well as the company’s own financing. It expects to defer about $110 billion in upfront cash spending: $40 billion through customer prepayments, $45 billion in hardware supplied by customers and $25 billion through vendor financing.",
+      "The company also raised $20 billion earlier in the year, split equally between debt and equity, as it sought to limit the effect of infrastructure spending on cash from its established database and software businesses. CFO Hilary Maxson said Oracle would detail a $15.7 billion committed vendor-financing facility in its next 10-Q filing, but did not identify the vendor.",
+      "Despite those arrangements, Oracle recorded a $24.4 billion cash-flow deficit after capital spending during the quarter, which it attributed to faster data center construction. It maintained guidance for fiscal 2027 capital expenditures of $90 billion to $95 billion and a net cash outlay of about $70 billion for those expenditures.",
+      "Oracle co-CEO Clay Magouyrk said the construction program was progressing well and that the company had planned for obstacles at large sites. Oracle’s ability to deliver its customer commitments will depend in part on completing the facilities needed to support them.",
+      "The stakes are tied to Oracle’s agreements and plans with AI companies. In early 2025, Oracle joined OpenAI and SoftBank in announcing a $500 billion AI infrastructure investment plan, and news of a $300 billion OpenAI contract later lifted Oracle’s shares; the stock has since given back those gains. Concerns cited in the report include OpenAI’s capacity to meet its commitments and opposition to data centers, while Oracle shares were trading near their 52-week low."
+     ]
+    },
+    "reused": [
+     "it expects to defer about 110 billion in",
+     "in early 2025 oracle joined openai and softbank"
+    ]
+   },
+   "primary_category": "ORACLE",
+   "published": "2026-12-15T00:46:47+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "updated": "2026-12-15T22:11:28+00:00",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+  },
+  "techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When assessing enterprise AI providers, what evidence of customer adoption matters most to your ERP team? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Perplexity says its valuation is $35 billion after a financing round backed by Nvidia, while enterprise work accounts for 48% of revenue.",
+     "headline": "Perplexity reports $35B valuation and Nvidia backing",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "Perplexity has closed new financing at a reported valuation of $35 billion, according to CEO Aravind Srinivas. He said Nvidia provided substantial backing, but did not disclose the size of the round.",
+      "The new valuation is higher than the $20 billion Perplexity reported in September 2025, when it raised $200 million. The company has not shared further details about the latest financing.",
+      "Srinivas also reported that enterprise business accounts for 48% of Perplexity's revenue. He said the company's figures include 52 businesses from the Fortune 100.",
+      "Perplexity has processed more than one quadrillion tokens year to date, Srinivas said. He reported that 74% were agent tasks in Computer or Teammates.",
+      "The figures accompany Perplexity's wider move toward FDE-driven enterprise work. Srinivas did not provide a breakdown of revenue by product or explain how the reported agent tasks are used by customers.",
+      "The company had previously faced skepticism as attention to AI browsers weakened, according to the report. Its latest disclosures instead point to enterprise activity as a substantial part of its business, though they do not include customer results or deployment details.",
+      "For ERP teams tracking enterprise AI suppliers, the revenue share and Fortune 100 count offer indicators of Perplexity's commercial reach. The announcement leaves open questions about the size of the financing and the business outcomes customers achieve with its agent products."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-14T20:41:52+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "updated": "2026-12-15T22:21:27+00:00",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  "techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "updated": "2026-12-15T22:19:52+00:00",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+  },
+  "techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem": {
+   "headline": "Anthropic report finds agent teams can add process without speeding work",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "AI agents are running into a busywork problem",
+   "updated": "2026-12-15T22:03:05+00:00",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "wp_id": 1589
+  },
+  "techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When a software provider stays private, how do tender offers and private valuations factor into your vendor planning? Share your view in the comments.",
+     "categories": [
+      "VC NEWS"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Sequoia is reportedly raising billions for a Stripe-focused fund that would let investors sell shares while the firm buys more.",
+     "headline": "Sequoia reportedly builds a dedicated investment vehicle for Stripe",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "Sequoia is raising billions of dollars for a fund focused on its Stripe investment, according to reports. The structure would let the venture firm's limited partners sell shares while Sequoia buys additional shares in the payments company.",
+      "The fund is expected to value Stripe at $159 billion, matching the price used in the company's February employee tender offer. Thrive Capital, Coatue and Andreessen Horowitz were among the main buyers in that transaction, along with Stripe itself.",
+      "Stripe's next annual tender offer is expected to put its value at $200 billion and could be completed early next year. That would mark a substantial increase from the February valuation.",
+      "Stripe has remained private and has no reported plans for an IPO. Instead, its annual tenders have given employees a way to sell shares at valuations that have risen over time.",
+      "Sequoia backed Stripe in its 2011 Series A round, when the company was valued at about $20 million. The venture firm has also taken part in several later funding rounds.",
+      "Stripe has raised more than $9.5 billion through equity rounds, according to PitchBook estimates. Its growth has made it one of Sequoia's largest investment successes, but without a public offering the firm needs other ways to return money to its investors while retaining exposure to Stripe.",
+      "The proposed fund addresses that tension by creating a route for limited partners to sell and for Sequoia to add to its position. The reported development concerns investment ownership and liquidity, not a change to Stripe's payment services or a new product for ERP teams."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "VC NEWS",
+   "published": "2026-12-15T18:44:04+00:00",
+   "source": "TechCrunch Venture",
+   "status": "deferred",
+   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "updated": "2026-12-15T22:12:16+00:00",
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+  },
+  "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "updated": "2026-12-15T22:20:07+00:00",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+  },
+  "techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools": {
+   "headline": "Freebuff secures $15 million for its ad-supported AI products",
+   "primary_category": "VC NEWS",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "updated": "2026-12-15T22:08:06+00:00",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "wp_id": 1593
+  },
+  "techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you balance AI response-time targets with power limits in your data-center planning? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Neuralwatt raised $7 million to expand software that it says can reduce GPU power use and increase AI inference capacity.",
+     "headline": "Neuralwatt raises $7 million to improve AI inference efficiency",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Neuralwatt has raised $7 million in seed funding as it seeks to bring its AI data-center power-management software to more operators. The startup says its tools can increase the inference capacity available from existing hardware without raising electricity use, a claim that could matter to operators facing limits on power supply.",
+      "Inference is the stage when a trained AI model processes a request and produces a response. Neuralwatt has spent two years developing software to help data centers run that work more efficiently while keeping response times within agreed limits, according to the company.",
+      "The company’s approach rests on how chip performance and electricity consumption change under different workloads. Neuralwatt says GPUs can use power more efficiently when they are not running at full capacity, so its software adjusts chip power use rather than prioritizing maximum speed at all times.",
+      "Its Optimize product uses custom controls that change GPU power draw every 100 milliseconds. Neuralwatt says the controls account for uneven request volumes and the fact that some users can wait longer for results, with the aim of saving electricity without breaching response-time requirements.",
+      "In a trial with Mercury Computing and a U.S. utility, the group of servers used 23.3% less power without a slowdown in service, Neuralwatt reported. The company also estimates that using its software across data centers running inference could double available computing capacity without requiring more electricity. The wider estimate is not the same as the result reported for the trial.",
+      "Data-center operators and companies building facilities for AI workloads are the potential users. Neuralwatt’s proposition is that better management of existing GPU capacity could help address power constraints without adding generation. The company points to hyperscalers including Amazon, Microsoft and Google as organizations seeking more electricity for their computing operations.",
+      "Neuralwatt is also developing Deploy, which is intended to help operators add Optimize to existing data centers, and Cloud, which is designed to route AI requests to facilities able to process them efficiently. The company says it wants to make tools of this kind available to operators beyond the largest cloud providers.",
+      "The funding round was led by Blue Bear Capital, with participation from Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital and Banyan Ventures. Neuralwatt’s co-founders, CEO Chad Gibson and CTO Scott Chamberlin, first met at Microsoft, where Chamberlin developed early methods for measuring computing and data-center environmental effects.",
+      "For operators considering this approach, the reported trial offers a concrete result, while the company’s broader capacity estimate remains a separate claim. They will need to judge whether power savings and response-time performance hold up with their own workloads before deciding how Optimize fits into their infrastructure plans."
+     ]
+    },
+    "reused": [
+     "neuralwatt has raised 7 million in seed funding",
+     "group of servers used 23 3 less power",
+     "round was led by blue bear capital with",
+     "participation from powerhouse ventures remarkable ventures climate translink"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "updated": "2026-12-15T22:20:52+00:00",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+  },
+  "techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which routine decisions in your ERP workflows would you trust an AI agent to handle, and which would need human review? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Nvidia’s open-weight Nemotron 3.5 Decision model has 8 billion parameters and can be adapted with customer data for AI agent workflows.",
+     "headline": "Nvidia releases customizable 8B decision model for AI agents",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Nvidia has released Nemotron 3.5 Decision, an open-weight model with 8 billion parameters that users can customize. The company is entering a field where Jev has gained traction for handling straightforward, repeatable decisions, often as part of AI agent workflows.",
+      "Decision models are smaller options for tasks that do not need a general-purpose large language model, such as evaluating possible outcomes. Their use has grown: in November, they made up a quarter of requests through Vercel’s AI gateway, a model-routing service used by enterprises and developers. Most of those requests were for Jev.",
+      "Nvidia’s model is available through Hugging Face, and customers can post-train it using their own data. That gives users a way to adapt it to their needs, while Nvidia says the model is tuned to run particularly well on its hardware. The company provides usage examples and instructions for post-training.",
+      "Nvidia says the model is designed to balance speed and accuracy. It can run checks before an AI agent takes action and pass decisions with a low probability of success to a larger model or a person. Those features position it for workflows where agents handle routine choices but some cases need further review.",
+      "Other technology companies have also released decision models. Amazon has an open-weight offering, while Microsoft and Google provide closed models through their cloud services. CloudFlare and Perplexity also have products in the category.",
+      "Nemotron 3.5 Decision can be hosted on Amazon, Google and Microsoft clouds. It is also available through OpenRouter, Baseten, Lambda and other neocloud providers. Nvidia’s own hardware tuning is a factor for teams comparing where and how to run it.",
+      "Nvidia says CrowdStrike, Docusign, Factory, Harvey, Plurai, SAP, ServiceNow, Thoughtworks and Writer have already used the model. The company did not provide details in the source material on how those organizations applied it or what results they achieved.",
+      "For ERP teams considering agents, the release offers another model to evaluate for recurring decisions and workflows. Teams can compare its performance with their requirements, consider whether their data could support post-training, and assess how its hardware tuning fits their intended hosting option."
+     ]
+    },
+    "reused": [
+     "model routing service used by enterprises and developers",
+     "crowdstrike docusign factory harvey plurai sap servicenow thoughtworks"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-15T21:34:10+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "updated": "2026-12-15T22:19:22+00:00",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+  },
+  "techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "updated": "2026-12-15T22:06:01+00:00",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your team decide which customer channels an AI assistant needs to support? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "The UK competition regulator has told Meta to let rival AI agents use WhatsApp while it investigates the company’s policy.",
+     "headline": "CMA directs Meta to admit rival AI assistants on WhatsApp",
+     "image_theme": "ai",
+     "paragraphs": [
+      "The UK’s Competition and Markets Authority has instructed Meta to let outside AI agents operate on WhatsApp while the regulator continues an investigation into competition concerns. The intervention follows a dispute over Meta’s restrictions on companies using the messaging service’s Business API to offer general-purpose assistants.",
+      "Instinct founder Noah Shinn said the company had been blocked from communicating with users on WhatsApp and would have to stop serving them there after December 14. Instinct offered users the option of moving to Signal, Telegram, iMessage or its Android app.",
+      "Meta introduced a policy last year barring AI companies from using the WhatsApp Business API to provide general-purpose chatbots to customers. The restrictions have also affected services from Luzia, Zapia and French startup Twin.",
+      "CMA chief executive Sarah Cardell said the regulator was acting to prevent Meta from excluding competing AI agents. The CMA is concerned that limiting access through WhatsApp could reduce consumer choice and weaken competition as these services enter the market.",
+      "Meta disputed the need for the regulator’s intervention. The company said its policy applies to AI assistants generally, while its own Muse assistant does not use the Business API to serve customers; it also argued that people can access other assistants through alternative channels.",
+      "Meta has previously said that distributing AI agents through the Business API puts pressure on its infrastructure. It allows users in a limited number of countries to connect as many as five personal agents to WhatsApp using an API key, but those agents are confined to a single conversation with their user.",
+      "Those connected agents cannot join group conversations or answer questions based on other chats, according to the source article. Meta’s Muse assistant has broader WhatsApp capabilities. The CMA’s direction concerns rival agents’ access as the competition probe continues; the source does not give a timetable for the investigation or describe what Meta must do next."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-15T12:41:58+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "updated": "2026-12-15T22:09:50+00:00",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+  },
+  "techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "updated": "2026-12-15T21:57:46+00:00",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -3172,5 +3823,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-12"
+ "last_completed_live_date": "2026-12-16"
 }
