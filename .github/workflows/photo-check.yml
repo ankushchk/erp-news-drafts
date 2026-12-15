@@ -1,0 +1,32 @@
+name: Check editorial photography
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  photo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow requests openai PyYAML
+      - run: python -m unittest test_photography
+      - name: Review a sample without writing to WordPress
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import logging, photography, openai, yaml
+          logging.basicConfig(level=logging.INFO)
+          def no_fallback(scene):
+              raise RuntimeError("No accepted real photo for sample")
+          with open("config.yaml") as f:
+              model = yaml.safe_load(f)["settings"]["model"]
+          content, record = photography.select(openai.OpenAI(), model,
+              "Warehouse operators upgrade ERP inventory tracking",
+              "Warehouse teams are adopting new inventory systems.", {}, no_fallback)
+          print("Verified real photo", record["provider"], record["page"], len(content))
+          PY

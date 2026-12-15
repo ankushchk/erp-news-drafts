@@ -590,6 +590,36 @@ def remove_legacy_image(content, base_url):
     return pattern.sub(lambda match: "" if f'src="{prefix}' in match[0] else match[0], content)
 
 
+def choose_featured(ctx, slug, headline, excerpt, notes):
+    import photography
+    wp = ctx["wp"]
+    history = ctx["state"].setdefault("image_history", {})
+    existing = wp.find_image(slug)
+    if existing:
+        return existing
+    cfg = ctx["cfg"]["images"]
+
+    def generate(scene):
+        result = ctx["ai"].images.generate(
+            model=cfg["model"], size=cfg.get("size", "1536x1024"), n=1,
+            output_format="jpeg", output_compression=82,
+            prompt=f"Original editorial illustration. {scene}. No text, logos or watermarks. "
+                   "Avoid fake documentary evidence, named people or real events.")
+        return base64.b64decode(result.data[0].b64_json, validate=True)
+
+    content, record = photography.select(ctx["ai"], ctx["model"], headline, excerpt,
+                                         history, generate)
+    credit = record.get("credit", "")
+    media_title = f"{headline} — Photo by {credit} via {record['provider']}" if credit else headline
+    media_id = wp.upload_image(slug, content, media_title, record["alt"])
+    history[slug] = dict(record, media_id=media_id)
+    save_state(ctx["state"])
+    message = "Featured image: " + record["provider"] + " " + record.get("page", "")
+    log.info(message)
+    notes.append(message)
+    return media_id
+
+
 def featured_image(wp, ai, image_config, slug, headline, theme):
     existing = wp.find_image(slug)
     if existing:
@@ -920,8 +950,8 @@ def process_article(cand, key, ctx):
         return entry
 
     cat_ids = [ctx["wp_cats"][c.lower()] for c in categories if c.lower() in ctx["wp_cats"]]
-    image_id = featured_image(ctx["wp"], ctx["ai"], ctx["cfg"]["images"],
-                              f"{source_fingerprint(cand['url'])}-featured", title, data.get("image_theme"))
+    image_id = choose_featured(ctx, f"{source_fingerprint(cand['url'])}-featured",
+                               title, excerpt, notes)
     post_id = ctx["wp"].create_draft(title, content, excerpt, cat_ids, image_id)
     entry["edit"] = ctx["wp"].edit_link(post_id)
     state["items"].get(key, {}).pop("draft", None)
