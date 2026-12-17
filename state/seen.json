@@ -14,6 +14,16 @@
    "updated": "2026-12-08T04:10:11+00:00",
    "url": "https://www.acumatica.com/corporate-newsroom/press-releases/acumatica-names-jason-james-chief-information-officer/"
   },
+  "acumatica.com/corporate-newsroom/press-releases/acumatica-recognized-for-erp-leadership-and-business-value": {
+   "headline": "Acumatica earns top placements in three ERP review programs",
+   "primary_category": "ACUMATICA",
+   "source": "Acumatica Newsroom",
+   "status": "drafted",
+   "title": "Acumatica Recognized by Top Independent Customer Surveys for ERP Leadership and Business Value",
+   "updated": "2026-12-17T08:46:28+00:00",
+   "url": "https://www.acumatica.com/corporate-newsroom/press-releases/acumatica-recognized-for-erp-leadership-and-business-value/",
+   "wp_id": 1603
+  },
   "acumatica.com/corporate-newsroom/press-releases/acumatica-to-sponsor-joe-gibbs-racing": {
    "source": "Acumatica Newsroom",
    "status": "too_old",
@@ -97,6 +107,16 @@
    "title": "Introducing IFS.AI - Discussion Introducing IFS.AI - Discussion We’re excited to introduce IFS.AI - Discussion, a new dedicated space in the Community for conversations around AI and machine learning across IFS solutions.This section brings together customers, partners, and IFS experts to:Ask questions about IFS AI capabilities Share real‑world use cases and experiences Exchange ideas, best practices, and lessons learned Help each other get more value from AI within IFSTo encourage knowledge sharing and recognize contributions, we’ve introduced new AI‑specific Community badges.Every time your reply is marked as a Best Answer in this section, you’ll progress through the IFS.AI Contributor badge levels, awarded automatically as your impact grows:IFS.AI Contributor – 1 Best Answer IFS.AI Contributor – Level 2 – 5 Best Answers IFS.AI Knowledge Specialist – 10 Best Answers IFS.AI Trusted Contributor – 25 Best Answers IFS.AI Subject Matter Expert – 50 Best AnswersIn addition, each month we’ll spotlight one member as the IF",
    "updated": "2026-12-08T04:05:13+00:00",
    "url": "https://community.ifs.com/announcements-278/introducing-ifs-ai-discussion-65769"
+  },
+  "community.ifs.com/announcements-278/open-source-mcp-server-for-ifs-cloud-70602": {
+   "headline": "Open-source project connects AI assistants with IFS Cloud",
+   "primary_category": "IFS Cloud",
+   "source": "IFS Community Announcements",
+   "status": "drafted",
+   "title": "Open-source MCP Server for IFS Cloud Hi everyone,I've developed an open-source MCP server called ifs-cloud-mcp that allows AI assistants such as Claude Desktop and Claude Code to interact with IFS Cloud using its APIs.The idea is to let you perform certain IFS development and configuration tasks using natural language instead of manually navigating through different pages.Currently, it supports: Querying IFS data using read-only SQL. Exploring IFS views, tables, columns, and navigation paths. Creating and managing custom events and custom fields. Creating, modifying, and publishing Quick Reports. Creating lobby pages with counters and bar charts. Removing configurations created through the tool. For safety, any changes require a dry run and explicit approval before being applied. Production environments are blocked, and authentication uses your existing IFS account and permissions.I've developed and tested it with IFS Cloud 25R1. It also includes compatibility checks for other versions, although I haven't tested",
+   "updated": "2026-12-17T08:45:18+00:00",
+   "url": "https://community.ifs.com/announcements-278/open-source-mcp-server-for-ifs-cloud-70602",
+   "wp_id": 1601
   },
   "community.ifs.com/announcements-278/planned-maintenance-notice-life-cycle-support-lcs-16-may-2026-66610": {
    "source": "IFS Community Announcements",
@@ -314,6 +334,13 @@
    "title": "Asda SAP project: When ‘no go’ is the right call",
    "updated": "2026-12-06T07:38:48+00:00",
    "url": "https://www.computerweekly.com/news/366655547/Asda-SAP-project-When-no-go-is-the-right-call"
+  },
+  "computerweekly.com/news/366655637/celosphere-2026-carsten-thoma-exhorts-customers-to-refuse-surrender-to-ai-black-boxes": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Celosphere 2026: Carsten Thoma exhorts customers to refuse surrender to AI black boxes",
+   "updated": "2026-12-17T08:48:24+00:00",
+   "url": "https://www.computerweekly.com/news/366655637/Celosphere-2026-Carsten-Thoma-exhorts-customers-to-refuse-surrender-to-AI-black-boxes"
   },
   "computerweekly.com/opinion/efficient-chips-cannot-save-inefficient-software": {
    "source": "Computer Weekly",
@@ -867,43 +894,15 @@
    "wp_id": 1419
   },
   "erpnews.com/abacus-ransomware-attack-edi-disruption": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How does your team keep purchase orders and invoices moving when an EDI service is unavailable? Share your experience in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "low",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Abacus restored EDI document exchanges after a ransomware incident, while several platform functions remained disrupted and some employee and partner data was taken.",
-     "headline": "Abacus Restores EDI Following Intrusion, Reports No Evidence of Customer Data Theft",
-     "image_theme": "security",
-     "paragraphs": [
-      "Abacus Research AG said a ransomware incident disrupted its electronic document services last week, but the company has restored EDI and e-business exchanges. Abacus received a ransom demand and said it did not pay.",
-      "An overnight alert on December 9 prompted a rapid response, according to Abacus. The company said its actions stopped the attackers from encrypting its servers.",
-      "The incident affected the automated exchange of business documents between trading partners, including purchase orders and invoices. Abacus EDI links buyers’ and suppliers’ ERP systems, so isolating a server supporting those services interrupted exchanges even though customers could still use their ERP software.",
-      "Abacus disconnected several internal servers from its network when it first disclosed the incident on December 9. The company said on December 10 that it was taking longer than expected to restore the affected server in a secure environment apart from its corporate infrastructure.",
-      "Document exchange returned on the morning of December 14 after Abacus reinstalled the services in a new environment. External security specialists assisted the company’s internal team with the recovery.",
-      "The restoration did not cover the entire platform. On December 14, Abacus listed document transfer as operational, while account management, its document portal and the partner API still had major outages.",
-      "Abacus also reported that attackers accessed its mail server and took a small number of emails and contact details associated with company employees and distribution partners. It did not say how many people were affected or disclose the amount sought in the ransom demand.",
-      "The company said it had found no indication that customer information was taken, and that customers’ ERP systems were not affected. It also said customer documents, including invoices and purchase orders, are encrypted before being held temporarily on its servers.",
-      "Abacus had informed Switzerland’s National Cyber Security Centre and the Federal Data Protection and Information Commissioner. For organizations using its EDI services, the status of the remaining platform functions is the main recovery detail to monitor alongside the return of document transfers."
-     ]
-    },
-    "reused": [
-     "the automated exchange of business documents between trading",
-     "switzerland’s national cyber security centre and the federal"
-    ]
-   },
+   "headline": "Abacus Restores EDI Following Intrusion, Reports No Evidence of Customer Data Theft",
    "primary_category": "SAP",
    "published": "2026-12-14T20:39:33+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Abacus Confirms Ransomware Attack, Says It Paid No Ransom",
-   "updated": "2026-12-15T22:10:42+00:00",
-   "url": "https://erpnews.com/abacus-ransomware-attack-edi-disruption/"
+   "updated": "2026-12-17T08:52:18+00:00",
+   "url": "https://erpnews.com/abacus-ransomware-attack-edi-disruption/",
+   "wp_id": 1607
   },
   "erpnews.com/acumatica-joe-gibbs-racing-2027": {
    "source": "ERP News",
@@ -923,43 +922,23 @@
    "wp_id": 1475
   },
   "erpnews.com/azercell-sap-successfactors-hr-automation": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When moving HR processes to the cloud, how do you decide which customizations to retain and which to replace with standard features? Share your experience in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Azercell says SAP SuccessFactors has freed an estimated 340 HR hours a month, while payroll remains in its on-premises SAP system.",
-     "headline": "Azercell Reports Monthly HR Time Savings After SuccessFactors Rollout",
-     "image_theme": "people_hr",
-     "paragraphs": [
-      "Azercell Telecom says its move to SAP SuccessFactors HCM has freed an estimated 340 hours of HR capacity each month. The Azerbaijan-based telecommunications operator reworked HR processes after 23 years of using a heavily customized, on-premises SAP system. The implementation covers 1,274 employees, according to the company case study published by SAP.",
-      "The earlier SAP ERP Human Capital Management environment had accumulated changes over more than two decades. Azercell found that maintaining those modifications and adjusting them as requirements shifted had become difficult, while integrations and manual work also affected data quality. The project required the company to decide which processes needed company-specific treatment and which could use the standard cloud software.",
-      "Azercell made SAP SuccessFactors Employee Central the main self-service point for employees and managers. Applications now share employee information across areas including hiring, induction, performance reviews, succession and training. The company’s implementation partner, Vesacons, attributed the monthly 340-hour estimate to Employee Central, and reported as much as 546 more hours freed annually through digital learning.",
-      "The new system did not replace every part of the existing HR environment. Azercell kept its on-premises SAP ERP HCM system for payroll and statutory requirements, connecting it to SuccessFactors. This leaves payroll processing in the older system while employees use the cloud application for selected HR services.",
-      "About 900 employees can view monthly payslips in Employee Central, either in a browser or on a mobile device. The arrangement gives staff access to pay information through the newer platform without moving payroll processing out of the retained SAP environment. The case describes this as a split between cloud-based employee access and on-premises payroll operations.",
-      "Azercell also used SAP Business Technology Platform to build an application for tracking physical books borrowed from the company library. The system records outstanding loans and brings them up during employee offboarding. That application addresses a company-specific administrative need alongside the standard SuccessFactors processes.",
-      "During the first 24 months, the company handled more than 15,000 workflows through SuccessFactors, or roughly 625 a month. Around 1,000 users took part in approval activity using employee and manager self-service features. In a separate announcement dated August 31, 2026, Azercell said automation covered 80% to 90% of its key HR processes.",
-      "SAP estimated the project’s annual business benefits at €672,000. The case study did not provide a detailed calculation or explain how the monthly time-saving figure was measured, so the estimates do not offer a breakdown of the benefits by process. ERP teams assessing similar projects can compare these reported figures with the scope of work moved to the new platform and the processes left in the existing system.",
-      "SAP also reported that Azercell activated Joule in SuccessFactors, and said the company was the first in Azerbaijan to do so. Azercell plans to assess further AI functions for hiring, employee services and HR analytics, as well as possible AI agent support for HR decisions using connected business application data. The reported time savings are linked to Employee Central and digital learning; SAP has not supplied separate productivity figures for Joule."
-     ]
-    },
-    "reused": [
-     "employee and manager self service features in a",
-     "to employee central and digital learning sap has"
-    ]
-   },
    "primary_category": "SAP",
    "published": "2026-12-13T21:43:09+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Azercell Saves an Estimated 340 HR Hours a Month With SAP SuccessFactors",
-   "updated": "2026-12-15T22:03:50+00:00",
+   "updated": "2026-12-17T08:47:07+00:00",
    "url": "https://erpnews.com/azercell-sap-successfactors-hr-automation/"
+  },
+  "erpnews.com/business-central-ai-expense-reviews-vat-automation": {
+   "headline": "Microsoft Adds Policy Screening and VAT Review to Business Central Expenses",
+   "primary_category": "Dynamics 365 Business Central",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Business Central Adds AI Expense Reviews and Automatic VAT Calculations",
+   "updated": "2026-12-17T08:50:24+00:00",
+   "url": "https://erpnews.com/business-central-ai-expense-reviews-vat-automation/",
+   "wp_id": 1605
   },
   "erpnews.com/california-saas-tax-avalara-survey": {
    "source": "ERP News",
@@ -1110,6 +1089,16 @@
    "title": "EU Public Buyers Must Accept Two E-Invoicing Standards for One Year",
    "updated": "2026-12-15T22:18:22+00:00",
    "url": "https://erpnews.com/eu-e-invoicing-standard-transition-2027/"
+  },
+  "erpnews.com/fujitsu-to-launch-ai-assisted-sap-implementation-services-in-january": {
+   "headline": "Fujitsu sets 2027 start for AI-supported SAP delivery offering",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Fujitsu to Launch AI-Assisted SAP Implementation Services in January",
+   "updated": "2026-12-17T08:41:54+00:00",
+   "url": "https://erpnews.com/fujitsu-to-launch-ai-assisted-sap-implementation-services-in-january/",
+   "wp_id": 1597
   },
   "erpnews.com/galenica-sap-s4hana-migration-sales-outlook": {
    "source": "ERP News",
@@ -1526,46 +1515,15 @@
    "wp_id": 1426
   },
   "erpnews.com/syspro-acquires-phoenix-systems-canada": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "What would your ERP team want clarified first when a software vendor acquires its implementation partner? Share your view in the comments.",
-     "categories": [
-      "SYSPRO"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Syspro plans to acquire Canadian partner Phoenix Systems, bringing its ERP services, customer relationships and Advantage Plus modules into the company.",
-     "headline": "Syspro Plans to Take Direct Control of Phoenix Systems’ Canadian ERP Business",
-     "image_theme": "funding_deals",
-     "paragraphs": [
-      "Syspro has agreed to bring Phoenix Systems, a Canadian implementation and support partner, into the company. The transaction would give Syspro a direct relationship with manufacturers and distributors that Phoenix serves. Announced on December 14, the deal has no disclosed financial terms or closing date.",
-      "Phoenix has worked with Syspro software for four decades and serves customers in North America. Its manufacturing clients operate in food and beverage, industrial machinery, fabricated metals and electronics. The agreement would put Phoenix’s customer relationships and services under Syspro ownership if the transaction is completed.",
-      "The partner’s work includes ERP implementation, dedicated account managers, technical assistance and custom development. Those responsibilities reach beyond the initial software installation, giving Phoenix an ongoing role in helping customers use and maintain Syspro ERP. Syspro has not described how it will organize those services after the acquisition.",
-      "Phoenix also created Advantage Plus modules for Syspro ERP. The extensions cover inventory cycle counting, stocktaking and payment fraud prevention. Bringing the business into Syspro would also bring these tools into the vendor’s organization, but the company has not said whether their development plans or availability will change.",
-      "Customers still need clarity on practical arrangements. Syspro has not explained whether existing support agreements or software licensing will be altered, or how it will handle the future development of Phoenix’s proprietary extensions. Those details are relevant to organizations that rely on Phoenix for support, custom work or the Advantage Plus modules.",
-      "The planned purchase follows Syspro’s acquisition of UK partner NexSys. Private equity firm Advent took ownership of Syspro in October 2024, and the company says the Phoenix agreement is its seventh acquisition in the following two years. The sequence includes partner businesses as well as companies that add capabilities to Syspro’s product offering.",
-      "Syspro’s other purchases include DataSCOPE, riteSOFT and Evocon. Those companies have added capabilities in warehouse management, mobile operations and production monitoring. Phoenix would add a regional implementation and support operation, extending the company’s direct presence in Canada rather than adding one of those named product areas.",
-      "Syspro also plans to use its presence in Canada to increase adoption of Torque among manufacturers. Introduced in September 2026, the industrial AI platform connects ERP and shop floor systems to identify operational problems, suggest responses and carry out actions within set authorization limits. CEO Leanne Taylor said the company intends to make industrial AI a focus in the years ahead, with Torque as its offering for manufacturers across North America.",
-      "Syspro has not provided a schedule for introducing Torque to Phoenix customers. ERP teams affected by the deal can look for updates on the transaction’s timing, support and licensing arrangements, the status of Advantage Plus, and any plans for Torque deployments. The company has not yet detailed changes to these areas."
-     ]
-    },
-    "reused": [
-     "food and beverage industrial machinery fabricated metals and",
-     "inventory cycle counting stocktaking and payment fraud prevention",
-     "private equity firm advent took ownership of syspro",
-     "capabilities in warehouse management mobile operations and production",
-     "connects erp and shop floor systems to identify"
-    ]
-   },
+   "headline": "Syspro Plans to Take Direct Control of Phoenix Systems’ Canadian ERP Business",
    "primary_category": "SYSPRO",
    "published": "2026-12-14T20:34:15+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Syspro Agrees to Acquire Canadian ERP Partner Phoenix Systems",
-   "updated": "2026-12-15T22:13:48+00:00",
-   "url": "https://erpnews.com/syspro-acquires-phoenix-systems-canada/"
+   "updated": "2026-12-17T08:53:58+00:00",
+   "url": "https://erpnews.com/syspro-acquires-phoenix-systems-canada/",
+   "wp_id": 1611
   },
   "erpnews.com/techem-sap-s4hana-cloud-energy-services": {
    "draft": {
@@ -2014,6 +1972,13 @@
    "updated": "2026-12-08T13:31:04+00:00",
    "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/"
   },
+  "news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
+   "updated": "2026-12-17T08:59:37+00:00",
+   "url": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/"
+  },
   "news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp": {
    "source": "SAP News",
    "status": "blocked_by_robots",
@@ -2188,6 +2153,16 @@
    "title": "AI accounting explained: Uses, benefits, and risks for finance teams",
    "updated": "2026-12-08T04:03:16+00:00",
    "url": "https://www.sage.com/en-us/blog/ai-accounting/"
+  },
+  "sage.com/en-us/blog/ai-assisted-financial-fraud": {
+   "headline": "AI-generated impersonation puts finance payment checks under pressure",
+   "primary_category": "AI",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Are your controls prepared to stop AI-assisted financial fraud?",
+   "updated": "2026-12-17T08:42:57+00:00",
+   "url": "https://www.sage.com/en-us/blog/ai-assisted-financial-fraud/",
+   "wp_id": 1599
   },
   "sage.com/en-us/blog/audit-ready-agentic-ai-saas-finance": {
    "headline": "Finance teams need controls before giving AI agents greater authority",
@@ -3637,39 +3612,23 @@
    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
    "wp_id": 1589
   },
+  "techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "updated": "2026-12-17T08:54:37+00:00",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+  },
   "techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When a software provider stays private, how do tender offers and private valuations factor into your vendor planning? Share your view in the comments.",
-     "categories": [
-      "VC NEWS"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Sequoia is reportedly raising billions for a Stripe-focused fund that would let investors sell shares while the firm buys more.",
-     "headline": "Sequoia reportedly builds a dedicated investment vehicle for Stripe",
-     "image_theme": "funding_deals",
-     "paragraphs": [
-      "Sequoia is raising billions of dollars for a fund focused on its Stripe investment, according to reports. The structure would let the venture firm's limited partners sell shares while Sequoia buys additional shares in the payments company.",
-      "The fund is expected to value Stripe at $159 billion, matching the price used in the company's February employee tender offer. Thrive Capital, Coatue and Andreessen Horowitz were among the main buyers in that transaction, along with Stripe itself.",
-      "Stripe's next annual tender offer is expected to put its value at $200 billion and could be completed early next year. That would mark a substantial increase from the February valuation.",
-      "Stripe has remained private and has no reported plans for an IPO. Instead, its annual tenders have given employees a way to sell shares at valuations that have risen over time.",
-      "Sequoia backed Stripe in its 2011 Series A round, when the company was valued at about $20 million. The venture firm has also taken part in several later funding rounds.",
-      "Stripe has raised more than $9.5 billion through equity rounds, according to PitchBook estimates. Its growth has made it one of Sequoia's largest investment successes, but without a public offering the firm needs other ways to return money to its investors while retaining exposure to Stripe.",
-      "The proposed fund addresses that tension by creating a route for limited partners to sell and for Sequoia to add to its position. The reported development concerns investment ownership and liquidity, not a change to Stripe's payment services or a new product for ERP teams."
-     ]
-    },
-    "reused": []
-   },
+   "headline": "Sequoia reportedly builds a dedicated investment vehicle for Stripe",
    "primary_category": "VC NEWS",
    "published": "2026-12-15T18:44:04+00:00",
    "source": "TechCrunch Venture",
-   "status": "deferred",
+   "status": "drafted",
    "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-   "updated": "2026-12-15T22:12:16+00:00",
-   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+   "updated": "2026-12-17T08:53:14+00:00",
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "wp_id": 1609
   },
   "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android": {
    "source": "TechCrunch AI",
@@ -3687,6 +3646,54 @@
    "updated": "2026-12-15T22:08:06+00:00",
    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
    "wp_id": 1593
+  },
+  "techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "updated": "2026-12-17T08:59:37+00:00",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+  },
+  "techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which connected services would your team need an AI agent to support before you would use it for work? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Meta has launched Muse in India, adding local service integrations, UPI payments and paid usage tiers to its WhatsApp-based AI agent.",
+     "headline": "Meta launches Muse on WhatsApp in India with local app integrations",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Meta has launched its Muse AI agent in India, where WhatsApp has more than 500 million users. The service arrives on iOS first, with an Android release planned later. Its debut follows the removal of rival agents such as Instinct and Twin from WhatsApp under the platform’s rules for third-party AI chatbots.",
+      "Muse can assist with shopping, prepare daily or weekly summaries, organize schedules and email, and help users find ways to save money. It can connect to services including Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify. The breadth of those connections gives the agent a role beyond answering questions, though Meta has not named any ERP products among its integrations.",
+      "The India rollout adds connections to local services across several categories. Food and grocery options include Zomato, Swiggy, Blinkit, JioMart and BigBasket; travel and entertainment services include MakeMyTrip, Ixigo, Paytm Travel, BookMyShow and District. Muse also supports shopping through Tira and Aditya Birla, retailers using Woohoo by Pine Labs technology, services such as Urban Company and Uber Parcel, and health apps including cult.fit, Ultrahuman, Practo and Orange Health Labs.",
+      "Meta is supporting UPI for purchases made through the agent. Its paid plans cost ₹1,599 per month for Power and ₹8,999 for Maximum, with each tier offering higher usage. Those prices are broadly comparable with the U.S. rates of $20 and $100 a month. OpenAI’s Dots agent, by comparison, is part of ChatGPT Plus, priced at ₹1,999 monthly in India and $20 in the U.S.",
+      "Muse will replace the Meta AI icon when it appears in WhatsApp, but Meta says the existing assistant will remain available because the two products serve different needs. The company has not said that Muse depends on WhatsApp Business API. Vishal Shah, Meta’s VP of AI products, said Meta is testing other distribution channels, including Messenger and Instagram, and will make decisions based on feedback in each market.",
+      "Meta is also working through the cost and capacity demands of running the agent. Shah said Muse uses a dedicated virtual machine for each user, requiring the company to expand its infrastructure as availability grows. Meta is balancing that work with a business model that can support free access while creating value for users and businesses, according to Shah.",
+      "The arrival of Muse changes the options available to Indian users after Instinct wound down its WhatsApp service. Instinct has since moved to Signal and Telegram and released a standalone app; its RCS support for Android is limited to the U.S. The WhatsApp policy shift removed a route that had let Instinct and Twin reach users without asking them to install separate apps, and it prompted concern among some users in India, where WhatsApp is widely used.",
+      "Meta has expanded Muse to several regions since its September release, including the European Union, Brazil and Gulf countries. Estimates from Sensor Tower put global downloads at about 35 million and net in-app revenue at $3.1 million; North America accounted for 24 million downloads and $2.6 million. The firm also estimated that paid advertising generated 64% of downloads worldwide. For ERP and applications teams, the immediate point to monitor is whether Meta adds work systems to its integration list and how users respond to an agent that can act across connected services."
+     ]
+    },
+    "reused": [
+     "gmail drive github canva asana todoist calendly and",
+     "zomato swiggy blinkit jiomart and bigbasket travel and",
+     "urban company and uber parcel and health apps",
+     "cult fit ultrahuman practo and orange health labs",
+     "in india and 20 in the u s"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-16T03:42:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "updated": "2026-12-17T08:58:59+00:00",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
   },
   "techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how": {
    "draft": {
@@ -3774,6 +3781,13 @@
    "updated": "2026-12-15T22:06:01+00:00",
    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
   },
+  "techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "updated": "2026-12-17T08:51:38+00:00",
+   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+  },
   "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": {
    "draft": {
     "banned": [],
@@ -3815,6 +3829,267 @@
    "updated": "2026-12-15T21:57:46+00:00",
    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   },
+  "techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your team decide which AI features should be available in its software workflows? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Adobe’s new setting disables generative AI tools in Photoshop and Lightroom while leaving other AI-assisted features available.",
+     "headline": "Adobe adds settings to disable generative tools in Photoshop and Lightroom",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Adobe is adding controls that let users disable generative AI features in Photoshop and Lightroom. The change follows complaints from photographers and a request from The New York Times that freelance photographers avoid the latest Photoshop release with AI tools.",
+      "The setting is in the Generative AI section of app settings. To use it, customers need Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1; availability covers Photoshop on desktop and the web, plus Lightroom on desktop and the web.",
+      "Switching off the setting disables Generative Fill, Generative Remove and Generative Expand. Those tools will appear unavailable, while AI-assisted functions such as Subject Select and Masking, which Adobe says do not use generative AI, will remain accessible.",
+      "The distinction matters to users concerned about tracking changes to images. Adobe’s labels and metadata can indicate that a generative feature was used, but do not identify which parts of an image it changed.",
+      "Adobe plans to extend the setting to Illustrator and InDesign in January, followed by Premiere and After Effects in the spring. The company also plans to make feature names more consistent so users can identify tools that rely on generative AI.",
+      "Other planned changes include clearer indicators for disabled tools and an option to switch off selected generative features instead of applying a single control to all of them. Adobe says administrative controls for managing these features across organizations are also planned, but are not part of the current release.",
+      "Adobe reports that about one-third of Lightroom users use its generative AI features, and that Generative Fill ranks among Photoshop’s five most-used features. CEO Anil Chakravarthy has said AI’s effects vary across creative work, with the company seeing both potential benefits and areas where AI may put pressure on its business.",
+      "For organizations using Adobe’s creative apps, the immediate choice is whether to update to the required versions and apply the broad setting. Teams that need controls managed centrally will have to watch for Adobe’s planned administrator option."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-16T14:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "updated": "2026-12-17T08:52:34+00:00",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+  },
+  "techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your ERP team decide which security tests to automate and which to keep under human review? Share your experience in the comments.",
+     "categories": [
+      "VC NEWS",
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Cognition has acquired Zellic, adding its security expertise and V12 application-security agent to the company’s growing security operation.",
+     "headline": "Cognition adds Zellic to its expanding security operation",
+     "image_theme": "security",
+     "paragraphs": [
+      "Cognition, the company behind AI coding agent Devin, has bought security firm Zellic. The deal adds Zellic’s application-security work and an autonomous security agent to Cognition’s efforts to build products for defending against cyberattacks.",
+      "Zellic has provided security services to projects in the cryptocurrency sector, among them Zcash, the Solana Foundation and Polymarket. The transaction also covers V12, an autonomous application-security agent that had previously been spun out of Zellic.",
+      "Cognition did not disclose the financial terms. The announcement also did not set out how V12 will be incorporated into Cognition’s products, or describe any immediate changes for Zellic’s customers.",
+      "The purchase follows Cognition’s acquisition of Corridor Security less than two months earlier. Corridor focuses on securing code produced by AI agents, giving the two acquisitions a shared connection to security risks associated with software development.",
+      "Cognition hired Alex Stamos as chief security officer earlier this year. Co-founder Steve Hao said the company intends to bring together security specialists and builders to develop products aimed at attacks that use AI.",
+      "Cognition’s current security offering includes Devin Red Team, released earlier this month. The product uses groups of agents to test company infrastructure for weaknesses from different privilege levels; a separate Security Bot can assess the vulnerabilities found and work on fixes.",
+      "For ERP teams, the announcement does not identify ERP products or customers, and it gives no details on how the acquisitions will affect enterprise deployments. Practitioners can watch for further information about V12’s place in Cognition’s security products, the scope of those offerings and any customer-facing changes."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "VC NEWS",
+   "published": "2026-12-16T18:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "updated": "2026-12-17T08:57:00+00:00",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+  },
+  "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "What controls do you consider essential when AI agents can access business data? Share your view in the comments.",
+     "categories": [
+      "VC NEWS",
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Cyera raised $1 billion, valuing the agent security company at $20 billion, and plans to fund global sales efforts and international expansion.",
+     "headline": "Cyera financing lifts company valuation to $20 billion",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "Cybersecurity company Cyera has raised $1 billion, bringing its valuation to $20 billion. The company develops software intended to monitor and control actions taken by AI agents.",
+      "Cyberstarts led the financing round. Goldman Sachs, Accel, Sequoia, Blackstone and other investors also took part.",
+      "Cyera’s enterprise platform, Omni, monitors agent activity and can approve or block actions, according to the company. It is designed to assess whether an agent may act on particular data.",
+      "A newer product feature, Agent Guardian, gives companies visibility into agent activity and runtime controls. The announcement does not specify how customers use those controls or provide deployment figures.",
+      "For organizations assessing agent governance, the described functions cover two areas: observing what agents do and controlling their actions while they run. The company did not give details on integrations with ERP systems or other business applications.",
+      "Cyera said it will put the funding toward its global go-to-market effort and continued international expansion. The company is headquartered in New York and had a development center in Israel as of last summer.",
+      "Founded in 2021, Cyera was established by people who previously served in Israel’s Unit 8200. The financing announcement marks an increase from the $12 billion valuation the company last disclosed, in June."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "VC NEWS",
+   "published": "2026-12-16T19:13:34+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "updated": "2026-12-17T08:56:23+00:00",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+  },
+  "techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+   "updated": "2026-12-17T08:48:22+00:00",
+   "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+  },
+  "techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "updated": "2026-12-17T08:47:07+00:00",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  "techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "updated": "2026-12-17T08:55:00+00:00",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  },
+  "techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "updated": "2026-12-17T08:50:57+00:00",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+  },
+  "techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Where would AI-generated video fit into your organization’s marketing or content workflow, and what would you need to measure its value? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "low",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Higgsfield says corporate customers provide about 60% of revenue as it develops AI video tools for professional production and plans ad services.",
+     "headline": "Higgsfield shifts from consumer video app to business production platform",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Higgsfield has moved from a consumer mobile app toward a platform for professional video production, with corporate customers now accounting for about 60% of its revenue, the company says. Its 12-month net revenue retention among business customers is above 280%. The three-year-old startup was reportedly preparing to complete a funding-round extension at a valuation of about $15 billion, nearly three times its value four months earlier; Higgsfield declined to comment on the reported talks.",
+      "Co-founder and CTO Yerzat Dulat has been with the company since its launch. CEO Alex Mashrabov said in a LinkedIn post that Dulat helped grow the business from no revenue to a $333 million annualized run rate in a year. Mashrabov previously founded AI Factory, a face-filter technology company that Snap bought for $166 million in 2020.",
+      "Higgsfield spent its first year mainly on research and development, then saw its first mobile app attract more than one million users in roughly two months. That audience did not immediately translate into revenue or profits, Dulat said. The company’s direction changed after conversations with creative directors pointed to camera control as a central problem in making AI-generated video useful for professional work.",
+      "The startup brought creative professionals together with machine-learning engineers to develop tools for production tasks such as art direction, lighting, camera movement and continuity. It moved from a mobile-first product to a desktop platform, based on its view that professional creators preferred computers for their work. Higgsfield launched its platform and Higgsfield DoP, a tool focused on camera control, in March 2025; the company says music video creators began using it organically.",
+      "Higgsfield later introduced Soul, its image-generation model for fashion and editorial content, in June 2025. Its platform combines the company’s own technology with access to more than 35 third-party AI models, which customers can use together in a workflow. Higgsfield says users create more than eight million images and videos each day, while an internal group of over 200 creators evaluates products before release.",
+      "The company says it issues updates about six times a week and aims to make new models available within 24 hours of their release. Its offering includes models from companies that also compete with it, including Google’s Veo 3.1 and Kuaishou’s Kling 3.0. Other rivals named in the source include Runway and Luma AI, as well as large technology firms developing video models.",
+      "Business customers feature prominently in Higgsfield’s growth claims. The company cited one customer that increased its spending from $99 a month to a $12 million enterprise agreement in five months. It counts Nvidia, Goldman Sachs Alternatives, DST Global and Tribe Capital among its backers, though it did not discuss reports of a further financing round.",
+      "Higgsfield plans to add ad distribution and performance analysis to its video tools, with the stated aim of helping businesses increase sales as well as reduce production costs. Longer term, Dulat said the founders want to pursue real-time video generation and AI-native entertainment. ERP and business application teams following AI-assisted content workflows can watch whether those planned campaign functions become part of the company’s offering."
+     ]
+    },
+    "reused": [
+     "its 12 month net revenue retention among business",
+     "revenue to a 333 million annualized run rate",
+     "image generation model for fashion and editorial content",
+     "access to more than 35 third party ai",
+     "updates about six times a week and aims",
+     "nvidia goldman sachs alternatives dst global and tribe"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-17T04:53:24+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "updated": "2026-12-17T08:43:48+00:00",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+  },
+  "techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "updated": "2026-12-17T08:58:10+00:00",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+  },
+  "techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "updated": "2026-12-17T08:46:39+00:00",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  "techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+   "updated": "2026-12-17T08:49:26+00:00",
+   "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
+  },
+  "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "updated": "2026-12-17T08:48:54+00:00",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+  },
+  "techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "updated": "2026-12-17T08:55:51+00:00",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+  },
+  "techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "Orange Collective has a new playbook for AI-native venture capital",
+   "updated": "2026-12-17T08:44:27+00:00",
+   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+  },
+  "techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which corporate spending tasks would you consider automating with AI, and what results would you want to measure? Share your view in the comments.",
+     "categories": [
+      "VC NEWS"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Ramp is raising $3 billion at a $78 billion valuation to grow its financial platform and AI tools for business spending and operations.",
+     "headline": "Ramp secures $3 billion as valuation reaches $78 billion",
+     "image_theme": "funding_deals",
+     "paragraphs": [
+      "Ramp is raising $3 billion in new-share financing at a $78 billion valuation, with plans to put the capital toward its financial platform and AI products. The round marks the company’s third fundraising this year and follows a $60 billion valuation reported two months earlier.",
+      "Coatue Management led the latest financing, with Thrive Capital, Founders Fund and TPG also participating. Ramp says most of its large investors purchased additional shares to maintain their ownership stakes, while the company is preparing an employee share sale this month.",
+      "The company’s valuation was $44 billion in June, when it raised $750 million. Its previous financing, two months before the current round, brought in $1.85 billion at a $60 billion valuation.",
+      "Ramp expects annualized revenue to reach $2.5 billion by the end of 2026 and says it expects to be cash-flow positive. It reports more than $350 billion in annualized payment volume, a 170% increase year over year, across 100,000 businesses. Its customers include Visa, Uber, Shopify, Robinhood and Notion.",
+      "Founded as a corporate credit card provider in 2019, Ramp now offers businesses a platform to manage and automate corporate spending. The company says it plans to use the new funding to expand its AI tools, which it presents as part of a broader move from payment services into financial and operational tasks.",
+      "Those tools include Router, which selects an AI model for a task based on performance and cost; Glass, a shared workspace for building prototypes; and Inspect, a coding agent. Ramp says Inspect produced 74% of its internal pull requests last month.",
+      "Ramp claims its tools have helped the median customer save 7.5% and grow revenue by 16% in the first year. The company has also reported that business spending on AI is increasing while total spending on tokens has leveled off, partly because of lower prices. For ERP and finance teams, the round puts Ramp’s expansion of spending automation and related AI tools in focus; the company has not provided further detail on how it will allocate the funds."
+     ]
+    },
+    "reused": [
+     "1 85 billion at a 60 billion valuation",
+     "as a corporate credit card provider in 2019"
+    ]
+   },
+   "primary_category": "VC NEWS",
+   "published": "2026-12-16T15:54:58+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "updated": "2026-12-17T08:57:33+00:00",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+  },
+  "techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "updated": "2026-12-17T08:47:47+00:00",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -3823,5 +4098,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-16"
+ "last_completed_live_date": "2026-12-17"
 }
