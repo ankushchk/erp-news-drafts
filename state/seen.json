@@ -530,6 +530,44 @@
    "updated": "2026-12-15T22:15:28+00:00",
    "url": "https://erp.today/an-erp-program-should-make-the-next-transformation-easier/"
   },
+  "erp.today/aws-says-sap-grow-is-now-available-in-its-tokyo-region": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you decide whether a regional cloud hosting location should shape an ERP rollout? Share your view in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP GROW is available from AWS’s Tokyo Region, with integrations and two-tier ERP options for businesses across 12 Asia Pacific markets.",
+     "headline": "SAP GROW Runs on AWS in Tokyo, Serving 12 Asia Pacific Markets",
+     "image_theme": "cloud_platform",
+     "paragraphs": [
+      "SAP GROW became generally available in AWS’s Tokyo Region on November 30, 2026, giving companies in 12 Asia Pacific markets another location for running SAP’s public cloud ERP. AWS says the Japanese hosting option can support regional businesses seeking a standardized cloud system, including firms with existing AWS infrastructure.",
+      "SAP GROW combines SAP Cloud ERP with guided implementation. Its finance, procurement, supply chain and sales functions operate in one system, rather than requiring companies to assemble those processes from separate applications. AWS says hosting the service in Tokyo can improve latency and resilience for routine ERP work, while multiple Availability Zones in the Region are intended to support reliability.",
+      "AWS outlined a Japanese manufacturer with subsidiaries in Southeast Asia as an example of a potential user, not as a named customer. The company in the scenario currently relies on on-premises ERP and spreadsheets and wants a common cloud system. Finance employees in Tokyo and sales teams in Singapore or Bangkok could work in the same SAP GROW environment, using its preconfigured processes rather than reproducing the existing setup.",
+      "In that example, the manufacturer already runs its data platforms and manufacturing systems on AWS, so the ERP would join workloads in the same cloud environment. AWS also says companies in the covered markets can start with SAP GROW in Tokyo without moving an older ERP first. That option is aimed at fast-growing businesses adopting a cloud system as a new starting point.",
+      "Companies can use SAP BTP and SAP Business Data Cloud in Tokyo alongside SAP GROW. AWS says this allows extensions, integrations and analytics to run in the same Region as the ERP. SAP Business AI Platform links these capabilities, and AWS says customers can also connect the ERP with services in their own AWS accounts through SAP APIs and that platform.",
+      "AWS gave examples of those connections for the manufacturer scenario. Amazon Simple Email Service could handle invoice and payment reminder messages, while Amazon Simple Notification Service could send approval requests and alerts about low stock. Equipment information from plants could feed predictive maintenance dashboards using AWS IoT Core and AWS IoT SiteWise.",
+      "The AWS for SAP MCP Server has also been expanded to connect AI agents, including Amazon Quick, with SAP business data. AWS says identity propagation means SAP can apply the permissions assigned to each user. The Tokyo launch also supports a two-tier ERP setup: a group could run RISE with SAP at headquarters and SAP GROW for subsidiaries, with SAP Business AI Platform connecting the tiers for intercompany activity, financial consolidation and master data governance.",
+      "Before a rollout, AWS advises companies to identify which entities and data sets have residency requirements, compare them with internal policies and local rules, and review SAP’s data processing terms. It also recommends mapping the banking, logistics, e-commerce and manufacturing applications that need to exchange information with ERP. Companies should settle service levels, support arrangements and responsibilities among themselves, their implementation partner and SAP."
+     ]
+    },
+    "reused": [
+     "manufacturing systems on aws so the erp would",
+     "aws iot core and aws iot sitewise the"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-17T17:54:46+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "AWS Says SAP GROW Is Now Available in Its Tokyo Region",
+   "updated": "2026-12-18T09:38:21+00:00",
+   "url": "https://erp.today/aws-says-sap-grow-is-now-available-in-its-tokyo-region/"
+  },
   "erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois": {
    "headline": "Illinois EPIC Launch Follows State-Specific Changes to SAP Child Support System",
    "primary_category": "SAP",
@@ -539,6 +577,16 @@
    "updated": "2026-12-08T04:02:44+00:00",
    "url": "https://erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois/",
    "wp_id": 1450
+  },
+  "erp.today/cj-freshway-moves-sap-erp-support-to-rimini-street": {
+   "headline": "Rimini Street to Maintain CJ Freshway’s SAP ERP",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "CJ Freshway Moves SAP ERP Support to Rimini Street",
+   "updated": "2026-12-18T09:32:45+00:00",
+   "url": "https://erp.today/cj-freshway-moves-sap-erp-support-to-rimini-street/",
+   "wp_id": 1613
   },
   "erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january": {
    "headline": "Microsoft to Tie Dynamics 365 Agent Credits to Task Workload",
@@ -570,6 +618,16 @@
    "updated": "2026-12-09T06:09:02+00:00",
    "url": "https://erp.today/epicor-brands-explained-work-around-core-erp/",
    "wp_id": 1474
+  },
+  "erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027": {
+   "headline": "EU cloud exit rules remove transfer fees from January 2027",
+   "primary_category": "MICROSOFT",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "EU Data Act Bans Cloud Switching Charges Starting January 12, 2027",
+   "updated": "2026-12-18T09:43:46+00:00",
+   "url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+   "wp_id": 1623
   },
   "erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds": {
    "source": "ERP Today",
@@ -631,6 +689,44 @@
    "updated": "2026-12-09T06:06:24+00:00",
    "url": "https://erp.today/infor-details-governed-case-management-for-high-risk-council-matters/",
    "wp_id": 1471
+  },
+  "erp.today/integrations-new-role-in-the-ai-era": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your ERP team control AI agents' access to business data across existing integrations? Share your experience in the comments.",
+     "categories": [
+      "SAP",
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP says AI deployment depends on integration architecture that can provide trusted business data while applying consistent access controls and monitoring.",
+     "headline": "SAP Links Enterprise AI Readiness to Integration Governance",
+     "image_theme": "ai",
+     "paragraphs": [
+      "SAP customers looking to expand AI beyond trials need to examine the integration systems that connect AI tools with business data, according to a discussion with Arti Gopalan of SAP. Gopalan, senior director of product management for SAP Integration Suite, described integration as a foundation for giving AI systems appropriate data access and controls. The issue is especially pressing for companies with older, complex SAP environments and many years of accumulated connections between systems.",
+      "Integration platforms have traditionally moved information between applications and supported automated processes. AI agents add new demands: they need business context, access to operational systems and information that reflects current conditions. Without access to useful data, an agent may have limited value; unrestricted access can expose an organization to security and operational risks. Integration architecture must therefore support both access and control.",
+      "Many SAP customers also face integration debt. Existing flows can encode important business processes, so replacing older technology requires more than switching platforms. Companies need to preserve those processes while updating the architecture around them. Running several integration platforms can add maintenance work, duplicate effort and make it harder to see how applications, agents and models interact.",
+      "SAP Integration Suite includes SAP Enterprise AI Gateway, which applies identity checks, policies and runtime controls across AI interactions. The suite also supports the Model Context Protocol (MCP), allowing organizations to make SAP APIs and business context available to their own AI agents within defined security boundaries. These capabilities give companies a way to connect agents to SAP services through governed access rather than leaving each connection to be managed separately.",
+      "A unified integration strategy can bring application connections, API management, event-driven architectures, business-to-business communications and AI interactions into a common framework. SAP Integration Suite is one example of a platform expanding beyond traditional application-to-application connections to cover these needs. Consolidation can reduce duplicated skills and maintenance work, while giving teams more consistent visibility and operational controls.",
+      "For architects, a shared approach can also make it easier to apply security policies, access restrictions, usage limits, monitoring and observability across integration work. Those controls matter as organizations determine which agents may use which data and how to trace their activity. API management and controlled service access can help teams oversee usage, while event-driven systems and real-time access can provide information that reflects current business conditions.",
+      "ERP teams assessing AI projects should review whether their integration architecture can provide timely access to trusted data, apply consistent policies and show how services are being used. They should also consider whether existing platforms support an enterprise-wide approach or whether different tools have accumulated for separate requirements. The source discussion identifies governance, monitoring and controls as operational needs as AI use grows, not merely technical or compliance concerns.",
+      "Companies cannot know exactly how AI agents, autonomous processes or regulatory requirements will develop, but they can assess how readily their integration architecture can adapt. Modernization work may need to address technical debt, simplify platforms and establish common governance while preserving current business processes. For ERP practitioners, the practical question is whether today's integration choices can support new AI use without adding another disconnected layer of systems and controls."
+     ]
+    },
+    "reused": [
+     "gopalan senior director of product management for sap"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-17T18:29:31+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Integration’s New Role in the AI Era",
+   "updated": "2026-12-18T09:41:02+00:00",
+   "url": "https://erp.today/integrations-new-role-in-the-ai-era/"
   },
   "erp.today/morning-brew-inc-runs-two-day-close-on-sage-intacct": {
    "draft": {
@@ -1043,6 +1139,47 @@
    "updated": "2026-12-09T06:09:52+00:00",
    "url": "https://erpnews.com/erp-mes-integration-work-order-changes/"
   },
+  "erpnews.com/erp-news-magazine-december-2026-issue-66": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which ERP decisions would you allow an AI agent to make without approval, and which would still need a person to sign off? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "The December edition examines ERP autonomy, AI oversight, customer deployments, migration risks and enterprise software updates.",
+     "headline": "December edition weighs ERP automation against human oversight",
+     "image_theme": "ai",
+     "paragraphs": [
+      "The December 2026 edition brings together 39 executives and technology specialists to consider how much decision-making businesses will hand to enterprise software in 2027. Its central concern is how organizations can set limits on automated actions, from adjusting inventory to handling finance tasks, and decide when a person must review the result. The issue also covers customer implementations, migration risks, research and product announcements.",
+      "An interview with Jeff Davison, Chief Customer Officer at Unanet, looks at why companies replace ERP and CRM systems. Unanet says almost half of its new customers in 2026 came from competing platforms. Davison points to disconnected work, duplicate data entry and doubts about a provider’s ability to support growth as factors in purchasing decisions, and discusses migration, historical data and questions buyers should raise before selecting a vendor.",
+      "The predictions feature explores autonomous ERP in supply chains, manufacturing, retail and project work. Shabbir Dahod of TraceLink expects specialized agents to weigh routes, inventory and customer exposure when disruptions hit. Mark Skelton of Node4 anticipates systems responding to supplier delays by moving inventory, with planners reviewing decisions outside their authority. Other contributors warn that unreliable records and integration problems can impede warehouse automation, while retailers may connect forecasting with purchasing and production scheduling.",
+      "Finance contributors focus on the boundaries of delegation and the quality of underlying information. Jon Fasoli of Sage Intacct says finance leaders can assess adoption by considering which responsibilities they will assign to AI while remaining answerable for reported figures. Research by AvidXchange and Hanover Research found that 78% of 450 surveyed U.S. finance and accounting leaders used AI, but 6% said it was deeply integrated into finance work and decisions. Other predictions cover invoice checks, payment details, revenue accounting and collections.",
+      "The issue also considers AI agents acting for customers and the controls companies may need when those agents interact with business systems. Contributors expect agents to affect product discovery, purchasing, refunds and customer service, while warning that incomplete catalog details or unresolved customer problems can undermine automated interactions. On investment, predictions include demands for measurable results, increased attention to AI operating costs and closer scrutiny of agent identities, permissions and decision records.",
+      "Four customer stories show software in use across different operations. IKEA and Made4net support online order preparation and shelf replenishment for employees at 25 stores in ten countries. French manufacturer DJC uses Infor CloudSuite Industrial to trace costs to machining work and materials. Selected Pirelli suppliers use SAP Business Network to check inventory, orders and shipments, while Vesacons estimates that changes to Azercell’s HR processes save 340 administrative hours each month.",
+      "Research coverage reports Gartner’s forecast that AI assistants in cloud ERP could handle 80% of routine finance transaction work by 2030. Nucleo-commissioned research found that surveyed UK and Ireland teams spent an average of 14.8 hours per week compiling reports by hand. A Boston Consulting Group study of 26 banks found that 8% had comprehensive controls for AI agents. The edition also examines migration costs: CEEC Brazil moved seven legal entities to SAP Cloud ERP in 12 weeks, while Galexis’s S/4HANA deployment was on time but customer ordering took longer to recover than expected.",
+      "Product coverage includes a preview of Copilot Chat in Dynamics 365 Finance and Supply Chain Management, configurable credit reviews from Esker and order simulations in IFS Cloud. The issue also reports that Workday acquired C1.ai, Abacus restored EDI services after a ransomware attack, and SYSPRO agreed to acquire Canadian ERP partner Phoenix Systems. These updates sit alongside the issue’s wider focus on how software changes affect operating processes and oversight.",
+      "For ERP teams, the forecasts make data quality, integration, approval rights and the ability to reverse automated decisions practical areas to examine. Contributors also raise questions about how finance teams verify AI-generated figures and how companies measure the business results of delegated work. The collection presents these as concerns and expectations for 2027, rather than as settled outcomes."
+     ]
+    },
+    "reused": [
+     "boston consulting group study of 26 banks found",
+     "ceec brazil moved seven legal entities to sap",
+     "in dynamics 365 finance and supply chain management",
+     "configurable credit reviews from esker and order simulations"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-17T20:10:36+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "ERP News Magazine December 2026 – Issue #66",
+   "updated": "2026-12-18T09:44:38+00:00",
+   "url": "https://erpnews.com/erp-news-magazine-december-2026-issue-66/"
+  },
   "erpnews.com/esker-synergy-agent-studio-finance": {
    "draft": {
     "banned": [
@@ -1169,49 +1306,12 @@
    "url": "https://erpnews.com/klipboard-erp-one-ai-agents/"
   },
   "erpnews.com/manual-reporting-enterprise-software-ai-data-readiness": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How much time does your team spend preparing operational reports, and what would you need to see before changing that process? Share your experience in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "A Nucleo survey found UK and Irish organizations report 14.8 weekly hours of manual reporting alongside limited data confidence and AI readiness.",
-     "headline": "UK and Irish Firms Report Heavy Manual Reporting Despite Software Spend",
-     "image_theme": "general",
-     "paragraphs": [
-      "Organizations in the UK and Ireland spend an average of £198,000 a year on operational and data platforms, but staff still devote 14.8 hours per week to preparing reports by hand, according to the Nucleo Data Index 2026. The survey, commissioned by Dublin-based data and systems consultancy Nucleo, gathered responses from 250 senior IT and operations leaders. Its findings point to continuing gaps in reporting speed, data confidence and the results organizations say they get from technology spending.",
-      "Manual reporting was common across the sample: 249 respondents said their teams spend at least five hours a week on it. More than one in three reported a weekly workload of 16 to 30 hours. At the survey's average rate, the work would add up to nearly 770 hours over a year, although the research did not determine how much could be automated or what share comes from ERP systems.",
-      "Respondents estimated that their operational and data software achieves 52% of its intended aims. Only 12.8% said they can see key operational measures in real time, while 10% expressed full confidence in their data's accuracy. The study considered operational and data platforms as a broad group, rather than measuring individual ERP products or vendors.",
-      "For ERP decision-makers, these figures offer measures to compare with their own reporting processes and system objectives. Time spent collecting, reconciling and checking information before managers can use it represents a continuing workload after a system is in place. The survey does not show that ERP software caused the reported delays, but it does not separate ERP-related reporting from other platform work.",
-      "The reported outcomes from wider technology programs were also limited: 4.8% of respondents said recent transformation programs had fully succeeded. Nucleo founder and CEO Bobby Brown attributed weak results to insufficient focus on the underlying data and the employees expected to work with new systems. The survey records executives' assessments and does not independently evaluate individual projects.",
-      "AI adoption is already under way among many of the organizations surveyed. Some 52.8% said they had AI in production, and a further 35.2% said they were running pilots; 88% were pursuing AI initiatives overall. Yet only 6.4% judged their data fully prepared for AI in quality, accessibility and governance, while 26.8% called it mostly ready.",
-      "Another 43.2% described their data as moderately prepared, and 23.6% rated it minimally prepared. Security concerns, regulatory uncertainty and data-governance weaknesses ranked ahead of doubts about financial returns as obstacles to AI adoption. Just 6.4% named an unclear return on investment as their main barrier.",
-      "The results differed between the two countries. In Ireland, 62.5% of respondents said their organization had AI in production or had expanded its use, compared with 41.2% in the UK. Irish respondents were also more likely to say few or none of their transformation programs had met their objectives: 22.8%, compared with 8.8% in the UK. The survey did not establish a connection between AI uptake and those project outcomes.",
-      "Opinion Matters conducted the research in October 2026 for Nucleo. It included 132 C-suite executives and 118 directors, with 114 participants in the UK and 136 in Ireland. Their organizations had annual revenue above £12.5 million or €15 million, and came from utilities, energy and water, professional services, membership organizations, financial services and fintech, and real estate and facilities management. ERP teams reviewing the results can compare their own reporting hours, data confidence and project outcomes with the measures reported here, while recognizing that the survey does not isolate ERP performance."
-     ]
-    },
-    "reused": [
-     "in the uk and ireland spend an average",
-     "of 198 000 a year on operational and",
-     "commissioned by dublin based data and systems consultancy",
-     "said their teams spend at least five hours",
-     "in ireland 62 5 of respondents said their",
-     "its use compared with 41 2 in the",
-     "few or none of their transformation programs had",
-     "utilities energy and water professional services membership organizations",
-     "financial services and fintech and real estate and"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-14T15:45:20+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Teams Still Spend Nearly 15 Hours a Week on Manual Reporting, Survey Finds",
-   "updated": "2026-12-15T22:16:19+00:00",
+   "updated": "2026-12-18T09:46:09+00:00",
    "url": "https://erpnews.com/manual-reporting-enterprise-software-ai-data-readiness/"
   },
   "erpnews.com/microsoft-copilot-chat-dynamics-365-erp": {
@@ -1769,6 +1869,16 @@
    "updated": "2026-12-15T22:18:22+00:00",
    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/"
   },
+  "microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent": {
+   "headline": "Business Central makes AI-assisted expense management generally available",
+   "primary_category": "Dynamics 365 Business Central",
+   "source": "Dynamics 365 Blog",
+   "status": "drafted",
+   "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
+   "updated": "2026-12-18T09:34:03+00:00",
+   "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/",
+   "wp_id": 1615
+  },
   "news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda": {
    "source": "SAP News",
    "status": "too_old",
@@ -2042,6 +2152,13 @@
    "updated": "2026-12-08T04:03:54+00:00",
    "url": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/"
   },
+  "news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
+   "updated": "2026-12-18T09:32:45+00:00",
+   "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+  },
   "news.sap.com/2026/12/sap-holiday-shopping-season-2026": {
    "source": "SAP News",
    "status": "too_old",
@@ -2090,6 +2207,13 @@
    "title": "QAD | Redzone Brings Champions of Manufacturing to Munich, Accelerates DACH Growth",
    "updated": "2026-12-08T04:09:59+00:00",
    "url": "https://www.qad.com/press-release/qad-redzone-brings-champions-of-manufacturing-to-munich-accelerates-dach-growth"
+  },
+  "qad.com/press-release/qad-redzone-ceo-sanjay-brahmawar-named-finalist-for-the-2026-codie-icon-award": {
+   "source": "QAD News",
+   "status": "no_date",
+   "title": "QAD | Redzone CEO Sanjay Brahmawar Named Finalist for the 2026 CODiE Icon Award",
+   "updated": "2026-12-18T09:35:36+00:00",
+   "url": "https://www.qad.com/press-release/qad-redzone-ceo-sanjay-brahmawar-named-finalist-for-the-2026-codie-icon-award"
   },
   "qad.com/press-release/qad-redzone-closes-the-gap-between-the-shop-floor-and-the-top-floor": {
    "source": "QAD News",
@@ -2226,6 +2350,43 @@
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://www.sage.com/en-us/blog/dental-practice-kpis-multi-location-scorecard/"
   },
+  "sage.com/en-us/blog/dental-practice-overhead-by-location-staffing-decisions": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which location-level measures have been most useful when your team assesses a request for additional clinical staff? Share your experience in the comments.",
+     "categories": [
+      "Sage Intacct"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Dental groups can assess hiring requests with location-specific staffing, facility and service costs alongside production, collections and capacity.",
+     "headline": "Dental groups need site-level costs to assess staffing requests",
+     "image_theme": "finance",
+     "paragraphs": [
+      "Dental groups weighing a request for another hygienist or assistant need to compare the role’s full cost with the location’s production, collections and capacity. A finance guide for multi-site practices recommends tracking five cost areas separately at each office: staffing by role, supplies, laboratory work, facility expenses and an allocated portion of support-office services. It also points to Sage Intacct as one platform used by a dental group to shorten its monthly close.",
+      "Role-level staffing detail helps managers distinguish the cost of adding clinical capacity from the cost of another front-desk employee. The guide advises recording hygienists, assistants, reception staff and the office coordinator as separate lines, while making clear whether dentist compensation is included or reported elsewhere. A combined payroll figure can conceal changes in clinical pay and make it harder to assess the cost of a specific hire.",
+      "Supplies and laboratory charges should remain assigned to the office that incurs them, since purchasing patterns and restorative workloads can differ among locations. Rent, utilities and equipment maintenance are also attributable to individual sites. Separately showing these expenses gives managers a more complete view than comparing offices using group-wide averages.",
+      "Shared functions such as finance, human resources, marketing and procurement require a consistent allocation method. The guide lists patient visits, provider numbers, collections and employee headcount as possible bases, with the choice tied to how each service is used. Finance teams should document the selected driver, apply it consistently each period and explain changes through updated activity or a recorded adjustment.",
+      "For a hiring review, the financial pack should include the location’s latest complete-period production and collections, along with the proposed employee’s pay, employer payroll taxes and benefits. Production and collections can be compared over consistent periods, while allowing for contractual write-offs and the delay between treatment and payment. Location-specific pay rates matter because a group average may not reflect the expense at a higher-wage office.",
+      "Capacity measures help show whether a site could make productive use of another clinician. Production per operatory and hygiene day can be viewed with chair availability, scheduled hygiene days and open appointments to identify whether rooms or clinical hours are limiting activity. The guide also recommends considering payer mix, staffing cost as a share of local collections, and the office’s existing allocation of shared costs.",
+      "The shared-services allocation does not necessarily increase in proportion to each new hire, so including the current charge can clarify the additional direct cost. Payroll and provider compensation data also require controlled access and audit records, according to the guide, with practices advised to consult their own privacy and security advisers. Finance teams assessing software should check whether it can report the five cost areas by location, maintain the allocation logic and show changes to it.",
+      "Timeliness affects whether managers have current figures when a staffing decision comes up. A close that takes two weeks or more, or depends on manual spreadsheet consolidation and practice-management exports, may leave decision-makers using an earlier period, particularly if clinical pay rates have changed. Perfect Dental Management, which runs 17 U.S. offices, reduced its monthly close from 15 days to five after implementing Sage Intacct."
+     ]
+    },
+    "reused": [
+     "its monthly close from 15 days to five"
+    ]
+   },
+   "primary_category": "Sage Intacct",
+   "published": "2026-12-17T13:25:48+00:00",
+   "source": "Sage News",
+   "status": "deferred",
+   "title": "Dental practice overhead by location for staffing decisions",
+   "updated": "2026-12-18T09:41:44+00:00",
+   "url": "https://www.sage.com/en-us/blog/dental-practice-overhead-by-location-staffing-decisions/"
+  },
   "sage.com/en-us/blog/ehr-general-ledger-reconciliation-behavioral-health": {
    "headline": "Behavioral health providers need clear rules for monthly revenue close",
    "primary_category": "Sage Intacct",
@@ -2313,6 +2474,16 @@
    "updated": "2026-12-08T04:10:04+00:00",
    "url": "https://www.sage.com/en-us/blog/revenue-leakage-professional-services/"
   },
+  "sage.com/en-us/blog/saas-asc-606-revenue-recognition": {
+   "headline": "AI usage fees add accounting work for SaaS finance teams",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Is your SaaS business ready for ASC 606 revenue recognition and AI token-based pricing?",
+   "updated": "2026-12-18T09:35:33+00:00",
+   "url": "https://www.sage.com/en-us/blog/saas-asc-606-revenue-recognition/",
+   "wp_id": 1617
+  },
   "sage.com/en-us/blog/sage-intacct-2026-release-4": {
    "source": "Sage News",
    "status": "too_old",
@@ -2385,6 +2556,16 @@
    "title": "Syspro and Nuvei partner to embed integrated payments into ERP for manufacturing and distribution",
    "updated": "2026-12-08T04:10:15+00:00",
    "url": "https://www.syspro.com/press_release/syspro-and-nuvei-partner-to-embed-integrated-payments-into-erp-for-manufacturing-and-distribution/"
+  },
+  "syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai": {
+   "headline": "Syspro assigns Ron Pascuzzi responsibility for ERP and industrial AI services",
+   "primary_category": "SYSPRO",
+   "source": "SYSPRO News",
+   "status": "drafted",
+   "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI",
+   "updated": "2026-12-18T09:36:56+00:00",
+   "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+   "wp_id": 1619
   },
   "syspro.com/press_release/syspro-launches-new-marketplace-to-help-manufacturers-and-distributors-extend-the-value-of-erp": {
    "source": "SYSPRO News",
@@ -4090,6 +4271,206 @@
    "updated": "2026-12-17T08:47:47+00:00",
    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
   },
+  "techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Where could voice-based drafting or task requests fit into your team's work with documents and spreadsheets? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Anthropic has added voice task requests, app dictation and multilingual features to Claude, with availability varying by plan.",
+     "headline": "Anthropic adds task requests, dictation and translation to Claude voice tools",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Anthropic has expanded Claude’s voice features so users can request work such as preparing a presentation, drafting a document or changing a spreadsheet. Users can continue speaking while Claude handles a task.",
+      "The update extends voice mode beyond conversation. Anthropic also added dictation in the Claude app, letting users speak text instead of typing it.",
+      "A separate feature, Quick Write, turns a spoken instruction into a draft message that users can revise. For example, someone replying to an email can dictate the key points and have Claude prepare a response in an appropriate tone.",
+      "Users can then ask Claude to adjust the generated text, including changing its style or shortening it. The announcement describes these functions for documents, spreadsheets and messages, but does not specify connections to ERP systems or ERP transaction workflows.",
+      "Anthropic said Claude does not take screenshots for the dictation feature. If it needs to read text on screen, it asks the user for permission, unless the user has already enabled ongoing access for that app or website.",
+      "The company said it does not retain audio from the feature and does not use the data to train its models. Dictation is available on Free, Pro, Max and Ultra plans; task requests through Claude require Pro, Max, Ultra or Team.",
+      "Claude now supports dictation in 60 languages and voice conversations in 50. Anthropic also introduced Live Translate, a beta feature for Android and iOS that lets Pro, Max and Ultra users hold a phone and speak back and forth with another person."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-17T18:00:08+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "updated": "2026-12-18T09:50:52+00:00",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+  },
+  "techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "updated": "2026-12-18T09:40:26+00:00",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+  },
+  "techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "updated": "2026-12-18T09:46:23+00:00",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+  },
+  "techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite": {
+   "headline": "India’s deep tech funding rises as first-time investment falls",
+   "primary_category": "VC NEWS",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "updated": "2026-12-18T09:46:09+00:00",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "wp_id": 1625
+  },
+  "techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "updated": "2026-12-18T09:49:55+00:00",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+  },
+  "techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "updated": "2026-12-18T09:48:19+00:00",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+  },
+  "techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "updated": "2026-12-18T09:47:36+00:00",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+  },
+  "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "updated": "2026-12-18T09:53:02+00:00",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+  },
+  "techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When a provider pauses work for a security review, what information do you need before restarting an affected business project? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Mercor says some customers paused projects during a security review, while the startup investigates an incident it says was contained within 24 hours.",
+     "headline": "Mercor says security review led some clients to pause AI projects",
+     "image_theme": "security",
+     "paragraphs": [
+      "Mercor CEO Brendan Foody says some customers temporarily stopped a limited number of projects with the AI data-labeling startup while they reviewed security following an incident. He expects most of the paused work to restart as early as the week of Dec. 17, but did not identify the customers or projects.",
+      "Foody said the unauthorized activity was contained within 24 hours and Mercor contacted all its customers after discovering it. He did not describe the incident in detail, and Mercor has not said whether any information was accessed or compromised.",
+      "Published reports have named Google and Anthropic among companies that paused work with Mercor. Reports also linked Google’s decision to a cyberattack in late November and said OpenAI may have been affected. An Anthropic spokesperson said the company had no evidence that its AI models or customer data were compromised.",
+      "Mercor has not confirmed which customers paused projects, whether any have resumed work, or whether any relationship has ended. That leaves the scale of the disruption unclear, beyond Foody’s account that only a small portion of projects was temporarily halted.",
+      "The incident puts security reviews and project continuity in focus for organizations using external providers in AI work. For ERP and business software teams considering or managing similar services, the practical questions are whether a provider has notified customers, what systems or data may have been involved, and what conditions must be met before work resumes. Mercor has not provided those details publicly.",
+      "Foody also rejected allegations that Mercor had helped Chinese AI labs produce data from U.S. models. The anonymous account behind the allegations later apologized, said it had falsely claimed to work at Mercor, and acknowledged it had no evidence for the claims.",
+      "Despite that retraction, Mercor will proceed with its earlier decision to end sales to China this month, Foody said. He previously put those sales at less than 1% of company revenue. Mercor has not said whether customer concerns or government officials influenced the decision.",
+      "Foody said the company is adding staff in security operations, detection and response, and is working with cybersecurity firms Palo Alto Networks and Mandiant. Mercor also intends to develop security standards and certifications for the industry, while Foody said he wants to maintain dialogue with Congress and the Trump administration."
+     ]
+    },
+    "reused": [
+     "the company had no evidence that its ai",
+     "decision to end sales to china this month"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-17T20:58:38+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "updated": "2026-12-18T09:47:03+00:00",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+  },
+  "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "updated": "2026-12-18T09:50:37+00:00",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+  },
+  "techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models": {
+   "headline": "Mistral adds two open-weight models aimed at enterprise workloads",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "updated": "2026-12-18T09:39:33+00:00",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "wp_id": 1621
+  },
+  "techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "updated": "2026-12-18T09:51:40+00:00",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+  },
+  "techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which actions from meeting notes would your ERP team trust an agent to carry out without manual review? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Pocket reports more than 600,000 device sales and plans to show an AI agent for workplace tasks at CES next month.",
+     "headline": "Pocket reports 600,000 device sales ahead of planned work agent launch",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Pocket says it has sold more than 600,000 of its AI note-taking devices and plans to introduce an agent for workplace tasks at CES next month. The Y Combinator-backed startup says more than 1,000 teams now use its software, and it plans an enterprise-focused product next year.",
+      "Pocket sells a credit-card-sized device that attaches magnetically to the back of a phone. The company says the product is available in more than 25 countries and is designed to capture information from conversations held away from a computer.",
+      "The company is focusing on workflow automation rather than adding different device shapes. That approach contrasts with competitors including Plaud, which sells products in several formats, while Nothing and Amazon have also entered the market for AI-enabled meeting and conversation tools.",
+      "Pocket launched a plan for teams a few months ago, but individual customers still account for a large part of its revenue. The company reports annualized run-rate revenue of $200 million, with software contributing between 30% and 40%.",
+      "Pocket’s planned agent is intended to propose actions based on notes and carry out some tasks. Examples the company has given include drafting email, sorting Slack messages, moving reports between channels and managing schedules.",
+      "The product reflects Pocket’s effort to keep notes and the work that follows them within its own platform. CEO Akshay Narisetti has argued that note-taking products need to build an intelligence layer that brings users back to their services, rather than serving only as a source of context for general-purpose chatbots such as ChatGPT or Claude.",
+      "For business application teams, the announcement points to a possible route from recorded conversations to routine workplace actions. Pocket has not specified whether the upcoming agent or its enterprise product will connect to ERP systems, or what administrative controls will be available.",
+      "Those details will matter to organizations considering whether meeting notes can feed directly into business processes. ERP teams should watch for Pocket’s product information at CES and for the enterprise offering planned for next year, particularly for disclosures about integrations and how users manage automated actions."
+     ]
+    },
+    "reused": [
+     "pocket says it has sold more than 600",
+     "need to build an intelligence layer that brings"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-17T17:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+   "updated": "2026-12-18T09:52:24+00:00",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+  },
+  "techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "updated": "2026-12-18T09:49:12+00:00",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+  },
+  "techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "updated": "2026-12-18T09:37:44+00:00",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -4098,5 +4479,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-17"
+ "last_completed_live_date": "2026-12-18"
 }
