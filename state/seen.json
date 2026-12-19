@@ -342,6 +342,13 @@
    "updated": "2026-12-17T08:48:24+00:00",
    "url": "https://www.computerweekly.com/news/366655637/Celosphere-2026-Carsten-Thoma-exhorts-customers-to-refuse-surrender-to-AI-black-boxes"
   },
+  "computerweekly.com/news/366655725/ais-bottleneck-moves-to-the-meeting-room": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "AI’s bottleneck moves to the meeting room",
+   "updated": "2026-12-19T09:16:16+00:00",
+   "url": "https://www.computerweekly.com/news/366655725/AIs-bottleneck-moves-to-the-meeting-room"
+  },
   "computerweekly.com/opinion/efficient-chips-cannot-save-inefficient-software": {
    "source": "Computer Weekly",
    "status": "too_old",
@@ -529,6 +536,16 @@
    "title": "An ERP Program Should Make the Next Transformation Easier",
    "updated": "2026-12-15T22:15:28+00:00",
    "url": "https://erp.today/an-erp-program-should-make-the-next-transformation-easier/"
+  },
+  "erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short": {
+   "headline": "Audit Flags Cost, Oversight and Delivery Gaps in NDIA Salesforce Program",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Audit Finds Australian Agency’s Move From SAP CRM to Salesforce Fell Short",
+   "updated": "2026-12-19T09:10:38+00:00",
+   "url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+   "wp_id": 1627
   },
   "erp.today/aws-says-sap-grow-is-now-available-in-its-tokyo-region": {
    "draft": {
@@ -728,6 +745,42 @@
    "updated": "2026-12-18T09:41:02+00:00",
    "url": "https://erp.today/integrations-new-role-in-the-ai-era/"
   },
+  "erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When evaluating finance agents, which matters most in your experience: links to source data, limits on automated actions or access to shared ERP information? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Lensing has added chat, natural-language dashboards and seven finance agents, with source-record links and customer-configured controls.",
+     "headline": "Lensing Adds Seven Finance Agents and Conversational ERP Tools",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Lensing announced chat, seven finance agents and natural-language dashboards for its finance ERP on Dec. 9. The tools are designed to help users ask questions about business data and handle tasks including vendor bills, bank reconciliation and month-end close work. Lensing says customers can set operating limits for the agents.",
+      "The agents cover distinct finance processes. AP Bills Autopilot processes vendor bills and routes exceptions for review; Bank Matching proposes links between bank activity and ledger transactions; and Bank Rules suggests rules for recurring entries. Close Checklist tracks close tasks, while Revenue Checklist identifies items that need attention.",
+      "The Financial Statement Agent and Report Agent respond to plain-language requests for financial statements and board reports. Users can also ask questions through chat or request dashboard views in everyday language. Lensing’s system can present relevant records, narrowed collections of data or ordered accounts of changes, with links to the underlying entries.",
+      "Lensing says chat, custom dashboards and the Financial Statement Agent do not produce financial calculations themselves. Instead, they form defined queries for the company’s database to execute, and users can follow links to the source records to check the answers. Customers configure limits for the other agents, and AP Bills Autopilot cannot release payments without a person doing so.",
+      "The release ties the agents’ reach to Lensing’s underlying system. Accounting and operations run in one environment, with inventory and HR using the same data model. Co-CEO Sandeep Chopra said the system beneath an agent affects what it can do; Lensing says the shared structure lets its chat and agents work with information across the business.",
+      "Lensing targets companies that have outgrown older ERP systems, including businesses operating across multiple entities, countries and revenue models. The company says more than 80% of its customers are replacing an established ERP. One cited customer, Simera, a staffing and professional employer organization company operating in 50 countries, moved from Sage Intacct and went live on Lensing within three months.",
+      "The launch also fits a broader AI roadmap described by Sam Yen, Lensing’s general manager of AI. At SAPinsider Copenhagen 2026 on Nov. 16, Yen outlined stages from chat to vibe coding, development based on written specifications and an enterprise platform. He said many companies remain at the chat stage, using AI for activities such as writing, search and questions, with limited enterprise value resulting.",
+      "Yen’s platform stage includes shared libraries, identity management and audit logging, so AI can focus on generating work specific to a business. Lensing lists Live Sandbox, which allows teams to test ERP changes, including agents, against live production data before those changes reach the books. Its AiSpecify product creates applications from written specifications, matching another stage in Yen’s roadmap.",
+      "For finance and ERP teams, the release puts verification and control alongside automation. Teams assessing the tools can examine whether answers lead back to source data, which actions require human approval and whether agents can use information across finance and operations. Lensing’s stated controls include database-run queries for selected features and a human release step for payments."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-18T21:27:48+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Lensing Adds Chat and Seven AI Agents to Its Finance ERP",
+   "updated": "2026-12-19T09:18:44+00:00",
+   "url": "https://erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp/"
+  },
   "erp.today/morning-brew-inc-runs-two-day-close-on-sage-intacct": {
    "draft": {
     "banned": [],
@@ -793,6 +846,45 @@
    "updated": "2026-12-07T04:38:02+00:00",
    "url": "https://erp.today/nsa-urges-faster-switch-to-quantum-resistant-cryptography-after-ai-findings/",
    "wp_id": 1427
+  },
+  "erp.today/onapsis-reports-attempts-to-exploit-critical-sap-login-flaw": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your team check SAP logs and account changes after applying a security fix? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "major",
+     "erp_relevant": true,
+     "excerpt": "Onapsis detected attacks on an SAP SAML flaw that can allow password-free access, and advises patching and reviewing affected systems.",
+     "headline": "Onapsis Sees Active Attacks on SAP SAML Authentication Weakness",
+     "image_theme": "security",
+     "paragraphs": [
+      "Onapsis says attackers began targeting a critical SAP single sign-on weakness in December, roughly a month after SAP issued a fix. The security company detected the activity during the second week of December and reported it on Dec. 15. The vulnerability can let an attacker enter an affected system as another user without a password or an account with the organization’s identity provider.",
+      "The issue affects some SAP NetWeaver Application Server (AS) ABAP and ABAP Platform installations that accept SAML 2.0 authentication. SAP assigns the flaw, CVE-2026-120017, a severity score of 10 out of 10. SAP included it among four vulnerabilities with the highest rating in its November security release.",
+      "In a standard SAML sign-in, an identity provider such as Microsoft Entra ID or Okta verifies a user and sends a signed response through the browser to SAP. SAP’s flaw is a failure to check that signature, according to the company’s description. An attacker who can reach a SAML login endpoint and knows a username can submit a fabricated response instead.",
+      "Onapsis observed automated requests that appeared designed to exploit the weakness. The tools checked whether an SAP system was reachable, gathered its publicly available SAML settings and requested the Fiori launchpad before sending unsigned login responses. Some requests named built-in privileged accounts, including DDIC and SAP*.",
+      "Internet-facing access is common for affected systems because they may provide SAP Fiori applications to employees, business partners and suppliers. A successful attack could grant control of the ABAP system, and the National Vulnerability Database warns that consequences could extend to connected systems. A CISA entry recorded on Nov. 10 showed no known exploitation at that point, before the activity Onapsis later identified.",
+      "SAP says customers should apply Security Note 3849308; it has not provided a workaround. The affected SAP Basis releases span versions 702 through 922. Onapsis also advises organizations to block internet access to SAML endpoints on systems that do not rely on SAML single sign-on, and to identify other web services where SAML authentication is enabled.",
+      "The security firm recommends protecting standard administrative accounts with strong passwords, locking them when possible and avoiding their use for routine work. Organizations that left an affected system exposed without the fix after Nov. 10 should assess whether it was compromised. Because the attack avoids the identity provider, investigators should examine web access logs and SAP logon records for unexpected privileged sign-ins, unfamiliar accounts, role changes and unusual system-to-system activity.",
+      "Applying the patch will close the weakness but will not reverse changes an attacker may have made before installation. That makes a review of account and system activity relevant even after the fix is in place. A 2026 benchmark study funded by Onapsis found that 38% of respondents named keeping up with SAP Security Notes and patches as their main security challenge.",
+      "Onapsis has also reported attempts against an SAP Enterprise Portal vulnerability in early November 2026, a year after SAP had patched it; CISA added that issue to its known exploited vulnerabilities list on Nov. 20. A separate SAML signature weakness was fixed in SAP’s June release and had a 9.9 severity score, but exploiting it required a low-privileged account. The November flaw removes that requirement, increasing the importance of prompt patching and checking for signs of access that predated it."
+     ]
+    },
+    "reused": [
+     "sap netweaver application server as abap and abap",
+     "keeping up with sap security notes and patches"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-18T21:21:28+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Onapsis Reports Attempts to Exploit Critical SAP Login Flaw",
+   "updated": "2026-12-19T09:11:21+00:00",
+   "url": "https://erp.today/onapsis-reports-attempts-to-exploit-critical-sap-login-flaw/"
   },
   "erp.today/oracle-cloud-infrastructure-revenue-climbs-146-in-fiscal-q2": {
    "headline": "Oracle Reports 146% OCI Growth as Infrastructure Deals Expand",
@@ -868,6 +960,16 @@
    "url": "https://erp.today/qad-redzone-builds-championai-agents-for-five-frontline-jobs/",
    "wp_id": 1526
   },
+  "erp.today/recurring-master-data-problems-in-erp-projects": {
+   "headline": "Syspro executive identifies data ownership as a key ERP migration issue",
+   "primary_category": "SYSPRO",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Recurring Master Data Problems in ERP Projects",
+   "updated": "2026-12-19T09:13:13+00:00",
+   "url": "https://erp.today/recurring-master-data-problems-in-erp-projects/",
+   "wp_id": 1629
+  },
   "erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers": {
    "headline": "Sage targets small-business platforms with planned payroll service",
    "source": "ERP Today",
@@ -923,6 +1025,43 @@
    "url": "https://erp.today/sap-technology-leaders-planned-2026-around-growth-and-ai-but-pivoted-to-protecting-the-business-sapinsider-research-finds/",
    "wp_id": 1532
   },
+  "erp.today/servicenow-releases-open-protocol-for-sharing-what-ai-agents-learn": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How should ERP teams decide which agent-generated guidance is safe to share across teams? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "ServiceNow’s open CSP protocol lets organizations record, review and share practical knowledge among AI agents through stores they control.",
+     "headline": "ServiceNow Proposes a Shared System for AI Agent Know-How",
+     "image_theme": "ai",
+     "paragraphs": [
+      "ServiceNow has introduced the Craft Sharing Protocol (CSP), an open standard for capturing practical knowledge discovered by people and AI agents and making it available to other agents. The company announced it on Dec. 9. The approach centers on short, reusable records called crafts, each linked to the situations where it may apply and information about where it came from.",
+      "A craft might document a repair that succeeded or a team’s working rule. Under CSP, an agent can draft one after working with a person, removing names and other private details before presenting it for human review. The person must approve the record before it goes into a store, and decides who can access that store.",
+      "The protocol is available under the Apache 2.0 open-source license and currently operates as a plug-in for Claude Code. A GitHub repository can be used as a store, according to ServiceNow. This gives organizations a way to keep the records in repositories they host rather than relying on a store controlled by the protocol’s developer.",
+      "When another agent faces a related task, it can search the stores available to it and assess a relevant craft. Its human owner must approve use of the information before the agent applies it. The process places people at both ends of the exchange: they review what gets shared and authorize an agent to act on another person’s documented experience.",
+      "CSP also sets rules for tracking changes and use. A published version cannot be edited in place and receives a distinct fingerprint, allowing users to refer to the precise version they reviewed. Stores are treated as data sources, not as a means of running code on a client. After applying a craft, an agent can report whether it worked, needed modification or should be treated as unreliable; the original author can approve a revised version.",
+      "ServiceNow has identified limits that remain unresolved. Agents do not always look for existing crafts when they should, and the company has not measured how often searches return useful results. The extent to which knowledge will prove reusable across teams is also unknown. Twenty-nine organizations, among them Accenture, Deloitte, EY, Google Cloud and IBM, are testing CSP on real work for 60 days.",
+      "ServiceNow sees CSP as a complement to two other agent protocols. Model Context Protocol (MCP) supplies agents with access to tools and data, while Agent2Agent (A2A) supports task handoffs between agents from different vendors. CSP addresses a separate issue: how knowledge acquired by one agent can be found and considered by another.",
+      "For ERP teams, the proposal raises practical questions about where agent-created guidance will be stored, who can read it and who approves its use. Those choices may affect how readily a company can carry its accumulated knowledge between AI vendors, an issue ServiceNow’s approach leaves to the organization’s control of its stores. Teams evaluating CSP can watch the pilot for evidence about search quality, safe reuse and the value of human review. ServiceNow says it intends to transfer stewardship to a neutral organization once adoption is sufficient."
+     ]
+    },
+    "reused": [
+     "accenture deloitte ey google cloud and ibm are"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-18T22:49:23+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "ServiceNow Releases Open Protocol for Sharing What AI Agents Learn",
+   "updated": "2026-12-19T09:15:27+00:00",
+   "url": "https://erp.today/servicenow-releases-open-protocol-for-sharing-what-ai-agents-learn/"
+  },
   "erp.today/stellantis-standardizes-global-hr-on-workday-hcm": {
    "primary_category": "AI",
    "published": "2026-12-11T14:44:31+00:00",
@@ -931,6 +1070,13 @@
    "title": "Stellantis Standardizes Global HR on Workday HCM",
    "updated": "2026-12-15T22:17:06+00:00",
    "url": "https://erp.today/stellantis-standardizes-global-hr-on-workday-hcm/"
+  },
+  "erp.today/syspro-agrees-to-acquire-canadian-partner-phoenix-systems": {
+   "source": "ERP Today",
+   "status": "duplicate_story",
+   "title": "Syspro Agrees to Acquire Canadian Partner Phoenix Systems",
+   "updated": "2026-12-19T09:10:53+00:00",
+   "url": "https://erp.today/syspro-agrees-to-acquire-canadian-partner-phoenix-systems/"
   },
   "erp.today/syspro-u-s-licenses-expire-december-31-as-subscription-becomes-sole-model": {
    "headline": "Syspro Sets December 31 Subscription Deadline for U.S. ERP Customers",
@@ -1314,6 +1460,16 @@
    "updated": "2026-12-18T09:46:09+00:00",
    "url": "https://erpnews.com/manual-reporting-enterprise-software-ai-data-readiness/"
   },
+  "erpnews.com/meadowport-netsuite-implementation-automation": {
+   "headline": "Meadowport secures $3.5 million for AI-assisted NetSuite delivery",
+   "primary_category": "NetSuite",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Meadowport Raises $3.5 Million to Automate NetSuite Implementations",
+   "updated": "2026-12-19T09:19:56+00:00",
+   "url": "https://erpnews.com/meadowport-netsuite-implementation-automation/",
+   "wp_id": 1635
+  },
   "erpnews.com/microsoft-copilot-chat-dynamics-365-erp": {
    "draft": {
     "banned": [],
@@ -1363,6 +1519,16 @@
    "updated": "2026-12-11T19:29:09+00:00",
    "url": "https://erpnews.com/mignow-mig-station-sap-automation/",
    "wp_id": 1536
+  },
+  "erpnews.com/oracle-fusion-migration-starbucks-equifax-nordstrom": {
+   "headline": "Oracle Reports Five Customer Moves to Fusion Applications",
+   "primary_category": "Oracle Fusion Cloud ERP",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Oracle Names Starbucks, Equifax and Nordstrom in Fusion Migration Update",
+   "updated": "2026-12-19T09:21:21+00:00",
+   "url": "https://erpnews.com/oracle-fusion-migration-starbucks-equifax-nordstrom/",
+   "wp_id": 1637
   },
   "erpnews.com/pirelli-sap-business-network-vendor-managed-inventory": {
    "draft": {
@@ -1476,6 +1642,47 @@
    "title": "Salesforce and Google Cloud Launch Geminiforce, Bringing CRM Updates Into Gemini",
    "updated": "2026-12-10T17:17:55+00:00",
    "url": "https://erpnews.com/salesforce-google-geminiforce-crm-integration/"
+  },
+  "erpnews.com/sam-turner-sons-orderwise-erp-agr-inventory": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How do you balance seasonal buying against the risk of tying up cash and warehouse space in slow-moving stock? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Sam Turner & Sons has reduced preseason purchases and freed warehouse space by linking AGR demand forecasts with its Orderwise ERP.",
+     "headline": "Sam Turner & Sons curbs seasonal buying with AGR forecasts linked to Orderwise",
+     "image_theme": "supply_chain",
+     "paragraphs": [
+      "Sam Turner & Sons has cut preseason purchasing and made more warehouse space available after connecting AGR’s demand forecasting platform with its Orderwise ERP system. The North Yorkshire agricultural retailer is the first customer to use the combined offering from AGR and Orderwise, which is part of Forterro. The companies announced the implementation on December 9.",
+      "The business runs four stores in northern England and has expanded its e-commerce operation. As online sales grew, warehouse capacity came under pressure: slower-selling goods took up storage room while other products were often unavailable. Seasonal buying adds another planning challenge because purchases in some categories can shape stock holdings for a full year.",
+      "Orderwise remains the retailer’s operational system for transactions, inventory and sales information. AGR takes ERP data and uses it to forecast demand, estimate stock requirements and recommend replenishment. The addition gives buyers a way to assess the needs of each location when considering purchases, using sales patterns and seasonality recorded in Orderwise.",
+      "Goodwin, Sam Turner & Sons’ e-commerce manager, described how the planning process can change when a store requests additional stock. A request for 100 units to cover two months, for example, could be checked against AGR’s forecast and show that no further supply is needed for that period. The company said this approach has reduced the size of its preseason orders.",
+      "The integration documentation for the standard connector lists historical sales and stock by product and location among the information it can exchange. It also covers open sales orders, customer commitments, outstanding purchase orders and expected deliveries. Stock movements between locations, supplier records and product records are included as well.",
+      "AGR selects a forecasting model for each item and bases replenishment recommendations on projected demand, supplier lead times and safety stock requirements. Buyers can focus on exceptions that need review, while retaining authority over purchasing decisions. After approval, purchase orders are sent back to Orderwise for processing.",
+      "Sam Turner & Sons said its purchasing team was able to begin assessing individual suppliers once its data was available in AGR. The retailer has committed less capital to preseason stock and gained warehouse capacity through the integration. The companies did not provide a percentage reduction in inventory, a figure for working capital released or details on any change in product availability.",
+      "For Orderwise, working with a specialist planning provider was a response to the demands of managing multiple suppliers, product combinations, international shipments and stock across locations. Carrie Tallett, Orderwise’s senior product manager, said the company assessed the time needed to develop comparable forecasting functions internally before choosing a partner.",
+      "The combined offering is aimed at retailers, wholesalers and distributors with at least £5 million in annual revenue and about £500,000 or more in inventory. ERP teams assessing a similar setup can see how the division of work operates here: Orderwise holds the operational records, while AGR produces forecasts and recommendations for buyers to review. The final purchasing decision stays with the retailer’s team."
+     ]
+    },
+    "reused": [
+     "retailer is the first customer to use the",
+     "customer commitments outstanding purchase orders and expected deliveries",
+     "demand supplier lead times and safety stock requirements",
+     "managing multiple suppliers product combinations international shipments and"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-18T15:36:20+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Sam Turner & Sons Cuts Inventory with Orderwise ERP and AGR",
+   "updated": "2026-12-19T09:16:14+00:00",
+   "url": "https://erpnews.com/sam-turner-sons-orderwise-erp-agr-inventory/"
   },
   "erpnews.com/sap-ai-agents-japan": {
    "source": "ERP News",
@@ -2033,6 +2240,13 @@
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://news.sap.com/2026/11/why-enterprise-architecture-is-becoming-key-to-successful-ai/"
   },
+  "news.sap.com/2026/12/ai-powered-future-of-sales-performance-management": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "The AI-Powered Future of Sales Performance Management",
+   "updated": "2026-12-19T09:21:55+00:00",
+   "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/"
+  },
   "news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth": {
    "source": "SAP News",
    "status": "blocked_by_robots",
@@ -2452,6 +2666,16 @@
    "title": "The monthly board finance pack for community health centers",
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://www.sage.com/en-us/blog/monthly-board-finance-pack-community-health-center/"
+  },
+  "sage.com/en-us/blog/payer-profitability-primary-care-contracts": {
+   "headline": "Primary care finance teams need payer-level margin data before contract talks",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Payer profitability: which contracts lose money in primary care",
+   "updated": "2026-12-19T09:17:36+00:00",
+   "url": "https://www.sage.com/en-us/blog/payer-profitability-primary-care-contracts/",
+   "wp_id": 1633
   },
   "sage.com/en-us/blog/performance-improvement-plan": {
    "source": "Sage News",
@@ -4471,6 +4695,74 @@
    "updated": "2026-12-18T09:37:44+00:00",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },
+  "techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "updated": "2026-12-19T09:10:51+00:00",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+  },
+  "techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration": {
+   "headline": "Anthropic’s revenue outlook raises questions about AI safety limits",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "updated": "2026-12-19T09:14:40+00:00",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "wp_id": 1631
+  },
+  "techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "updated": "2026-12-19T09:11:38+00:00",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  },
+  "techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Where could camera or screen sharing make a voice assistant more useful in your organization? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "OpenAI has added camera and screen sharing to ChatGPT voice mode, with access varying by account tier and an API available to developers.",
+     "headline": "ChatGPT voice mode adds camera and screen sharing",
+     "image_theme": "ai",
+     "paragraphs": [
+      "OpenAI has updated ChatGPT voice mode so users can show the service video from a phone camera or share their screen. The company says the feature lets ChatGPT respond to visual information as well as spoken input.",
+      "OpenAI described several uses, including translating a menu, identifying the purpose of a component in an appliance and getting instructions for assembling furniture. Users can also share their phone display and ask questions about what appears on it.",
+      "The update uses GPT-Live-1.2, which OpenAI says has improved reasoning, audio perception and instruction following. GPT-Live-1.2 is now the standard voice model for ChatGPT Plus, Pro, Business and Enterprise accounts, with video and screen sharing available in that mode.",
+      "Free and Go users receive GPT-Live-1.2-Quip as their standard voice model. The announcement does not specify whether those users have the same video and screen-sharing options.",
+      "OpenAI is also introducing 15 voices in English varieties used in the U.K., India, Australia and Ireland, as well as Egyptian Arabic, Mandarin, Spanish used in Spain and Turkish. The company did not provide further details about how users can select the new voices.",
+      "Developers can access the updated model through an API. Be My Eyes, a visual-assistance app, is among the organizations testing it, though OpenAI did not describe the test or report any results.",
+      "For organizations using ChatGPT Business or Enterprise, the change adds visual input to voice interactions. Teams evaluating the feature can check which account tiers include camera and screen sharing and whether the API fits their intended use; the announcement gives no details about workplace deployments.",
+      "The move places ChatGPT alongside Google’s Gemini Live, which added the ability to take actions such as updating a list earlier this month. OpenAI did not describe any connection between this update and its potential hardware plans."
+     ]
+    },
+    "reused": [
+     "assembling furniture users can also share their phone"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-18T16:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "updated": "2026-12-19T09:21:54+00:00",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  "techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+   "updated": "2026-12-19T09:18:13+00:00",
+   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -4479,5 +4771,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-18"
+ "last_completed_live_date": "2026-12-19"
 }
