@@ -848,43 +848,15 @@
    "wp_id": 1427
   },
   "erp.today/onapsis-reports-attempts-to-exploit-critical-sap-login-flaw": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How does your team check SAP logs and account changes after applying a security fix? Share your experience in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "major",
-     "erp_relevant": true,
-     "excerpt": "Onapsis detected attacks on an SAP SAML flaw that can allow password-free access, and advises patching and reviewing affected systems.",
-     "headline": "Onapsis Sees Active Attacks on SAP SAML Authentication Weakness",
-     "image_theme": "security",
-     "paragraphs": [
-      "Onapsis says attackers began targeting a critical SAP single sign-on weakness in December, roughly a month after SAP issued a fix. The security company detected the activity during the second week of December and reported it on Dec. 15. The vulnerability can let an attacker enter an affected system as another user without a password or an account with the organization’s identity provider.",
-      "The issue affects some SAP NetWeaver Application Server (AS) ABAP and ABAP Platform installations that accept SAML 2.0 authentication. SAP assigns the flaw, CVE-2026-120017, a severity score of 10 out of 10. SAP included it among four vulnerabilities with the highest rating in its November security release.",
-      "In a standard SAML sign-in, an identity provider such as Microsoft Entra ID or Okta verifies a user and sends a signed response through the browser to SAP. SAP’s flaw is a failure to check that signature, according to the company’s description. An attacker who can reach a SAML login endpoint and knows a username can submit a fabricated response instead.",
-      "Onapsis observed automated requests that appeared designed to exploit the weakness. The tools checked whether an SAP system was reachable, gathered its publicly available SAML settings and requested the Fiori launchpad before sending unsigned login responses. Some requests named built-in privileged accounts, including DDIC and SAP*.",
-      "Internet-facing access is common for affected systems because they may provide SAP Fiori applications to employees, business partners and suppliers. A successful attack could grant control of the ABAP system, and the National Vulnerability Database warns that consequences could extend to connected systems. A CISA entry recorded on Nov. 10 showed no known exploitation at that point, before the activity Onapsis later identified.",
-      "SAP says customers should apply Security Note 3849308; it has not provided a workaround. The affected SAP Basis releases span versions 702 through 922. Onapsis also advises organizations to block internet access to SAML endpoints on systems that do not rely on SAML single sign-on, and to identify other web services where SAML authentication is enabled.",
-      "The security firm recommends protecting standard administrative accounts with strong passwords, locking them when possible and avoiding their use for routine work. Organizations that left an affected system exposed without the fix after Nov. 10 should assess whether it was compromised. Because the attack avoids the identity provider, investigators should examine web access logs and SAP logon records for unexpected privileged sign-ins, unfamiliar accounts, role changes and unusual system-to-system activity.",
-      "Applying the patch will close the weakness but will not reverse changes an attacker may have made before installation. That makes a review of account and system activity relevant even after the fix is in place. A 2026 benchmark study funded by Onapsis found that 38% of respondents named keeping up with SAP Security Notes and patches as their main security challenge.",
-      "Onapsis has also reported attempts against an SAP Enterprise Portal vulnerability in early November 2026, a year after SAP had patched it; CISA added that issue to its known exploited vulnerabilities list on Nov. 20. A separate SAML signature weakness was fixed in SAP’s June release and had a 9.9 severity score, but exploiting it required a low-privileged account. The November flaw removes that requirement, increasing the importance of prompt patching and checking for signs of access that predated it."
-     ]
-    },
-    "reused": [
-     "sap netweaver application server as abap and abap",
-     "keeping up with sap security notes and patches"
-    ]
-   },
+   "headline": "Onapsis Sees Active Attacks on SAP SAML Authentication Weakness",
    "primary_category": "SAP",
    "published": "2026-12-18T21:21:28+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Onapsis Reports Attempts to Exploit Critical SAP Login Flaw",
-   "updated": "2026-12-19T09:11:21+00:00",
-   "url": "https://erp.today/onapsis-reports-attempts-to-exploit-critical-sap-login-flaw/"
+   "updated": "2026-12-20T08:31:38+00:00",
+   "url": "https://erp.today/onapsis-reports-attempts-to-exploit-critical-sap-login-flaw/",
+   "wp_id": 1639
   },
   "erp.today/oracle-cloud-infrastructure-revenue-climbs-146-in-fiscal-q2": {
    "headline": "Oracle Reports 146% OCI Growth as Infrastructure Deals Expand",
@@ -1026,41 +998,15 @@
    "wp_id": 1532
   },
   "erp.today/servicenow-releases-open-protocol-for-sharing-what-ai-agents-learn": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How should ERP teams decide which agent-generated guidance is safe to share across teams? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "ServiceNow’s open CSP protocol lets organizations record, review and share practical knowledge among AI agents through stores they control.",
-     "headline": "ServiceNow Proposes a Shared System for AI Agent Know-How",
-     "image_theme": "ai",
-     "paragraphs": [
-      "ServiceNow has introduced the Craft Sharing Protocol (CSP), an open standard for capturing practical knowledge discovered by people and AI agents and making it available to other agents. The company announced it on Dec. 9. The approach centers on short, reusable records called crafts, each linked to the situations where it may apply and information about where it came from.",
-      "A craft might document a repair that succeeded or a team’s working rule. Under CSP, an agent can draft one after working with a person, removing names and other private details before presenting it for human review. The person must approve the record before it goes into a store, and decides who can access that store.",
-      "The protocol is available under the Apache 2.0 open-source license and currently operates as a plug-in for Claude Code. A GitHub repository can be used as a store, according to ServiceNow. This gives organizations a way to keep the records in repositories they host rather than relying on a store controlled by the protocol’s developer.",
-      "When another agent faces a related task, it can search the stores available to it and assess a relevant craft. Its human owner must approve use of the information before the agent applies it. The process places people at both ends of the exchange: they review what gets shared and authorize an agent to act on another person’s documented experience.",
-      "CSP also sets rules for tracking changes and use. A published version cannot be edited in place and receives a distinct fingerprint, allowing users to refer to the precise version they reviewed. Stores are treated as data sources, not as a means of running code on a client. After applying a craft, an agent can report whether it worked, needed modification or should be treated as unreliable; the original author can approve a revised version.",
-      "ServiceNow has identified limits that remain unresolved. Agents do not always look for existing crafts when they should, and the company has not measured how often searches return useful results. The extent to which knowledge will prove reusable across teams is also unknown. Twenty-nine organizations, among them Accenture, Deloitte, EY, Google Cloud and IBM, are testing CSP on real work for 60 days.",
-      "ServiceNow sees CSP as a complement to two other agent protocols. Model Context Protocol (MCP) supplies agents with access to tools and data, while Agent2Agent (A2A) supports task handoffs between agents from different vendors. CSP addresses a separate issue: how knowledge acquired by one agent can be found and considered by another.",
-      "For ERP teams, the proposal raises practical questions about where agent-created guidance will be stored, who can read it and who approves its use. Those choices may affect how readily a company can carry its accumulated knowledge between AI vendors, an issue ServiceNow’s approach leaves to the organization’s control of its stores. Teams evaluating CSP can watch the pilot for evidence about search quality, safe reuse and the value of human review. ServiceNow says it intends to transfer stewardship to a neutral organization once adoption is sufficient."
-     ]
-    },
-    "reused": [
-     "accenture deloitte ey google cloud and ibm are"
-    ]
-   },
+   "headline": "ServiceNow Proposes a Shared System for AI Agent Know-How",
    "primary_category": "AI",
    "published": "2026-12-18T22:49:23+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "drafted",
    "title": "ServiceNow Releases Open Protocol for Sharing What AI Agents Learn",
-   "updated": "2026-12-19T09:15:27+00:00",
-   "url": "https://erp.today/servicenow-releases-open-protocol-for-sharing-what-ai-agents-learn/"
+   "updated": "2026-12-20T08:33:05+00:00",
+   "url": "https://erp.today/servicenow-releases-open-protocol-for-sharing-what-ai-agents-learn/",
+   "wp_id": 1641
   },
   "erp.today/stellantis-standardizes-global-hr-on-workday-hcm": {
    "primary_category": "AI",
@@ -2565,41 +2511,15 @@
    "url": "https://www.sage.com/en-us/blog/dental-practice-kpis-multi-location-scorecard/"
   },
   "sage.com/en-us/blog/dental-practice-overhead-by-location-staffing-decisions": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Which location-level measures have been most useful when your team assesses a request for additional clinical staff? Share your experience in the comments.",
-     "categories": [
-      "Sage Intacct"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Dental groups can assess hiring requests with location-specific staffing, facility and service costs alongside production, collections and capacity.",
-     "headline": "Dental groups need site-level costs to assess staffing requests",
-     "image_theme": "finance",
-     "paragraphs": [
-      "Dental groups weighing a request for another hygienist or assistant need to compare the role’s full cost with the location’s production, collections and capacity. A finance guide for multi-site practices recommends tracking five cost areas separately at each office: staffing by role, supplies, laboratory work, facility expenses and an allocated portion of support-office services. It also points to Sage Intacct as one platform used by a dental group to shorten its monthly close.",
-      "Role-level staffing detail helps managers distinguish the cost of adding clinical capacity from the cost of another front-desk employee. The guide advises recording hygienists, assistants, reception staff and the office coordinator as separate lines, while making clear whether dentist compensation is included or reported elsewhere. A combined payroll figure can conceal changes in clinical pay and make it harder to assess the cost of a specific hire.",
-      "Supplies and laboratory charges should remain assigned to the office that incurs them, since purchasing patterns and restorative workloads can differ among locations. Rent, utilities and equipment maintenance are also attributable to individual sites. Separately showing these expenses gives managers a more complete view than comparing offices using group-wide averages.",
-      "Shared functions such as finance, human resources, marketing and procurement require a consistent allocation method. The guide lists patient visits, provider numbers, collections and employee headcount as possible bases, with the choice tied to how each service is used. Finance teams should document the selected driver, apply it consistently each period and explain changes through updated activity or a recorded adjustment.",
-      "For a hiring review, the financial pack should include the location’s latest complete-period production and collections, along with the proposed employee’s pay, employer payroll taxes and benefits. Production and collections can be compared over consistent periods, while allowing for contractual write-offs and the delay between treatment and payment. Location-specific pay rates matter because a group average may not reflect the expense at a higher-wage office.",
-      "Capacity measures help show whether a site could make productive use of another clinician. Production per operatory and hygiene day can be viewed with chair availability, scheduled hygiene days and open appointments to identify whether rooms or clinical hours are limiting activity. The guide also recommends considering payer mix, staffing cost as a share of local collections, and the office’s existing allocation of shared costs.",
-      "The shared-services allocation does not necessarily increase in proportion to each new hire, so including the current charge can clarify the additional direct cost. Payroll and provider compensation data also require controlled access and audit records, according to the guide, with practices advised to consult their own privacy and security advisers. Finance teams assessing software should check whether it can report the five cost areas by location, maintain the allocation logic and show changes to it.",
-      "Timeliness affects whether managers have current figures when a staffing decision comes up. A close that takes two weeks or more, or depends on manual spreadsheet consolidation and practice-management exports, may leave decision-makers using an earlier period, particularly if clinical pay rates have changed. Perfect Dental Management, which runs 17 U.S. offices, reduced its monthly close from 15 days to five after implementing Sage Intacct."
-     ]
-    },
-    "reused": [
-     "its monthly close from 15 days to five"
-    ]
-   },
+   "headline": "Dental groups need site-level costs to assess staffing requests",
    "primary_category": "Sage Intacct",
    "published": "2026-12-17T13:25:48+00:00",
    "source": "Sage News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Dental practice overhead by location for staffing decisions",
-   "updated": "2026-12-18T09:41:44+00:00",
-   "url": "https://www.sage.com/en-us/blog/dental-practice-overhead-by-location-staffing-decisions/"
+   "updated": "2026-12-20T08:33:46+00:00",
+   "url": "https://www.sage.com/en-us/blog/dental-practice-overhead-by-location-staffing-decisions/",
+   "wp_id": 1643
   },
   "sage.com/en-us/blog/ehr-general-ledger-reconciliation-behavioral-health": {
    "headline": "Behavioral health providers need clear rules for monthly revenue close",
@@ -4763,6 +4683,20 @@
    "updated": "2026-12-19T09:18:13+00:00",
    "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
   },
+  "techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "updated": "2026-12-20T08:30:59+00:00",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  },
+  "techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "updated": "2026-12-20T08:32:19+00:00",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -4771,5 +4705,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-19"
+ "last_completed_live_date": "2026-12-20"
 }
