@@ -548,41 +548,12 @@
    "wp_id": 1627
   },
   "erp.today/aws-says-sap-grow-is-now-available-in-its-tokyo-region": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How do you decide whether a regional cloud hosting location should shape an ERP rollout? Share your view in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "SAP GROW is available from AWS’s Tokyo Region, with integrations and two-tier ERP options for businesses across 12 Asia Pacific markets.",
-     "headline": "SAP GROW Runs on AWS in Tokyo, Serving 12 Asia Pacific Markets",
-     "image_theme": "cloud_platform",
-     "paragraphs": [
-      "SAP GROW became generally available in AWS’s Tokyo Region on November 30, 2026, giving companies in 12 Asia Pacific markets another location for running SAP’s public cloud ERP. AWS says the Japanese hosting option can support regional businesses seeking a standardized cloud system, including firms with existing AWS infrastructure.",
-      "SAP GROW combines SAP Cloud ERP with guided implementation. Its finance, procurement, supply chain and sales functions operate in one system, rather than requiring companies to assemble those processes from separate applications. AWS says hosting the service in Tokyo can improve latency and resilience for routine ERP work, while multiple Availability Zones in the Region are intended to support reliability.",
-      "AWS outlined a Japanese manufacturer with subsidiaries in Southeast Asia as an example of a potential user, not as a named customer. The company in the scenario currently relies on on-premises ERP and spreadsheets and wants a common cloud system. Finance employees in Tokyo and sales teams in Singapore or Bangkok could work in the same SAP GROW environment, using its preconfigured processes rather than reproducing the existing setup.",
-      "In that example, the manufacturer already runs its data platforms and manufacturing systems on AWS, so the ERP would join workloads in the same cloud environment. AWS also says companies in the covered markets can start with SAP GROW in Tokyo without moving an older ERP first. That option is aimed at fast-growing businesses adopting a cloud system as a new starting point.",
-      "Companies can use SAP BTP and SAP Business Data Cloud in Tokyo alongside SAP GROW. AWS says this allows extensions, integrations and analytics to run in the same Region as the ERP. SAP Business AI Platform links these capabilities, and AWS says customers can also connect the ERP with services in their own AWS accounts through SAP APIs and that platform.",
-      "AWS gave examples of those connections for the manufacturer scenario. Amazon Simple Email Service could handle invoice and payment reminder messages, while Amazon Simple Notification Service could send approval requests and alerts about low stock. Equipment information from plants could feed predictive maintenance dashboards using AWS IoT Core and AWS IoT SiteWise.",
-      "The AWS for SAP MCP Server has also been expanded to connect AI agents, including Amazon Quick, with SAP business data. AWS says identity propagation means SAP can apply the permissions assigned to each user. The Tokyo launch also supports a two-tier ERP setup: a group could run RISE with SAP at headquarters and SAP GROW for subsidiaries, with SAP Business AI Platform connecting the tiers for intercompany activity, financial consolidation and master data governance.",
-      "Before a rollout, AWS advises companies to identify which entities and data sets have residency requirements, compare them with internal policies and local rules, and review SAP’s data processing terms. It also recommends mapping the banking, logistics, e-commerce and manufacturing applications that need to exchange information with ERP. Companies should settle service levels, support arrangements and responsibilities among themselves, their implementation partner and SAP."
-     ]
-    },
-    "reused": [
-     "manufacturing systems on aws so the erp would",
-     "aws iot core and aws iot sitewise the"
-    ]
-   },
    "primary_category": "SAP",
    "published": "2026-12-17T17:54:46+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "too_old",
    "title": "AWS Says SAP GROW Is Now Available in Its Tokyo Region",
-   "updated": "2026-12-18T09:38:21+00:00",
+   "updated": "2026-12-21T09:21:17+00:00",
    "url": "https://erp.today/aws-says-sap-grow-is-now-available-in-its-tokyo-region/"
   },
   "erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois": {
@@ -708,78 +679,24 @@
    "wp_id": 1471
   },
   "erp.today/integrations-new-role-in-the-ai-era": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How does your ERP team control AI agents' access to business data across existing integrations? Share your experience in the comments.",
-     "categories": [
-      "SAP",
-      "AI"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "SAP says AI deployment depends on integration architecture that can provide trusted business data while applying consistent access controls and monitoring.",
-     "headline": "SAP Links Enterprise AI Readiness to Integration Governance",
-     "image_theme": "ai",
-     "paragraphs": [
-      "SAP customers looking to expand AI beyond trials need to examine the integration systems that connect AI tools with business data, according to a discussion with Arti Gopalan of SAP. Gopalan, senior director of product management for SAP Integration Suite, described integration as a foundation for giving AI systems appropriate data access and controls. The issue is especially pressing for companies with older, complex SAP environments and many years of accumulated connections between systems.",
-      "Integration platforms have traditionally moved information between applications and supported automated processes. AI agents add new demands: they need business context, access to operational systems and information that reflects current conditions. Without access to useful data, an agent may have limited value; unrestricted access can expose an organization to security and operational risks. Integration architecture must therefore support both access and control.",
-      "Many SAP customers also face integration debt. Existing flows can encode important business processes, so replacing older technology requires more than switching platforms. Companies need to preserve those processes while updating the architecture around them. Running several integration platforms can add maintenance work, duplicate effort and make it harder to see how applications, agents and models interact.",
-      "SAP Integration Suite includes SAP Enterprise AI Gateway, which applies identity checks, policies and runtime controls across AI interactions. The suite also supports the Model Context Protocol (MCP), allowing organizations to make SAP APIs and business context available to their own AI agents within defined security boundaries. These capabilities give companies a way to connect agents to SAP services through governed access rather than leaving each connection to be managed separately.",
-      "A unified integration strategy can bring application connections, API management, event-driven architectures, business-to-business communications and AI interactions into a common framework. SAP Integration Suite is one example of a platform expanding beyond traditional application-to-application connections to cover these needs. Consolidation can reduce duplicated skills and maintenance work, while giving teams more consistent visibility and operational controls.",
-      "For architects, a shared approach can also make it easier to apply security policies, access restrictions, usage limits, monitoring and observability across integration work. Those controls matter as organizations determine which agents may use which data and how to trace their activity. API management and controlled service access can help teams oversee usage, while event-driven systems and real-time access can provide information that reflects current business conditions.",
-      "ERP teams assessing AI projects should review whether their integration architecture can provide timely access to trusted data, apply consistent policies and show how services are being used. They should also consider whether existing platforms support an enterprise-wide approach or whether different tools have accumulated for separate requirements. The source discussion identifies governance, monitoring and controls as operational needs as AI use grows, not merely technical or compliance concerns.",
-      "Companies cannot know exactly how AI agents, autonomous processes or regulatory requirements will develop, but they can assess how readily their integration architecture can adapt. Modernization work may need to address technical debt, simplify platforms and establish common governance while preserving current business processes. For ERP practitioners, the practical question is whether today's integration choices can support new AI use without adding another disconnected layer of systems and controls."
-     ]
-    },
-    "reused": [
-     "gopalan senior director of product management for sap"
-    ]
-   },
    "primary_category": "SAP",
    "published": "2026-12-17T18:29:31+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Integration’s New Role in the AI Era",
-   "updated": "2026-12-18T09:41:02+00:00",
+   "updated": "2026-12-21T09:23:16+00:00",
    "url": "https://erp.today/integrations-new-role-in-the-ai-era/"
   },
   "erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When evaluating finance agents, which matters most in your experience: links to source data, limits on automated actions or access to shared ERP information? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Lensing has added chat, natural-language dashboards and seven finance agents, with source-record links and customer-configured controls.",
-     "headline": "Lensing Adds Seven Finance Agents and Conversational ERP Tools",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Lensing announced chat, seven finance agents and natural-language dashboards for its finance ERP on Dec. 9. The tools are designed to help users ask questions about business data and handle tasks including vendor bills, bank reconciliation and month-end close work. Lensing says customers can set operating limits for the agents.",
-      "The agents cover distinct finance processes. AP Bills Autopilot processes vendor bills and routes exceptions for review; Bank Matching proposes links between bank activity and ledger transactions; and Bank Rules suggests rules for recurring entries. Close Checklist tracks close tasks, while Revenue Checklist identifies items that need attention.",
-      "The Financial Statement Agent and Report Agent respond to plain-language requests for financial statements and board reports. Users can also ask questions through chat or request dashboard views in everyday language. Lensing’s system can present relevant records, narrowed collections of data or ordered accounts of changes, with links to the underlying entries.",
-      "Lensing says chat, custom dashboards and the Financial Statement Agent do not produce financial calculations themselves. Instead, they form defined queries for the company’s database to execute, and users can follow links to the source records to check the answers. Customers configure limits for the other agents, and AP Bills Autopilot cannot release payments without a person doing so.",
-      "The release ties the agents’ reach to Lensing’s underlying system. Accounting and operations run in one environment, with inventory and HR using the same data model. Co-CEO Sandeep Chopra said the system beneath an agent affects what it can do; Lensing says the shared structure lets its chat and agents work with information across the business.",
-      "Lensing targets companies that have outgrown older ERP systems, including businesses operating across multiple entities, countries and revenue models. The company says more than 80% of its customers are replacing an established ERP. One cited customer, Simera, a staffing and professional employer organization company operating in 50 countries, moved from Sage Intacct and went live on Lensing within three months.",
-      "The launch also fits a broader AI roadmap described by Sam Yen, Lensing’s general manager of AI. At SAPinsider Copenhagen 2026 on Nov. 16, Yen outlined stages from chat to vibe coding, development based on written specifications and an enterprise platform. He said many companies remain at the chat stage, using AI for activities such as writing, search and questions, with limited enterprise value resulting.",
-      "Yen’s platform stage includes shared libraries, identity management and audit logging, so AI can focus on generating work specific to a business. Lensing lists Live Sandbox, which allows teams to test ERP changes, including agents, against live production data before those changes reach the books. Its AiSpecify product creates applications from written specifications, matching another stage in Yen’s roadmap.",
-      "For finance and ERP teams, the release puts verification and control alongside automation. Teams assessing the tools can examine whether answers lead back to source data, which actions require human approval and whether agents can use information across finance and operations. Lensing’s stated controls include database-run queries for selected features and a human release step for payments."
-     ]
-    },
-    "reused": []
-   },
+   "headline": "Lensing Adds Seven Finance Agents and Conversational ERP Tools",
    "primary_category": "AI",
    "published": "2026-12-18T21:27:48+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Lensing Adds Chat and Seven AI Agents to Its Finance ERP",
-   "updated": "2026-12-19T09:18:44+00:00",
-   "url": "https://erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp/"
+   "updated": "2026-12-21T09:23:16+00:00",
+   "url": "https://erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp/",
+   "wp_id": 1687
   },
   "erp.today/morning-brew-inc-runs-two-day-close-on-sage-intacct": {
    "draft": {
@@ -1232,44 +1149,12 @@
    "url": "https://erpnews.com/erp-mes-integration-work-order-changes/"
   },
   "erpnews.com/erp-news-magazine-december-2026-issue-66": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Which ERP decisions would you allow an AI agent to make without approval, and which would still need a person to sign off? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "The December edition examines ERP autonomy, AI oversight, customer deployments, migration risks and enterprise software updates.",
-     "headline": "December edition weighs ERP automation against human oversight",
-     "image_theme": "ai",
-     "paragraphs": [
-      "The December 2026 edition brings together 39 executives and technology specialists to consider how much decision-making businesses will hand to enterprise software in 2027. Its central concern is how organizations can set limits on automated actions, from adjusting inventory to handling finance tasks, and decide when a person must review the result. The issue also covers customer implementations, migration risks, research and product announcements.",
-      "An interview with Jeff Davison, Chief Customer Officer at Unanet, looks at why companies replace ERP and CRM systems. Unanet says almost half of its new customers in 2026 came from competing platforms. Davison points to disconnected work, duplicate data entry and doubts about a provider’s ability to support growth as factors in purchasing decisions, and discusses migration, historical data and questions buyers should raise before selecting a vendor.",
-      "The predictions feature explores autonomous ERP in supply chains, manufacturing, retail and project work. Shabbir Dahod of TraceLink expects specialized agents to weigh routes, inventory and customer exposure when disruptions hit. Mark Skelton of Node4 anticipates systems responding to supplier delays by moving inventory, with planners reviewing decisions outside their authority. Other contributors warn that unreliable records and integration problems can impede warehouse automation, while retailers may connect forecasting with purchasing and production scheduling.",
-      "Finance contributors focus on the boundaries of delegation and the quality of underlying information. Jon Fasoli of Sage Intacct says finance leaders can assess adoption by considering which responsibilities they will assign to AI while remaining answerable for reported figures. Research by AvidXchange and Hanover Research found that 78% of 450 surveyed U.S. finance and accounting leaders used AI, but 6% said it was deeply integrated into finance work and decisions. Other predictions cover invoice checks, payment details, revenue accounting and collections.",
-      "The issue also considers AI agents acting for customers and the controls companies may need when those agents interact with business systems. Contributors expect agents to affect product discovery, purchasing, refunds and customer service, while warning that incomplete catalog details or unresolved customer problems can undermine automated interactions. On investment, predictions include demands for measurable results, increased attention to AI operating costs and closer scrutiny of agent identities, permissions and decision records.",
-      "Four customer stories show software in use across different operations. IKEA and Made4net support online order preparation and shelf replenishment for employees at 25 stores in ten countries. French manufacturer DJC uses Infor CloudSuite Industrial to trace costs to machining work and materials. Selected Pirelli suppliers use SAP Business Network to check inventory, orders and shipments, while Vesacons estimates that changes to Azercell’s HR processes save 340 administrative hours each month.",
-      "Research coverage reports Gartner’s forecast that AI assistants in cloud ERP could handle 80% of routine finance transaction work by 2030. Nucleo-commissioned research found that surveyed UK and Ireland teams spent an average of 14.8 hours per week compiling reports by hand. A Boston Consulting Group study of 26 banks found that 8% had comprehensive controls for AI agents. The edition also examines migration costs: CEEC Brazil moved seven legal entities to SAP Cloud ERP in 12 weeks, while Galexis’s S/4HANA deployment was on time but customer ordering took longer to recover than expected.",
-      "Product coverage includes a preview of Copilot Chat in Dynamics 365 Finance and Supply Chain Management, configurable credit reviews from Esker and order simulations in IFS Cloud. The issue also reports that Workday acquired C1.ai, Abacus restored EDI services after a ransomware attack, and SYSPRO agreed to acquire Canadian ERP partner Phoenix Systems. These updates sit alongside the issue’s wider focus on how software changes affect operating processes and oversight.",
-      "For ERP teams, the forecasts make data quality, integration, approval rights and the ability to reverse automated decisions practical areas to examine. Contributors also raise questions about how finance teams verify AI-generated figures and how companies measure the business results of delegated work. The collection presents these as concerns and expectations for 2027, rather than as settled outcomes."
-     ]
-    },
-    "reused": [
-     "boston consulting group study of 26 banks found",
-     "ceec brazil moved seven legal entities to sap",
-     "in dynamics 365 finance and supply chain management",
-     "configurable credit reviews from esker and order simulations"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-17T20:10:36+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "too_old",
    "title": "ERP News Magazine December 2026 – Issue #66",
-   "updated": "2026-12-18T09:44:38+00:00",
+   "updated": "2026-12-21T09:23:16+00:00",
    "url": "https://erpnews.com/erp-news-magazine-december-2026-issue-66/"
   },
   "erpnews.com/esker-synergy-agent-studio-finance": {
@@ -1465,6 +1350,16 @@
    "updated": "2026-12-11T19:29:09+00:00",
    "url": "https://erpnews.com/mignow-mig-station-sap-automation/",
    "wp_id": 1536
+  },
+  "erpnews.com/netsuite-suiteapps-ext-js-december-23": {
+   "headline": "NetSuite Sets Dec. 23 Deadline for SuiteApp Updates",
+   "primary_category": "NetSuite",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "NetSuite Warns Older Versions of Five SuiteApps May Lose Features on Dec. 23",
+   "updated": "2026-12-21T09:22:28+00:00",
+   "url": "https://erpnews.com/netsuite-suiteapps-ext-js-december-23/",
+   "wp_id": 1685
   },
   "erpnews.com/oracle-fusion-migration-starbucks-equifax-nordstrom": {
    "headline": "Oracle Reports Five Customer Moves to Fusion Applications",
@@ -4502,41 +4397,12 @@
    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
   },
   "techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When a provider pauses work for a security review, what information do you need before restarting an affected business project? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Mercor says some customers paused projects during a security review, while the startup investigates an incident it says was contained within 24 hours.",
-     "headline": "Mercor says security review led some clients to pause AI projects",
-     "image_theme": "security",
-     "paragraphs": [
-      "Mercor CEO Brendan Foody says some customers temporarily stopped a limited number of projects with the AI data-labeling startup while they reviewed security following an incident. He expects most of the paused work to restart as early as the week of Dec. 17, but did not identify the customers or projects.",
-      "Foody said the unauthorized activity was contained within 24 hours and Mercor contacted all its customers after discovering it. He did not describe the incident in detail, and Mercor has not said whether any information was accessed or compromised.",
-      "Published reports have named Google and Anthropic among companies that paused work with Mercor. Reports also linked Google’s decision to a cyberattack in late November and said OpenAI may have been affected. An Anthropic spokesperson said the company had no evidence that its AI models or customer data were compromised.",
-      "Mercor has not confirmed which customers paused projects, whether any have resumed work, or whether any relationship has ended. That leaves the scale of the disruption unclear, beyond Foody’s account that only a small portion of projects was temporarily halted.",
-      "The incident puts security reviews and project continuity in focus for organizations using external providers in AI work. For ERP and business software teams considering or managing similar services, the practical questions are whether a provider has notified customers, what systems or data may have been involved, and what conditions must be met before work resumes. Mercor has not provided those details publicly.",
-      "Foody also rejected allegations that Mercor had helped Chinese AI labs produce data from U.S. models. The anonymous account behind the allegations later apologized, said it had falsely claimed to work at Mercor, and acknowledged it had no evidence for the claims.",
-      "Despite that retraction, Mercor will proceed with its earlier decision to end sales to China this month, Foody said. He previously put those sales at less than 1% of company revenue. Mercor has not said whether customer concerns or government officials influenced the decision.",
-      "Foody said the company is adding staff in security operations, detection and response, and is working with cybersecurity firms Palo Alto Networks and Mandiant. Mercor also intends to develop security standards and certifications for the industry, while Foody said he wants to maintain dialogue with Congress and the Trump administration."
-     ]
-    },
-    "reused": [
-     "the company had no evidence that its ai",
-     "decision to end sales to china this month"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-17T20:58:38+00:00",
    "source": "TechCrunch AI",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Mercor acknowledges customers paused projects after security incident",
-   "updated": "2026-12-18T09:47:03+00:00",
+   "updated": "2026-12-21T09:23:48+00:00",
    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   },
   "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": {
@@ -4697,6 +4563,41 @@
    "updated": "2026-12-20T08:32:19+00:00",
    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
   },
+  "techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "updated": "2026-12-21T09:20:50+00:00",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+  },
+  "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "updated": "2026-12-21T09:21:03+00:00",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+  },
+  "techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "updated": "2026-12-21T09:19:54+00:00",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+  },
+  "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "updated": "2026-12-21T09:21:17+00:00",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+  },
+  "techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "US Senate passes new chip export controls",
+   "updated": "2026-12-21T09:23:48+00:00",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -4705,5 +4606,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-20"
+ "last_completed_live_date": "2026-12-21"
 }
