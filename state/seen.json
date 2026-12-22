@@ -576,6 +576,16 @@
    "url": "https://erp.today/cj-freshway-moves-sap-erp-support-to-rimini-street/",
    "wp_id": 1613
   },
+  "erp.today/dynamics-365-agent-budgeting-copilot-credits": {
+   "headline": "Microsoft Sets Task-Based Copilot Credit Billing for Dynamics 365 Agents",
+   "primary_category": "MICROSOFT",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Budgeting for Agents as Task-Based Metering Arrives for Microsoft Dynamics 365",
+   "updated": "2026-12-22T10:12:38+00:00",
+   "url": "https://erp.today/dynamics-365-agent-budgeting-copilot-credits/",
+   "wp_id": 1694
+  },
   "erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january": {
    "headline": "Microsoft to Tie Dynamics 365 Agent Credits to Task Workload",
    "primary_category": "MICROSOFT",
@@ -1105,6 +1115,16 @@
    "updated": "2026-12-08T04:07:43+00:00",
    "url": "https://erpnews.com/datologyai-series-b-enterprise-ai-training/"
   },
+  "erpnews.com/dubai-investments-oracle-fusion-cloud-go-live": {
+   "headline": "Dubai Investments Completes Oracle ERP Rollout for Eight Group Companies",
+   "primary_category": "Oracle Fusion Cloud ERP",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Dubai Investments Goes Live on Oracle Fusion Cloud Across Eight Entities",
+   "updated": "2026-12-22T10:16:09+00:00",
+   "url": "https://erpnews.com/dubai-investments-oracle-fusion-cloud-go-live/",
+   "wp_id": 1696
+  },
   "erpnews.com/erp-mes-integration-work-order-changes": {
    "draft": {
     "banned": [],
@@ -1301,6 +1321,43 @@
    "url": "https://erpnews.com/meadowport-netsuite-implementation-automation/",
    "wp_id": 1635
   },
+  "erpnews.com/measuring-ai-productivity-beyond-time-savings": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When your team introduces AI into an ERP-linked process, which downstream checks do you include when measuring the time gained? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Bitrix24's survey finds many businesses spend part of AI-generated time gains reviewing output, while others do not track the work.",
+     "headline": "Bitrix24 Survey Finds AI Review Work Can Erode Staff Productivity Gains",
+     "image_theme": "ai",
+     "paragraphs": [
+      "More than half of the businesses in Bitrix24’s AI Productivity Paradox Survey spend at least 10% of the time they gain from artificial intelligence checking or correcting its output. A further 28% have not measured that work, leaving them without a full account of how automation affects staff time. The survey was conducted in the second half of 2026.",
+      "Bitrix24 calls the effort spent validating AI output the Verification Tax, and its size differs among respondents. Seventeen percent said review takes less than 10% of the time AI saves, while 31% put it between 10% and 30%. Another 24% said it exceeds 30%, and the remaining 28% do not track the time.",
+      "The labor cost of that work depends partly on which employees perform it, Bitrix24 said. Checking a routine sales entry and reviewing contract terms are not equivalent uses of staff time, even if both are counted as verification. In one illustrative example, a 25-person team saves four hours per employee each week, but spends 30% of that time checking AI output.",
+      "That example amounts to 30 hours of review per week. At an assumed employment cost of $55 an hour over 48 working weeks, Bitrix24 calculates the annual value of that staff time at $79,200. The calculation represents time assigned to verification; whether it becomes a lower operating expense depends on how the company uses the capacity.",
+      "The findings have implications for ERP-linked processes where an AI-generated record can affect other departments. A distributor, for instance, may capture a customer's requested Friday delivery date from a call, but still need to check stock, existing reservations, incoming supply, warehouse timing and transport before confirming it. Treating the request as an approved commitment could create problems beyond the sales interaction.",
+      "Bitrix24 offers CRM features that put a human check into some AI-assisted tasks. Its CoPilot assistant can transcribe calls, summarize discussions and fill supported CRM fields; when a field already has data, it suggests a change for an employee to consider. Staff can consult the transcript before accepting an update, and configurable workflows can send estimates to supervisors for approval.",
+      "The survey also found that 49% of respondents already let AI make some decisions without advance human approval. Across all participants, 33% said they inspect decisions after they are made, 9% said they undo decisions when an explanation is unavailable, and 7% use rules set in advance. Bitrix24 said roughly two-thirds of businesses that delegate some decisions rely on retrospective checks.",
+      "Respondents identified several risks associated with AI use. The leading concern, at 35%, was uncertainty about whether AI reduces work or shifts it to other employees; 27% were concerned that agents might act faster than staff can spot errors, and an equal share cited unauthorized AI use by employees. Eleven percent pointed to difficulty giving customers an account of AI decisions.",
+      "For ERP, finance and operations teams, the survey points to measuring work across a transaction rather than only at the point where AI is used. Bitrix24's example of 100 weekly orders starts with AI cutting sales documentation from 12 minutes to two minutes per order, a gain of nearly 17 hours for that department. If order specialists then spend four extra minutes per transaction resolving discrepancies, the net time recovered across both groups is 10 hours a week.",
+      "Teams can compare the manual process with the AI-assisted one by recording time spent preparing information, validating it, handling exceptions and correcting completed transactions. They can also assess what review prevents, such as an incorrect discount, an unworkable delivery promise or a duplicate payment. Bitrix24 said these measures can help businesses assess AI plans as they prepare technology investments for 2027."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-21T13:31:32+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Measuring AI Productivity Beyond Time Savings",
+   "updated": "2026-12-22T10:14:07+00:00",
+   "url": "https://erpnews.com/measuring-ai-productivity-beyond-time-savings/"
+  },
   "erpnews.com/microsoft-copilot-chat-dynamics-365-erp": {
    "draft": {
     "banned": [],
@@ -1485,44 +1542,12 @@
    "url": "https://erpnews.com/salesforce-google-geminiforce-crm-integration/"
   },
   "erpnews.com/sam-turner-sons-orderwise-erp-agr-inventory": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How do you balance seasonal buying against the risk of tying up cash and warehouse space in slow-moving stock? Share your experience in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Sam Turner & Sons has reduced preseason purchases and freed warehouse space by linking AGR demand forecasts with its Orderwise ERP.",
-     "headline": "Sam Turner & Sons curbs seasonal buying with AGR forecasts linked to Orderwise",
-     "image_theme": "supply_chain",
-     "paragraphs": [
-      "Sam Turner & Sons has cut preseason purchasing and made more warehouse space available after connecting AGR’s demand forecasting platform with its Orderwise ERP system. The North Yorkshire agricultural retailer is the first customer to use the combined offering from AGR and Orderwise, which is part of Forterro. The companies announced the implementation on December 9.",
-      "The business runs four stores in northern England and has expanded its e-commerce operation. As online sales grew, warehouse capacity came under pressure: slower-selling goods took up storage room while other products were often unavailable. Seasonal buying adds another planning challenge because purchases in some categories can shape stock holdings for a full year.",
-      "Orderwise remains the retailer’s operational system for transactions, inventory and sales information. AGR takes ERP data and uses it to forecast demand, estimate stock requirements and recommend replenishment. The addition gives buyers a way to assess the needs of each location when considering purchases, using sales patterns and seasonality recorded in Orderwise.",
-      "Goodwin, Sam Turner & Sons’ e-commerce manager, described how the planning process can change when a store requests additional stock. A request for 100 units to cover two months, for example, could be checked against AGR’s forecast and show that no further supply is needed for that period. The company said this approach has reduced the size of its preseason orders.",
-      "The integration documentation for the standard connector lists historical sales and stock by product and location among the information it can exchange. It also covers open sales orders, customer commitments, outstanding purchase orders and expected deliveries. Stock movements between locations, supplier records and product records are included as well.",
-      "AGR selects a forecasting model for each item and bases replenishment recommendations on projected demand, supplier lead times and safety stock requirements. Buyers can focus on exceptions that need review, while retaining authority over purchasing decisions. After approval, purchase orders are sent back to Orderwise for processing.",
-      "Sam Turner & Sons said its purchasing team was able to begin assessing individual suppliers once its data was available in AGR. The retailer has committed less capital to preseason stock and gained warehouse capacity through the integration. The companies did not provide a percentage reduction in inventory, a figure for working capital released or details on any change in product availability.",
-      "For Orderwise, working with a specialist planning provider was a response to the demands of managing multiple suppliers, product combinations, international shipments and stock across locations. Carrie Tallett, Orderwise’s senior product manager, said the company assessed the time needed to develop comparable forecasting functions internally before choosing a partner.",
-      "The combined offering is aimed at retailers, wholesalers and distributors with at least £5 million in annual revenue and about £500,000 or more in inventory. ERP teams assessing a similar setup can see how the division of work operates here: Orderwise holds the operational records, while AGR produces forecasts and recommendations for buyers to review. The final purchasing decision stays with the retailer’s team."
-     ]
-    },
-    "reused": [
-     "retailer is the first customer to use the",
-     "customer commitments outstanding purchase orders and expected deliveries",
-     "demand supplier lead times and safety stock requirements",
-     "managing multiple suppliers product combinations international shipments and"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-18T15:36:20+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Sam Turner & Sons Cuts Inventory with Orderwise ERP and AGR",
-   "updated": "2026-12-19T09:16:14+00:00",
+   "updated": "2026-12-22T10:19:35+00:00",
    "url": "https://erpnews.com/sam-turner-sons-orderwise-erp-agr-inventory/"
   },
   "erpnews.com/sap-ai-agents-japan": {
@@ -1531,6 +1556,16 @@
    "title": "SAP Begins AI Agent Rollout in Japan, Shows How Finance Teams Can Control S/4HANA Clearing",
    "updated": "2026-12-06T07:39:18+00:00",
    "url": "https://erpnews.com/sap-ai-agents-japan/"
+  },
+  "erpnews.com/sap-btp-management-cloud-erp-project-staffing": {
+   "headline": "SAP Moves Project Resource Management Infrastructure to Its BTP Account",
+   "primary_category": "SAP",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "SAP Takes Over BTP Management for Cloud ERP Project Staffing",
+   "updated": "2026-12-22T10:10:01+00:00",
+   "url": "https://erpnews.com/sap-btp-management-cloud-erp-project-staffing/",
+   "wp_id": 1689
   },
   "erpnews.com/sap-cloud-erp-private-alibaba-cloud-china": {
    "headline": "SAP's Private ERP Edition Becomes Available Through Alibaba Cloud in China",
@@ -2186,6 +2221,13 @@
    "updated": "2026-12-08T04:05:10+00:00",
    "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
   },
+  "news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+   "updated": "2026-12-22T10:12:38+00:00",
+   "url": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/"
+  },
   "news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise": {
    "source": "SAP News",
    "status": "blocked_by_robots",
@@ -2220,6 +2262,13 @@
    "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/"
+  },
+  "news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning": {
+   "source": "SAP News",
+   "status": "blocked_by_robots",
+   "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+   "updated": "2026-12-22T10:10:01+00:00",
+   "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
   },
   "news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge": {
    "source": "SAP News",
@@ -2415,6 +2464,16 @@
    "updated": "2026-12-20T08:33:46+00:00",
    "url": "https://www.sage.com/en-us/blog/dental-practice-overhead-by-location-staffing-decisions/",
    "wp_id": 1643
+  },
+  "sage.com/en-us/blog/dental-service-organization-structure-finance": {
+   "headline": "How DSO finance teams can prepare for growth in locations and entities",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Dental service organization structure: the finance view",
+   "updated": "2026-12-22T10:17:31+00:00",
+   "url": "https://www.sage.com/en-us/blog/dental-service-organization-structure-finance/",
+   "wp_id": 1698
   },
   "sage.com/en-us/blog/ehr-general-ledger-reconciliation-behavioral-health": {
    "headline": "Behavioral health providers need clear rules for monthly revenue close",
@@ -4598,6 +4657,217 @@
    "updated": "2026-12-21T09:23:48+00:00",
    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
   },
+  "techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "updated": "2026-12-22T10:20:15+00:00",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+  },
+  "techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "updated": "2026-12-22T10:13:39+00:00",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+  },
+  "techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Where could AI-generated 3D models fit into your design or planning work, and what review would they need before use? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Anthropic's Sonnet 5.6 and Opus 5.6 add 3D Build, a feature for creating, editing, sharing and exporting object models.",
+     "headline": "Anthropic brings editable 3D modeling to Sonnet and Opus 5.6",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Anthropic has released Sonnet 5.6 and Opus 5.6, adding a way for Claude to create editable 3D models. The release follows the launch of the 5.5 versions in September, about three months earlier.",
+      "Anthropic says the models performed better than their predecessors on benchmarks for coding and legal work. It has also added safeguards for tasks involving cybersecurity, biology, cryptography research and LLM pretraining. Prices for both models are unchanged.",
+      "The 3D feature uses an artifact called 3D Build. Claude can create a model of an object that users can edit, share or export to a standalone CAD program. The format joins the artifacts already available for items such as spreadsheets and slide decks.",
+      "Anthropic presents 3D Build as a formal way to handle requests that could previously have caused problems, rather than an entirely new ability. The distinction matters: the release provides a defined workflow for generating and working with 3D objects.",
+      "Unity Technologies tested a prerelease version of Opus 5.6 by creating a real-time model of its Montreal office. Anthropic said the model drew on several data sources and was refined through repeated iterations. The company also said the work involved designing code systems to handle the model's complexity.",
+      "Anthropic sees possible uses in designing household objects for 3D printing and in construction planning. One example it described was a printable, moving winged unicorn, with visible gears and no motors. The example points to the kind of object users can ask Claude to model, rather than a reported customer deployment.",
+      "The release may put pressure on established CAD providers such as Autodesk, but the source does not establish that the new capability can replace specialized tools. Anthropic's account of an early test shows one use, while comparisons with dedicated CAD software remain unresolved.",
+      "For ERP teams involved in product design or construction planning, the features to assess are model editing, sharing and export to standalone CAD software. Teams will also need to judge how the output performs against specialist tools in their own work; the release provides no broader comparison."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-21T19:30:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "updated": "2026-12-22T10:22:07+00:00",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+  },
+  "techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": {
+   "draft": {
+    "banned": [
+     "harness"
+    ],
+    "data": {
+     "call_to_action": "Which matters most when your team evaluates shared agents: model choice, visibility into their work, or control over who can use them? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Earendil launched Pi Roam for collaborative, remote use of AI agents and announced a $25 million seed round.",
+     "headline": "Earendil introduces shared access for its Pi agents",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Earendil has introduced Pi Roam, a service for teams to create, share and use AI agents together. It lets users reach long-running agents remotely and work with them cooperatively. The Vienna-based company also announced a $25 million seed round led by USV, Accel and Balderton, saying it will use the funding to grow its team and develop a business around its open source software.",
+      "Pi is an open source harness for working with large language models. A harness provides the tools and context through which people use a model. Mario Zechner created Pi to be minimal and customizable, then joined Earendil with the software in April 2026. The project has attracted users interested in choosing among models and adjusting how they work with them.",
+      "The agent tool OpenClaw was built around Pi, and its creator, Peter Steinberger, is an angel investor in Earendil. A Databricks study conducted in the summer ranked Pi among the more effective harnesses across several language models, and the software has also scored well on current benchmarks. Shopify CEO Tobi Lutke has praised it, while DeepSeek, Cloudflare, Vercel and Hugging Face use Pi, and Microsoft, Salesforce, Nvidia and Adobe have added it to their platforms.",
+      "Earendil's case for enterprise use includes model choice, visibility into agent activity and potential cost savings. A recent study cited by the company compared Pi with Claude Code on coding tasks using the same model. It found Claude Code cost twice as much, with no statistically significant difference in task success rates. The study's result concerns those tasks and should not be treated as a general cost comparison across every use.",
+      "Pi Roam is intended to let people work with agents and temporary applications as a group. Earendil uses it internally to coordinate agents, including a bot that sorts reported software issues. In another project, colleagues used a shared glyph editor to work on a font together, then kept the resulting files rather than maintaining a permanent editor. The company applied a similar approach to a web page development project.",
+      "The examples also include a simple first-person shooter game made by an Earendil engineer for colleagues. When someone proposed a new player boost, the team could ask for the change and have everyone receive it after refreshing. These projects illustrate the company's approach: create a tool for a current task, collaborate through it, and stop using it when the task is over.",
+      "Pi Roam follows Pi Durable, which Earendil released in October to support agents that run for longer periods. CEO Colin Daymond Hanna said Pi Durable is downloaded 2.4 million times a week. Pi remains free to download and use, while Earendil sells Radius, an infrastructure service that includes paid inference and related services. The company is a public benefit corporation.",
+      "For ERP teams considering agent software, Pi Roam raises practical questions about shared access, permissions and the ability to change models. The source describes different roles and permissions within the service, but gives no details about ERP integrations or controls for enterprise deployments. Teams can watch how Earendil develops those capabilities and how its paid infrastructure service relates to the open source software."
+     ]
+    },
+    "reused": [
+     "a 25 million seed round led by usv",
+     "its creator peter steinberger is an angel investor",
+     "downloaded 2 4 million times a week pi"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-21T17:00:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "updated": "2026-12-22T10:18:13+00:00",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+  },
+  "techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "updated": "2026-12-22T10:13:23+00:00",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+  },
+  "techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "updated": "2026-12-22T10:19:35+00:00",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+  },
+  "techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": {
+   "headline": "Nadella urges AI labs to invest more in cyber defense",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "updated": "2026-12-22T10:11:11+00:00",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "wp_id": 1691
+  },
+  "techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How should security teams weigh access to more capable cyber models against uncertainty about price and program eligibility? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "OpenAI has released GPT-6.2 Cyber for selected defenders and says it will loosen model restrictions for cybersecurity work.",
+     "headline": "OpenAI launches GPT-6.2 Cyber for selected security teams",
+     "image_theme": "security",
+     "paragraphs": [
+      "OpenAI has introduced GPT-6.2 Cyber, a model for selected teams in Daybreak Red, its program for vetted cybersecurity defenders. The company is also easing limits on how security professionals can use its existing models, responding to complaints that restrictions have made them less useful for defensive work.",
+      "OpenAI reported that GPT-6.2 Cyber performed better than several competing models in ExploitBench Plus. The test measures whether a model can use a known software flaw to create a working attack against part of the Chrome browser. OpenAI did not provide independent verification of the result in the information it shared.",
+      "The company says the model can complete work with little human direction. OpenAI also said an earlier version uncovered multiple vulnerabilities in a major mobile operating system. It reported that GPT-6.2 Cyber and GPT-6.3 Astra each identified Windows kernel flaws associated with estimated bounty values above $1 million on DeepBinary.",
+      "The release comes as security teams contend with a rise in exploit attempts enabled by large language models. Organizations responsible for protecting critical information have raised concerns about the cost of responding to those threats. JPMorgan CEO Jamie Dimon was reported to have compared paying AI companies for protection with buying fire safety equipment from the people starting fires.",
+      "OpenAI said it will admit more organizations to Daybreak Blue, a lower-tier security partnership, and relax limits that have kept experts from using its models to strengthen online defenses. Security professionals have raised the issue as attackers can use open-weight models that may be less capable but impose fewer limits on their use. The change is intended to give defenders more room to use OpenAI models for security work.",
+      "GPT-6.2 Cyber is intended to help with red-teaming, a practice in which teams simulate attacks to find weaknesses. OpenAI said GPT-6.3 Astra typically declines this kind of work. The update therefore changes the scope of defensive tasks the company says its models can support, while access to GPT-6.2 Cyber remains limited to selected Daybreak Red participants.",
+      "OpenAI also plans a Daybreak for Cryptography pilot, giving a hand-picked group of researchers access to advanced models. The plan follows disputes over tighter limits on cryptography research after frontier AI companies made broad, unclear announcements about discoveries. Researchers who object to those limits argue that open research allows more scrutiny and supports safer outcomes.",
+      "Pricing for GPT-6.2 Cyber remains undisclosed. OpenAI's benchmark data showed the model used twice as many tokens as GPT-6.3 Astra in the ExploitBench Plus evaluation, a detail that may matter to organizations assessing costs. In September, OpenAI pledged $1 billion in subsidized Daybreak access for under-resourced defenders, including critical infrastructure operators, but has not said how much of that funding has been used."
+     ]
+    },
+    "reused": [
+     "uncovered multiple vulnerabilities in a major mobile operating",
+     "used twice as many tokens as gpt 6",
+     "in september openai pledged 1 billion in subsidized"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-21T21:35:40+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "updated": "2026-12-22T10:21:36+00:00",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+  },
+  "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "updated": "2026-12-22T10:20:45+00:00",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When considering an outside AI partnership, which matters most to your ERP team: control of data, intellectual property terms, cost or independent evaluation? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "OpenAI's Voyager program offers selected organizations access to GPT-Ada for difficult projects, with pricing and intellectual property terms still unclear.",
+     "headline": "OpenAI launches Voyager access program for unreleased GPT-Ada model",
+     "image_theme": "ai",
+     "paragraphs": [
+      "OpenAI has introduced Voyager, a program that gives selected companies and research organizations access to GPT-Ada, an unreleased model. The company is seeking partners with difficult projects that have been considered too costly or time-consuming to tackle, particularly when teams can bring distinctive data to the work. The program is not described as a general release of the model.",
+      "OpenAI says the work is intended to test the model on challenges that current systems have not handled well. AI labs are looking for harder tasks as established benchmarks become less useful for distinguishing the newest models. For prospective partners, Voyager offers a way to try GPT-Ada on a specific project rather than relying only on public model access.",
+      "Early participants include chipmaker AMD, e-commerce platform Shopify and Epic Games. Their involvement shows the program is open to organizations from different sectors, but OpenAI has not outlined the intellectual property terms that will govern the collaborations. That leaves unanswered questions for any company weighing what it can share and how resulting work may be used.",
+      "Enterprise participants will pay based on token use, although OpenAI has not released prices. Other participants can discuss costs individually. ERP teams considering a project would need to establish whether its problem fits the program and account for both the usage-based charge and the absence of published pricing before estimating a budget.",
+      "OpenAI has described GPT-Ada working on semiconductor design and kernel programming. In a test based on SemiAnalysis benchmarks, improved chip software was projected to reduce a $100 million hardware bill to $28 million for the same traffic, with the result dependent on the target generation speed. This was presented as a benchmark-based estimate, not a reported saving from a completed customer deployment.",
+      "The company also described the model simulating realistic situations and controlling robots through complex tasks. OpenAI researcher Noam Brown reported that he asked GPT-Ada to create a poker bot, a task involving substantial computation that he had studied as a graduate student. Brown said the model produced a betting strategy he had previously considered unworkable, which he viewed as evidence of its capabilities.",
+      "GPT-Ada recorded the highest score so far on the Vals RSI index, which aims to measure how well deep-learning models can conduct AI research. OpenAI also reported strong results on internal tests of alignment with users. The company does not appear to have made the model available to independent evaluators for tests of alignment or evasiveness, leaving outside assessment limited.",
+      "The program arrives as AI labs weigh broader access against safety and competitive concerns. Anthropic has restricted some research uses of its public models, drawing complaints from users in those fields, while it has separately started a biology collaboration based on research questions proposed by Claude. For ERP practitioners, Voyager's immediate relevance is the chance to explore difficult business problems, alongside unresolved questions about project costs, data and intellectual property."
+     ]
+    },
+    "reused": [
+     "chipmaker amd e commerce platform shopify and epic"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-21T18:05:35+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "updated": "2026-12-22T10:14:55+00:00",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+  },
+  "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "updated": "2026-12-22T10:18:59+00:00",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+  },
+  "techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "updated": "2026-12-22T10:22:43+00:00",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -4606,5 +4876,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-21"
+ "last_completed_live_date": "2026-12-22"
 }
