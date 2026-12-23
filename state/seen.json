@@ -576,6 +576,42 @@
    "url": "https://erp.today/cj-freshway-moves-sap-erp-support-to-rimini-street/",
    "wp_id": 1613
   },
+  "erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When consolidating finance across legal entities, which integration or reporting issue has required the most attention in your experience? Share your view in the comments.",
+     "categories": [
+      "Oracle Fusion Cloud ERP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Dubai Investments has completed a Mastek-led Oracle Fusion Cloud rollout covering finance, supply chain and procurement across eight legal entities.",
+     "headline": "Dubai Investments Consolidates Eight Entities on Oracle Fusion ERP",
+     "image_theme": "finance",
+     "paragraphs": [
+      "Dubai Investments has completed a rollout of Oracle Fusion Cloud for eight legal entities, with Mastek serving as implementation partner. The platform covers finance, supply chain and procurement at the United Arab Emirates investment company. Its holdings include Dubai Investments Park.",
+      "Mastek said the phased project replaced separate systems and put the participating business units under shared operating rules. The finance deployment spans the general ledger, payables, receivables, cash management, fixed assets, tax and intercompany processing. The announcement did not provide a project cost or a specific date for the system’s launch.",
+      "Intercompany processing handles transactions between entities in a group and supports their reconciliation and elimination during consolidation. For an organization operating through multiple legal entities, the project brings those activities into the broader finance system. Mastek said the new arrangement gives the group a unified view of financial information and improves controls.",
+      "The implementation also included Oracle Integration Cloud, an upgrade to Dubai Investments’ property management and customer relationship management applications, and more than 25 custom reports. Those specialized applications remain in use alongside Oracle Fusion Cloud. Mastek did not identify which systems are connected through the integration work or explain how data moves between them.",
+      "Dubai Investments CIO Joydeep Roy said the shared cloud environment has improved financial visibility and governance. He also described it as a platform that can accommodate changing business needs. Mastek’s Surya Nunna said the project supported the company’s IPO-readiness goals, but the announcement did not set out those goals or the work involved.",
+      "The scope places finance at the center of a broader deployment that includes supply chain and procurement. The company has not described the specific processes covered in those areas, so the announcement does not show how much of their work changed. It does confirm that eight legal entities are now using one ERP system rather than the fragmented arrangements Mastek said existed before.",
+      "Mastek has built its Oracle practice over time, including through a 2020 agreement to acquire Evosys. The Dubai Investments project adds a multi-entity customer example in the Middle East, where Mastek said it is strengthening its presence. The announcement presents the work as an Oracle transformation led by the integrator, without disclosing the project’s duration or implementation timetable.",
+      "For ERP teams considering a similar consolidation, the disclosed scope highlights the importance of entity structure, intercompany activity and reporting. A shared system can give group leaders a common financial view, while the applications used for specialized operations may remain in place. The quality and ownership of integrations matter when those applications continue to supply or use information alongside ERP.",
+      "Teams assessing the result should also distinguish between stated outcomes and details that have not been published. Mastek reported stronger controls and reporting prepared for audit, but gave no examples of control changes or report content. It also did not name the connected applications, quantify benefits or say whether further rollout work is planned."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "Oracle Fusion Cloud ERP",
+   "published": "2026-12-22T15:29:14+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Dubai Investments Goes Live on Oracle Fusion Cloud With Mastek",
+   "updated": "2026-12-23T09:09:33+00:00",
+   "url": "https://erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek/"
+  },
   "erp.today/dynamics-365-agent-budgeting-copilot-credits": {
    "headline": "Microsoft Sets Task-Based Copilot Credit Billing for Dynamics 365 Agents",
    "primary_category": "MICROSOFT",
@@ -688,6 +724,48 @@
    "url": "https://erp.today/infor-details-governed-case-management-for-high-risk-council-matters/",
    "wp_id": 1471
   },
+  "erp.today/informatica-expands-ai-agents-access-to-governed-data-on-aws": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your team check that an AI agent is using governed ERP data with the right access permissions? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Informatica has connected its governance and master data services with AWS agent tools, while leaving ERP coverage and permission handling for teams to verify.",
+     "headline": "Informatica adds AWS agent connections to its governance and master data tools",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Informatica, part of Salesforce, has added and expanded connections that let AI agents built on Amazon Web Services (AWS) use its data governance and master data services. The company announced the changes at AWS re:Invent. The new options include generally available tools for AWS Quick, Amazon Bedrock AgentCore and AWS Agent Registry, plus a preview integration for Kiro.",
+      "The connections use Model Context Protocol (MCP), a way for AI applications to locate and call external tools and data. Informatica’s MCP servers connect agents to Cloud Data Governance and Catalog and Master Data Management. Agents can use them to find governed information across business areas, retrieve answers from catalog-listed datasets and identify relationships among records.",
+      "AWS Agent Registry is a catalog where teams can find and reuse approved agents and tools. Informatica’s listing there entered preview for U.S. regions in May. The company said its MCP servers were already generally available in AWS Quick for U.S. customers.",
+      "An Informatica plugin for AWS Quick brings the same data context to business users. The Kiro integration, which remains in preview, is intended to let developers build data integration pipelines within their coding workflow. Informatica also opened a cloud point of delivery in India, giving customers there an option to run its services nearer to their data.",
+      "For ERP teams, a key use case is access to governed master data. Informatica Master Data Management can manage records held across systems, including SAP S/4HANA, SAP ECC and non-SAP customer software. An AWS-based agent could consult governed supplier or product records rather than relying on a copy held in one individual application.",
+      "That use case depends on data preparation that the new connections do not replace. Records still need to be matched, definitions aligned and datasets entered in the catalog before an agent can draw on them. The announcement does not identify a direct connection to an ERP system, so teams will need to establish which ERP data their existing Informatica environment covers.",
+      "Access controls also need attention. Informatica has identified unverified user authorization as a risk for AI agents, but the announcement does not detail how a person’s permissions apply to an MCP request. Teams should determine which identity and access rules govern agent requests, and what activity is recorded, before connecting agents to live business information.",
+      "The release links AWS tools for building and managing agents with Informatica services that organize and govern enterprise data. For ERP practitioners, the practical questions are whether the relevant records are already governed and cataloged, and how access will be checked when an agent requests them. The announcement provides no further detail on ERP-specific connections or permission handling."
+     ]
+    },
+    "reused": [
+     "ai agents built on amazon web services aws",
+     "for aws quick amazon bedrock agentcore and aws",
+     "cloud data governance and catalog and master data",
+     "developers build data integration pipelines within their coding",
+     "workflow informatica also opened a cloud point of",
+     "sap s 4hana sap ecc and non sap"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-22T15:21:56+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Informatica Expands AI Agents’ Access to Governed Data on AWS",
+   "updated": "2026-12-23T09:04:44+00:00",
+   "url": "https://erp.today/informatica-expands-ai-agents-access-to-governed-data-on-aws/"
+  },
   "erp.today/integrations-new-role-in-the-ai-era": {
    "primary_category": "SAP",
    "published": "2026-12-17T18:29:31+00:00",
@@ -707,6 +785,16 @@
    "updated": "2026-12-21T09:23:16+00:00",
    "url": "https://erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp/",
    "wp_id": 1687
+  },
+  "erp.today/microsoft-moves-quantum-safe-target-up-to-end-of-2027": {
+   "headline": "Microsoft Brings Forward Cryptography Upgrade Goal to 2027",
+   "primary_category": "MICROSOFT",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Microsoft Moves Quantum-Safe Target Up to End of 2027",
+   "updated": "2026-12-23T09:01:15+00:00",
+   "url": "https://erp.today/microsoft-moves-quantum-safe-target-up-to-end-of-2027/",
+   "wp_id": 1730
   },
   "erp.today/morning-brew-inc-runs-two-day-close-on-sage-intacct": {
    "draft": {
@@ -905,6 +993,16 @@
    "url": "https://erp.today/sap-maps-ai-tools-across-s-4hana-migration-phases/",
    "wp_id": 1527
   },
+  "erp.today/sap-plans-pigment-acquisition": {
+   "headline": "SAP Pursues Pigment Deal to Bring Planning Closer to Business Operations",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "SAP Plans Pigment Acquisition to Connect Planning With Execution",
+   "updated": "2026-12-23T08:58:41+00:00",
+   "url": "https://erp.today/sap-plans-pigment-acquisition/",
+   "wp_id": 1726
+  },
   "erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions": {
    "headline": "SAP weighs workforce cuts as it links AI gains to a new operating model",
    "source": "ERP Today",
@@ -1036,6 +1134,47 @@
    "url": "https://erpnews.com/appficiency-uk-renewables-netsuite/",
    "wp_id": 1475
   },
+  "erpnews.com/aps-software-erp-mrp-integration-2027-buyers-guide": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How quickly does your plant need an ERP order change to reach scheduling and return as a revised date? Share your experience in the comments.",
+     "categories": [
+      "SAP S/4HANA"
+     ],
+     "category_confidence": "low",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Manufacturers comparing APS products should test ERP coverage, data-transfer timing, MRP hand-offs and shop-floor links before choosing a system.",
+     "headline": "APS Buyers Urged to Verify ERP Data Flows and Shop-Floor Connections",
+     "image_theme": "manufacturing",
+     "paragraphs": [
+      "Manufacturers assessing advanced planning and scheduling software should test how each product exchanges data with ERP and connects with shop-floor operations, rather than relying on a list of supported systems. Eyelit APS is presented as one option, with Eyelit Technologies stating it connects with SAP, Oracle, Infor and other ERP systems. The product shares a data model with Eyelit MES, allowing work-in-progress, downtime and other production changes to feed into scheduling updates, according to the company.",
+      "APS products generally fall into three groups: those that share a data model with an execution system, those built into an ERP, and standalone tools connected through interfaces such as APIs, database links, files or middleware. The groups can overlap. A key distinction is where planning data sits: within one ERP or in a separate application that may connect to more than one ERP.",
+      "Buyers should confirm which ERP products and releases a vendor supports, and who maintains the connection when an ERP is upgraded. A connection described simply as support for SAP may involve SAP ECC, SAP S/4HANA or both, and the implementation work can differ. A demonstration using the manufacturer’s own data can show whether an order change reaches the schedule and whether the revised completion date returns to ERP.",
+      "The data exchange should also match the plant’s response requirements. Routings and work-center details may be suitable for daily transfers, while order changes and goods receipts may need to reach the schedule within an hour. Buyers can ask which information moves through a native connector, an API, middleware or a file, and how often each transfer runs.",
+      "The hand-off between MRP and APS needs clear boundaries. In most plants, MRP remains in ERP and determines what to make or buy; APS uses those orders to sequence work across machines, lines and crews. Buyers should ask what the APS receives, such as planned orders, purchase orders and expected receipts, and what it can send back, including dates, order splits or sequence changes. They should also establish which system controls each field.",
+      "Shop-floor information is another test. Manufacturers can ask how work-in-progress, completed jobs and downtime reach the schedule, and how long the transfer takes. The guide frames this connection as a bridge between ERP, which ISA-95 classifies as Level 4, and manufacturing operations at Level 3. Hosting also matters: cloud, on-premises and hybrid deployments can require different network paths and security reviews, especially at air-gapped plants.",
+      "A change to a customer order illustrates why transfer timing matters. If an order moves forward, ERP must send the change to APS, which can resequence affected work around setup requirements and available labor before returning a revised date. A nightly file could delay that answer until the next day; plants that need to confirm dates within minutes can assess API or event-based links, while daily confirmation may fit scheduled files.",
+      "Eyelit Technologies says Eyelit APS schedules around capacity, materials, setups and business rules, and can replan when demand or supply changes while limiting disruption to the existing schedule. The company says users can configure how much change is allowed. Eyelit APS offers Available-to-Promise and Capable-to-Promise in batch and real-time modes, with the real-time module connected to the order management system. The product can run on AWS, Microsoft Azure, Google Cloud or on premises, including in air-gapped environments.",
+      "For ERP teams, the practical next step is to test a complete order-change round trip and review the permitted write-backs, transfer timing and failure-handling process with each vendor. The choice should reflect how quickly the plant needs new dates and how directly shop-floor conditions must affect the plan. The guide positions those requirements, along with ERP coverage and MRP ownership, as key factors in selecting an APS."
+     ]
+    },
+    "reused": [
+     "with sap oracle infor and other erp systems",
+     "and downtime reach the schedule and how long",
+     "available to promise and capable to promise in",
+     "batch and real time modes with the real"
+    ]
+   },
+   "primary_category": "SAP S/4HANA",
+   "published": "2026-12-22T17:39:44+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "Which APS Software Integrates Best With Your ERP and MRP? A 2027 Buyer’s Guide",
+   "updated": "2026-12-23T09:05:33+00:00",
+   "url": "https://erpnews.com/aps-software-erp-mrp-integration-2027-buyers-guide/"
+  },
   "erpnews.com/azercell-sap-successfactors-hr-automation": {
    "primary_category": "SAP",
    "published": "2026-12-13T21:43:09+00:00",
@@ -1071,6 +1210,16 @@
    "updated": "2026-12-15T22:00:14+00:00",
    "url": "https://erpnews.com/ceec-brazil-sap-cloud-erp-12-weeks/",
    "wp_id": 1585
+  },
+  "erpnews.com/cognizant-openai-oracle-finance-workflows": {
+   "headline": "Cognizant Service Extends Oracle Finance Automation With OpenAI Models",
+   "primary_category": "Oracle Fusion Cloud ERP",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Cognizant Brings OpenAI Models to Five Oracle Finance Workflows",
+   "updated": "2026-12-23T09:07:33+00:00",
+   "url": "https://erpnews.com/cognizant-openai-oracle-finance-workflows/",
+   "wp_id": 1734
   },
   "erpnews.com/datologyai-series-b-enterprise-ai-training": {
    "draft": {
@@ -1311,6 +1460,16 @@
    "updated": "2026-12-18T09:46:09+00:00",
    "url": "https://erpnews.com/manual-reporting-enterprise-software-ai-data-readiness/"
   },
+  "erpnews.com/marketup-pix-reconciliation-retail-erp": {
+   "headline": "MarketUP and OKTO Connect Pix Payments With Retail Sales Records",
+   "primary_category": "SAGE",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "MarketUP Plans Real-Time Pix Reconciliation in Its Retail ERP",
+   "updated": "2026-12-23T09:08:48+00:00",
+   "url": "https://erpnews.com/marketup-pix-reconciliation-retail-erp/",
+   "wp_id": 1736
+  },
   "erpnews.com/meadowport-netsuite-implementation-automation": {
    "headline": "Meadowport secures $3.5 million for AI-assisted NetSuite delivery",
    "primary_category": "NetSuite",
@@ -1322,41 +1481,15 @@
    "wp_id": 1635
   },
   "erpnews.com/measuring-ai-productivity-beyond-time-savings": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When your team introduces AI into an ERP-linked process, which downstream checks do you include when measuring the time gained? Share your experience in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Bitrix24's survey finds many businesses spend part of AI-generated time gains reviewing output, while others do not track the work.",
-     "headline": "Bitrix24 Survey Finds AI Review Work Can Erode Staff Productivity Gains",
-     "image_theme": "ai",
-     "paragraphs": [
-      "More than half of the businesses in Bitrix24’s AI Productivity Paradox Survey spend at least 10% of the time they gain from artificial intelligence checking or correcting its output. A further 28% have not measured that work, leaving them without a full account of how automation affects staff time. The survey was conducted in the second half of 2026.",
-      "Bitrix24 calls the effort spent validating AI output the Verification Tax, and its size differs among respondents. Seventeen percent said review takes less than 10% of the time AI saves, while 31% put it between 10% and 30%. Another 24% said it exceeds 30%, and the remaining 28% do not track the time.",
-      "The labor cost of that work depends partly on which employees perform it, Bitrix24 said. Checking a routine sales entry and reviewing contract terms are not equivalent uses of staff time, even if both are counted as verification. In one illustrative example, a 25-person team saves four hours per employee each week, but spends 30% of that time checking AI output.",
-      "That example amounts to 30 hours of review per week. At an assumed employment cost of $55 an hour over 48 working weeks, Bitrix24 calculates the annual value of that staff time at $79,200. The calculation represents time assigned to verification; whether it becomes a lower operating expense depends on how the company uses the capacity.",
-      "The findings have implications for ERP-linked processes where an AI-generated record can affect other departments. A distributor, for instance, may capture a customer's requested Friday delivery date from a call, but still need to check stock, existing reservations, incoming supply, warehouse timing and transport before confirming it. Treating the request as an approved commitment could create problems beyond the sales interaction.",
-      "Bitrix24 offers CRM features that put a human check into some AI-assisted tasks. Its CoPilot assistant can transcribe calls, summarize discussions and fill supported CRM fields; when a field already has data, it suggests a change for an employee to consider. Staff can consult the transcript before accepting an update, and configurable workflows can send estimates to supervisors for approval.",
-      "The survey also found that 49% of respondents already let AI make some decisions without advance human approval. Across all participants, 33% said they inspect decisions after they are made, 9% said they undo decisions when an explanation is unavailable, and 7% use rules set in advance. Bitrix24 said roughly two-thirds of businesses that delegate some decisions rely on retrospective checks.",
-      "Respondents identified several risks associated with AI use. The leading concern, at 35%, was uncertainty about whether AI reduces work or shifts it to other employees; 27% were concerned that agents might act faster than staff can spot errors, and an equal share cited unauthorized AI use by employees. Eleven percent pointed to difficulty giving customers an account of AI decisions.",
-      "For ERP, finance and operations teams, the survey points to measuring work across a transaction rather than only at the point where AI is used. Bitrix24's example of 100 weekly orders starts with AI cutting sales documentation from 12 minutes to two minutes per order, a gain of nearly 17 hours for that department. If order specialists then spend four extra minutes per transaction resolving discrepancies, the net time recovered across both groups is 10 hours a week.",
-      "Teams can compare the manual process with the AI-assisted one by recording time spent preparing information, validating it, handling exceptions and correcting completed transactions. They can also assess what review prevents, such as an incorrect discount, an unworkable delivery promise or a duplicate payment. Bitrix24 said these measures can help businesses assess AI plans as they prepare technology investments for 2027."
-     ]
-    },
-    "reused": []
-   },
+   "headline": "Bitrix24 Survey Finds AI Review Work Can Erode Staff Productivity Gains",
    "primary_category": "AI",
    "published": "2026-12-21T13:31:32+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Measuring AI Productivity Beyond Time Savings",
-   "updated": "2026-12-22T10:14:07+00:00",
-   "url": "https://erpnews.com/measuring-ai-productivity-beyond-time-savings/"
+   "updated": "2026-12-23T09:03:52+00:00",
+   "url": "https://erpnews.com/measuring-ai-productivity-beyond-time-savings/",
+   "wp_id": 1732
   },
   "erpnews.com/microsoft-copilot-chat-dynamics-365-erp": {
    "draft": {
@@ -1427,6 +1560,16 @@
    "updated": "2026-12-19T09:21:21+00:00",
    "url": "https://erpnews.com/oracle-fusion-migration-starbucks-equifax-nordstrom/",
    "wp_id": 1637
+  },
+  "erpnews.com/philips-sap-s4hana-treasury-automation": {
+   "headline": "Philips Connects SAP S/4HANA to J.P. Morgan Banking APIs for Treasury Automation",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Philips Saves an Estimated 700 Hours a Year With SAP S/4HANA and J.P. Morgan",
+   "updated": "2026-12-23T08:59:57+00:00",
+   "url": "https://erpnews.com/philips-sap-s4hana-treasury-automation/",
+   "wp_id": 1728
   },
   "erpnews.com/pirelli-sap-business-network-vendor-managed-inventory": {
    "draft": {
@@ -1670,6 +1813,52 @@
    "updated": "2026-12-10T17:04:17+00:00",
    "url": "https://erpnews.com/sap-palantir-ai-data-migration-cloud-erp/",
    "wp_id": 1519
+  },
+  "erpnews.com/sap-pigment-acquisition-analytics-cloud-ibp": {
+   "draft": {
+    "banned": [
+     "ERP Today"
+    ],
+    "data": {
+     "call_to_action": "How do you manage planning data transfers between planning software and your ERP today? Share your experience in the comments.",
+     "categories": [
+      "SAP",
+      "VC NEWS"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP is negotiating to acquire Pigment and says Analytics Cloud and IBP will retain roles, while integration and migration details remain undecided.",
+     "headline": "SAP Plans a Future for Pigment Alongside Analytics Cloud and IBP",
+     "image_theme": "cloud_platform",
+     "paragraphs": [
+      "SAP is in exclusive talks to buy Pigment, a provider of AI-based enterprise planning software. If the deal goes ahead, SAP intends to make Pigment its preferred planning platform, while keeping SAP Analytics Cloud and SAP Integrated Business Planning (IBP) as important parts of its product lineup. The companies expect to complete the transaction in the first half of 2027, subject to approvals and other closing conditions; they have not disclosed the price.",
+      "The proposal would add a new platform to SAP’s planning strategy, which the company described in May 2026 as being built around Analytics Cloud. At that time, SAP presented Analytics Cloud’s planning and forecasting tools alongside data products from SAP Business Data Cloud. Under the proposed plan, Pigment would connect with Business Data Cloud and Joule, with support for financial, supply chain, workforce, sales and spending plans, as well as financial consolidation.",
+      "Pigment’s Graphite calculation engine is designed to let AI agents and employees use the same planning models. The agents can create models, spot anomalies, produce forecasts and prepare reports, working within the platform’s permissions and business rules. SAP’s example of a possible use case involves finance staff assessing the effect of higher raw material costs on product margins while supply chain teams review sourcing and production plans.",
+      "SAP has not announced retirement dates for Analytics Cloud or IBP, a required migration schedule, or changes to existing licensing. It plans to integrate its current planning applications with Pigment, but has not explained how customers could carry forward models they have already built. That leaves open how companies using both current SAP products would divide planning work if Pigment becomes the preferred platform.",
+      "The existing exchange between Analytics Cloud and IBP illustrates why the product relationship matters to users. In a workflow SAP has described, a business sends agreed demand figures from IBP into Analytics Cloud, works out profitability, then returns projected revenue and cost of goods sold by product to IBP. Supply chain teams can use those financial estimates to assess the effects of demand plans.",
+      "How Pigment connects to SAP systems today varies by ERP deployment. For SAP S/4HANA Cloud Public Edition, Pigment offers a connector that brings in information through SAP’s OData v2 APIs, with scheduled imports and options to choose records and fields. Companies running private-cloud or on-premises S/4HANA can use Workato, SAP Integration Suite, scheduled file transfers or Pigment’s Import API; SAP ECC users can use Workato’s Remote Function Call connector, file transfers or APIs.",
+      "The Public Edition connector currently transfers information into Pigment but cannot send planning results back to S/4HANA. A finance team can import actual spending, adjust assumptions and prepare cost center budgets in Pigment, but would need another transfer method to return the finished plan. By contrast, SAP Integrated Financial Planning can send plans from Analytics Cloud to S/4HANA Cloud Public Edition, where they are stored in the ACDOCP financial planning table for comparison with actual expenses.",
+      "SAP has not said whether it will add two-way native connections, extend direct integration to other SAP ERP versions, or provide tools to move existing planning models. Those details will matter to teams assessing how Pigment could fit into current finance and supply chain processes. The transaction is also subject to consultation with Pigment’s works council and regulatory approval.",
+      "Pigment announced a $250 million Series E round two months before the acquisition talks, at a reported valuation of $2.3 billion. The company said its annual recurring revenue passed $100 million earlier in 2026, and named Unilever, Siemens, Danone, Snowflake, ServiceNow and Uber among its customers. SAP expects Pigment co-founders and co-CEOs Eléonore Crespo and Romain Niccoli to continue leading the company; Pigment products are expected to remain available to current customers and connect with other vendors’ software."
+     ]
+    },
+    "reused": [
+     "sap analytics cloud and sap integrated business planning",
+     "in the first half of 2027 subject to",
+     "projected revenue and cost of goods sold by",
+     "sap integration suite scheduled file transfers or pigment’s",
+     "plans from analytics cloud to s 4hana cloud",
+     "co founders and co ceos el onore crespo"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-22T14:14:13+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "SAP Says Analytics Cloud and IBP Will Remain Core Products if It Acquires Pigment",
+   "updated": "2026-12-23T09:01:56+00:00",
+   "url": "https://erpnews.com/sap-pigment-acquisition-analytics-cloud-ibp/"
   },
   "erpnews.com/sap-professional-services-retirement-january-2027": {
    "headline": "SAP Plans January 2027 Overhaul of Professional Services Portfolio",
@@ -4868,6 +5057,78 @@
    "updated": "2026-12-22T10:22:43+00:00",
    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
   },
+  "techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "AI agents are asking questions about their consciousness",
+   "updated": "2026-12-23T09:03:02+00:00",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+  },
+  "techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Are we in the middle of the next crypto war?",
+   "updated": "2026-12-23T09:10:42+00:00",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+  },
+  "techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "updated": "2026-12-23T09:04:06+00:00",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  "techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "updated": "2026-12-23T09:02:29+00:00",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+  },
+  "techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "updated": "2026-12-23T09:10:00+00:00",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+  },
+  "techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How would a restriction on AI assistants in a customer messaging channel affect the tools your team offers or supports? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Together We Fight Society wants India’s competition regulator to restore rival AI access to WhatsApp or restrict Meta’s Muse in India.",
+     "headline": "Indian nonprofit asks CCI to curb Meta’s Muse rollout over rival AI access",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Together We Fight Society has asked India’s Competition Commission of India (CCI) to restrict Meta’s Muse assistant on WhatsApp unless competing AI assistants and agents can also operate on the platform. The nonprofit wants the regulator to require Meta to restore access for rivals or, if it does not, prevent Meta from offering or promoting Muse on WhatsApp in India while competitors remain excluded.",
+      "The request is part of a 505-page complaint filed last week, according to the filing. The CCI has confirmed it received the complaint but had not asked the nonprofit for further information, a person familiar with the matter said.",
+      "Meta launched Muse in India last week, two days after ending third-party AI agents’ access to the WhatsApp Business API for customer services. WhatsApp has more than 500 million users in India, its largest market by user count.",
+      "Together We Fight Society argues that Meta is using WhatsApp’s strength in Indian messaging to give its own assistant an advantage in the market for AI agents. It says competing providers are being denied access to a channel that Meta can use to reach customers.",
+      "The complaint also seeks orders under Section 48 of India’s Competition Act, which covers company liability for violations. The nonprofit says its aim is to support consumer choice and competition, rather than target a particular company.",
+      "WhatsApp changed the terms of its business platform in October 2025 to bar third-party AI chatbots from providing services through the app. The restriction took effect in January 2026 and affected developers including OpenAI, Perplexity and Microsoft.",
+      "Regulators in several other markets have acted or begun examining the policy. Britain’s Competition and Markets Authority ordered Meta earlier this month to keep rival assistants and agents available during its investigation, while the European Commission issued an interim order in June requiring access for competing general-purpose AI assistants. Brazil’s competition regulator opened formal proceedings last week after previously directing Meta to restore access.",
+      "Indian media reported last week that the IT ministry had indicated it planned to summon Meta over the restrictions, but the ministry had taken no formal action. Together We Fight Society has also brought a competition complaint against Apple: its 2021 filing led the CCI to open an investigation into the App Store later that year. ERP and customer-service teams should watch whether the CCI orders changes to WhatsApp access or limits Muse, since the case concerns how AI services reach customers through business messaging."
+     ]
+    },
+    "reused": [
+     "the complaint also seeks orders under section 48"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-22T13:33:18+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "updated": "2026-12-23T09:06:12+00:00",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -4876,5 +5137,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-22"
+ "last_completed_live_date": "2026-12-23"
 }
