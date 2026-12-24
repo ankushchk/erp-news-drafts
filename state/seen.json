@@ -349,6 +349,13 @@
    "updated": "2026-12-19T09:16:16+00:00",
    "url": "https://www.computerweekly.com/news/366655725/AIs-bottleneck-moves-to-the-meeting-room"
   },
+  "computerweekly.com/news/366655906/celonis-and-microsoft-tie-up-could-presage-strategic-counterweight-to-erp-giants": {
+   "source": "Computer Weekly",
+   "status": "too_old",
+   "title": "Celonis and Microsoft tie up could presage strategic counterweight to ERP giants",
+   "updated": "2026-12-24T09:16:23+00:00",
+   "url": "https://www.computerweekly.com/news/366655906/Celonis-and-Microsoft-tie-up-could-presage-strategic-counterweight-to-ERP-giants"
+  },
   "computerweekly.com/opinion/efficient-chips-cannot-save-inefficient-software": {
    "source": "Computer Weekly",
    "status": "too_old",
@@ -576,41 +583,55 @@
    "url": "https://erp.today/cj-freshway-moves-sap-erp-support-to-rimini-street/",
    "wp_id": 1613
   },
-  "erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek": {
+  "erp.today/construction-firm-plans-erp-exit-as-it-builds-on-palantir": {
    "draft": {
     "banned": [],
     "data": {
-     "call_to_action": "When consolidating finance across legal entities, which integration or reporting issue has required the most attention in your experience? Share your view in the comments.",
+     "call_to_action": "Which finance or operational processes would you be comfortable moving outside your ERP, and which would you keep inside it? Share your experience in the comments.",
      "categories": [
-      "Oracle Fusion Cloud ERP"
+      "AI"
      ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
+     "category_confidence": "low",
+     "editorial_value": "major",
      "erp_relevant": true,
-     "excerpt": "Dubai Investments has completed a Mastek-led Oracle Fusion Cloud rollout covering finance, supply chain and procurement across eight legal entities.",
-     "headline": "Dubai Investments Consolidates Eight Entities on Oracle Fusion ERP",
-     "image_theme": "finance",
+     "excerpt": "Thomas Cavanagh Construction plans to move core processes to Palantir Foundry and retire its ERP by the end of 2027.",
+     "headline": "Cavanagh Aims to Retire Its ERP by 2027 Using Palantir Foundry",
+     "image_theme": "ai",
      "paragraphs": [
-      "Dubai Investments has completed a rollout of Oracle Fusion Cloud for eight legal entities, with Mastek serving as implementation partner. The platform covers finance, supply chain and procurement at the United Arab Emirates investment company. Its holdings include Dubai Investments Park.",
-      "Mastek said the phased project replaced separate systems and put the participating business units under shared operating rules. The finance deployment spans the general ledger, payables, receivables, cash management, fixed assets, tax and intercompany processing. The announcement did not provide a project cost or a specific date for the system’s launch.",
-      "Intercompany processing handles transactions between entities in a group and supports their reconciliation and elimination during consolidation. For an organization operating through multiple legal entities, the project brings those activities into the broader finance system. Mastek said the new arrangement gives the group a unified view of financial information and improves controls.",
-      "The implementation also included Oracle Integration Cloud, an upgrade to Dubai Investments’ property management and customer relationship management applications, and more than 25 custom reports. Those specialized applications remain in use alongside Oracle Fusion Cloud. Mastek did not identify which systems are connected through the integration work or explain how data moves between them.",
-      "Dubai Investments CIO Joydeep Roy said the shared cloud environment has improved financial visibility and governance. He also described it as a platform that can accommodate changing business needs. Mastek’s Surya Nunna said the project supported the company’s IPO-readiness goals, but the announcement did not set out those goals or the work involved.",
-      "The scope places finance at the center of a broader deployment that includes supply chain and procurement. The company has not described the specific processes covered in those areas, so the announcement does not show how much of their work changed. It does confirm that eight legal entities are now using one ERP system rather than the fragmented arrangements Mastek said existed before.",
-      "Mastek has built its Oracle practice over time, including through a 2020 agreement to acquire Evosys. The Dubai Investments project adds a multi-entity customer example in the Middle East, where Mastek said it is strengthening its presence. The announcement presents the work as an Oracle transformation led by the integrator, without disclosing the project’s duration or implementation timetable.",
-      "For ERP teams considering a similar consolidation, the disclosed scope highlights the importance of entity structure, intercompany activity and reporting. A shared system can give group leaders a common financial view, while the applications used for specialized operations may remain in place. The quality and ownership of integrations matter when those applications continue to supply or use information alongside ERP.",
-      "Teams assessing the result should also distinguish between stated outcomes and details that have not been published. Mastek reported stronger controls and reporting prepared for audit, but gave no examples of control changes or report content. It also did not name the connected applications, quantify benefits or say whether further rollout work is planned."
+      "Thomas Cavanagh Construction plans to stop using its ERP by the end of 2027, shifting business processes to systems built around Palantir Foundry. Joe Patrois, the company’s chief vision and product officer, outlined the plan at Palantir’s AIPCon 12 conference. He described work with Cavtera, a construction technology business, to move operational and financial activities onto the platform.",
+      "Foundry brings company information together in an ontology: a model of business entities and the relationships between them. At Cavanagh, that model includes workers, equipment, materials and contractual agreements. Applications and AI tools can use the connected information, rather than relying on separate stores for each business function.",
+      "Examples in Patrois’s presentation included a view of the equipment fleet, with tools for monitoring utilization and idle time. Other demonstrations applied AI to timecard information and connected jobs, shifts and labor records. These examples show the types of daily work Cavanagh is building around its shared data model, although the presentation did not specify how widely each tool is in use.",
+      "The proposed change reaches beyond an added interface for the existing ERP. Procurement and contract processes have already moved out of the system, according to the presentation, with finance and payroll functions also being shifted. Those activities include accounts payable, accounts receivable and job costing; the general ledger remains separate as the accounting record and is linked to the model.",
+      "The work began well before the conference presentation. In May, Cavanagh said it had spent about 18 months moving information from tendering through financial reporting into Foundry. Jim Orban, chief operating officer of Cavanagh Group of Companies, reported that the contractor had replaced several software platforms within a year and rebuilt important workflows in Foundry.",
+      "Cavanagh has business interests tied to this approach as well as its own implementation. The company has started selling solutions based on Foundry, and Cavtera launched in June to develop custom operational systems for construction and heavy industry. Cavtera draws on Cavanagh’s construction experience, with Orban serving as president and Patrois as product chief; Cavanagh has extended its Palantir agreement through 2035.",
+      "The plan differs from modernization approaches that leave the ERP as the place where business rules and transactions reside, while adding AI as a way to interact with it. Cavanagh is relocating processes to a data platform, leaving the general ledger as a separate accounting record. Palantir’s December partnership with Thinking Machines Lab also gives commercial customers a way to train AI models using their own decision records and retain the tuned results.",
+      "For ERP and finance teams, the implementation raises practical questions about controls and platform reliance. Approvals, audit trails and compliance responsibilities still apply when work moves outside an ERP, and finance teams need to account for activity processed elsewhere and reconcile it with the ledger. Teams considering a similar design will also need to assess where business logic will live, how portable it is and what their platform agreements allow if they later want to move."
      ]
     },
-    "reused": []
+    "reused": [
+     "foundry jim orban chief operating officer of cavanagh",
+     "custom operational systems for construction and heavy industry",
+     "as president and patrois as product chief cavanagh"
+    ]
    },
+   "primary_category": "AI",
+   "published": "2026-12-23T17:57:17+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Construction Firm Plans ERP Exit as It Builds on Palantir",
+   "updated": "2026-12-24T09:17:22+00:00",
+   "url": "https://erp.today/construction-firm-plans-erp-exit-as-it-builds-on-palantir/"
+  },
+  "erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek": {
+   "headline": "Dubai Investments Consolidates Eight Entities on Oracle Fusion ERP",
    "primary_category": "Oracle Fusion Cloud ERP",
    "published": "2026-12-22T15:29:14+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Dubai Investments Goes Live on Oracle Fusion Cloud With Mastek",
-   "updated": "2026-12-23T09:09:33+00:00",
-   "url": "https://erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek/"
+   "updated": "2026-12-24T09:18:05+00:00",
+   "url": "https://erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek/",
+   "wp_id": 1750
   },
   "erp.today/dynamics-365-agent-budgeting-copilot-credits": {
    "headline": "Microsoft Sets Task-Based Copilot Credit Billing for Dynamics 365 Agents",
@@ -775,6 +796,16 @@
    "updated": "2026-12-21T09:23:16+00:00",
    "url": "https://erp.today/integrations-new-role-in-the-ai-era/"
   },
+  "erp.today/kyndryl-evaluates-sap-in-application-ai-agents": {
+   "headline": "Kyndryl Puts SAP’s Autonomous Enterprise Features Through Internal Review",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Kyndryl Evaluates SAP’s In-Application AI Agents in Its Own Operations",
+   "updated": "2026-12-24T09:05:48+00:00",
+   "url": "https://erp.today/kyndryl-evaluates-sap-in-application-ai-agents/",
+   "wp_id": 1738
+  },
   "erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp": {
    "headline": "Lensing Adds Seven Finance Agents and Conversational ERP Tools",
    "primary_category": "AI",
@@ -883,6 +914,16 @@
    "url": "https://erp.today/oracle-cloud-infrastructure-revenue-climbs-146-in-fiscal-q2/",
    "wp_id": 1583
   },
+  "erp.today/oracle-now-expects-restructuring-to-cost-up-to-2-8-billion-cites-ai-adoption": {
+   "headline": "Oracle Lifts Restructuring Cap as AI Use Contributes to Workforce Cuts",
+   "primary_category": "ORACLE",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Oracle Now Expects Restructuring to Cost Up to $2.8 Billion, Cites AI Adoption",
+   "updated": "2026-12-24T09:07:59+00:00",
+   "url": "https://erp.today/oracle-now-expects-restructuring-to-cost-up-to-2-8-billion-cites-ai-adoption/",
+   "wp_id": 1740
+  },
   "erp.today/palantir-brings-thinking-machines-open-weights-models-and-fine-tuning-to-aip": {
    "draft": {
     "banned": [],
@@ -966,6 +1007,16 @@
    "url": "https://erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers/",
    "wp_id": 1424
   },
+  "erp.today/sage-taps-ai-agents-to-modernize-sage-50-for-the-cloud": {
+   "headline": "Sage Builds a Cloud Path for Sage 50 Around Its Existing Accounting Engine",
+   "primary_category": "SAGE",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Sage Taps AI Agents to Modernize Sage 50 for the Cloud",
+   "updated": "2026-12-24T09:09:31+00:00",
+   "url": "https://erp.today/sage-taps-ai-agents-to-modernize-sage-50-for-the-cloud/",
+   "wp_id": 1742
+  },
   "erp.today/sap-december-2026-patch-day-github-incident": {
    "source": "ERP Today",
    "status": "too_old",
@@ -982,6 +1033,45 @@
    "updated": "2026-12-09T06:04:05+00:00",
    "url": "https://erp.today/sap-expands-finance-roles-as-ai-alters-costs-reporting/",
    "wp_id": 1468
+  },
+  "erp.today/sap-free-joule-studio-runtime-ends-december-ai-units": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How are you planning to track and assign the operating costs of AI agents as usage grows? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP will end no-cost Joule Studio runtime access for select customers after December 2026 and has outlined services to help customers plan AI usage.",
+     "headline": "SAP to End No-Cost Joule Agent Hosting After 2026",
+     "image_theme": "ai",
+     "paragraphs": [
+      "SAP will end its no-cost hosting offer for customer-built AI agents on the SAP-managed Joule Studio runtime after December 2026. The offer applies to select customers, while Joule Studio’s tools for building and testing agents will remain free within fair-use limits. Customers using SAP-provided agents already pay for their operation through SAP’s AI Units system.",
+      "AI Units are the consumption measure for Premium AI, which includes Joule agents and AI features beyond the base tier included with SAP cloud subscriptions. SAP counts each action an agent performs as it runs, including a service call or a workflow trigger, and each action used 0.02 AI Units in 2026. Base AI features do not draw from the AI Units pool.",
+      "Customers purchase AI Units for a year, and any balance left over expires after 12 months. SAP for Me displays usage and billing information close to real time. The approaching end of the runtime offer, combined with usage-based charges for SAP-delivered agents, gives customers two separate operating costs to consider as they plan AI budgets for 2027.",
+      "On December 17, SAP outlined five AI-related services available through qualifying customer success plans. RISE with SAP customers whose contracts meet the requirements can get expert support to activate generally available AI agents for on-premises ECC, with the service starting in December 2026. SAP checks readiness before activation, and the services cover released capabilities rather than fully custom agent development.",
+      "A separate service is for customers who have already activated SAP’s new Joule assistants and agents. SAP experts can estimate AI Unit consumption, identify the factors behind usage and recommend monitoring and alerts. SAP describes those estimates as indicative because actual agent activity determines the units consumed.",
+      "The other services include guidance for moving to SAP-managed Joule, which is required for the assistants and agents, and help adapting standard agents when they do not meet a customer’s full requirements. For companies building their own agents, the end of free runtime access changes the economics of deployment even though the creation and testing tools remain available at no charge within fair-use limits. SAP is rolling out Joule Studio controls for monitoring agent behavior, model use and spending, and intends to add cost attribution and detection of unusual activity.",
+      "SAP has also shared how it manages its own AI expenses. Lukas Deutsch, SAP’s chief controlling officer, and David Imbert, chief marketing officer for SAP Financial Management, described the company’s use of token limits, workload routing to suitable models, removal of overlapping tools and clearer ownership of costs. SAP said those measures contained a financial exposure in the hundreds of millions of dollars.",
+      "SAP had previously used a central AI budget that supported experimentation but made accountability less clear as consumption grew. Each business area now carries its own token costs, so managers can compare usage with results, while finance has adjusted its forecasts through repeated planning cycles. ERP teams should check whether their success plan qualifies for the services, distinguish development costs from runtime consumption, and use actual usage data when setting agent budgets."
+     ]
+    },
+    "reused": [
+     "have already activated sap’s new joule assistants and",
+     "and david imbert chief marketing officer for sap",
+     "business area now carries its own token costs"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-23T17:42:07+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents",
+   "updated": "2026-12-24T09:12:00+00:00",
+   "url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/"
   },
   "erp.today/sap-maps-ai-tools-across-s-4hana-migration-phases": {
    "headline": "SAP Outlines AI Support for S/4HANA Moves From Process Review to Testing",
@@ -1011,6 +1101,52 @@
    "updated": "2026-12-07T04:48:41+00:00",
    "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
    "wp_id": 1428
+  },
+  "erp.today/sap-retires-over-50-services-offerings": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When choosing SAP services for a program, would you prefer engagements grouped by business outcome or by product area? Share your view in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP will retire more than 50 services offerings in January 2027 and introduce 28 scoped engagements across six transformation routes.",
+     "headline": "SAP Reorganizes Services Catalog Around Six Customer Transformation Routes",
+     "image_theme": "cloud_platform",
+     "paragraphs": [
+      "SAP will withdraw more than 50 professional services offerings in January 2027 and make 28 scoped engagements available across six transformation routes. Uwe Grigoleit, SAP’s senior vice president for Customer Evolution & Portfolio, described a shift from a catalog assembled around individual products and needs to services organized around the results customers want. The changes affect how customers select and structure SAP services across different solution areas.",
+      "SAP said its existing catalog had grown over time, making it harder for customers to find the right engagement. Under the revised approach, customers start with a desired outcome and select work designed to support it, rather than searching first by product. SAP is applying a similar principle to its success plans, which the company positions as a way to manage adoption against outcomes.",
+      "The six routes cover starting a new deployment, converting an existing environment, moving systems, updating installations, improving current operations, and managing data change. SAP says customers can plan around those goals regardless of which product is involved. Each engagement has a defined scope for its route and relevant solution areas, while one engagement model can cover a single solution area or work across several.",
+      "Some additions address projects involving system change. SAP Cloud ALM agents can assist transformation and migration programs, and SAP Integration Suite now has a faster implementation path for customers building on SAP Business AI Platform. SAP’s stated aim for the revised catalog is to give customers clearer choices as older offerings are removed.",
+      "The portfolio also adds application management for SAP Fieldglass solutions and managed business services for SAP Concur solutions. SAP introduced Autonomous Customer Support, which combines AI-based insights, SAP Cloud ALM and SAP experts. The service is intended to help customers move from responding to incidents toward anticipating and preventing them.",
+      "The catalog changes follow SAP’s March relaunch of Services and Support, which brought in the Foundational Success Plan, Advanced Success Plan and Max Success Plan as the company began simplifying its professional, development and application management services. SAP describes the Advanced and Max plans as support for moving from an initial use case to results that can be measured by the business. The adoption path has six stages and covers SAP’s released standard AI agents and Joule Assistants.",
+      "SAP counts 129 standard AI agents and 72 Joule Assistants in that adoption path. SAP Cloud ERP Private customers can switch on as many as three Joule Assistants at no cost, while customers moving from SAP ECC or SAP S/4HANA on-premises can use Joule without an added charge during the migration. These offers apply to the customer situations SAP has specified, rather than establishing the same terms for every SAP customer.",
+      "On December 17, SAP outlined five more AI services for the Advanced Success Plan. One, ECC agent activation, requires RISE with SAP and an eligible contract; SAP also lists governance services intended to give teams visibility and control over agents from the start. ERP teams planning service work can compare their needs with the new engagement scopes and check the stated conditions for AI services, including contract eligibility and operating costs."
+     ]
+    },
+    "reused": [
+     "uwe grigoleit sap’s senior vice president for customer",
+     "product is involved each engagement has a defined",
+     "assist transformation and migration programs and sap integration",
+     "a faster implementation path for customers building on",
+     "the foundational success plan advanced success plan and",
+     "began simplifying its professional development and application management",
+     "from sap ecc or sap s 4hana on",
+     "on december 17 sap outlined five more ai",
+     "ecc agent activation requires rise with sap and",
+     "give teams visibility and control over agents from"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-23T17:47:48+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "SAP Retires Over 50 Services Offerings, Adds 28 Engagements by Journey",
+   "updated": "2026-12-24T09:10:23+00:00",
+   "url": "https://erp.today/sap-retires-over-50-services-offerings/"
   },
   "erp.today/sap-technology-leaders-planned-2026-around-growth-and-ai-but-pivoted-to-protecting-the-business-sapinsider-research-finds": {
    "headline": "SAP Study Finds Security Took Priority Over Growth and AI Plans",
@@ -1124,6 +1260,43 @@
    "updated": "2026-12-06T07:39:16+00:00",
    "url": "https://erpnews.com/acumatica-joe-gibbs-racing-2027/"
   },
+  "erpnews.com/amazon-nova-sap-abap-code-generation-errors": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When evaluating AI-generated ABAP, which check has proved most important in your work: syntax, activation, interface compatibility or regression testing? Share your experience in the comments.",
+     "categories": [
+      "SAP",
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "A SAP and AWS test found that generic ABAP table return types caused 23 failures, while customized Amazon Nova 2 Lite completed 27 of 164 tasks.",
+     "headline": "SAP and AWS Find ABAP Return-Type Rule Behind 23 Coding Failures",
+     "image_theme": "ai",
+     "paragraphs": [
+      "SAP and Amazon Web Services (AWS) found that one ABAP type rule was behind 23 failures in an AI coding test. Their customized Amazon Nova 2 Lite model completed 27 of 164 programming tasks after a process that allowed repeated attempts with compiler and test feedback. The results show that code generation can stop before a program’s logic gets tested when its method declaration does not meet ABAP requirements.",
+      "The recurring problem involved generic internal table types in a method’s RETURNING parameter. ABAP permits generic table declarations in some parameter roles, but a functional method’s returned value must have a fully defined type. That definition needs to specify the table’s line type, category and key so the compiler can determine the result type for callers.",
+      "The researchers tracked generated classes through creation, syntax validation, activation and ABAP Unit testing. Of the 137 tasks the model did not solve, 89 failed syntax checks, 23 compiled but did not match the interface expected by the test framework, 23 ran but failed unit tests, and two did not produce a class. About 83% of the unresolved tasks therefore stopped before functional correctness could be assessed.",
+      "The return-type issue accounted for more than a quarter of the syntax failures. Its 23 cases equaled the number of implementations that reached unit testing but returned incorrect results. Fixing those declarations would have allowed the code to advance in the evaluation, but the report does not establish whether those tasks would then have passed their tests.",
+      "SAP and AWS adapted the model through continued pretraining and supervised fine-tuning, using Amazon Nova Forge. The base model passed 0.6% of tasks on its first attempt, compared with 6% for the customized version. With up to five rounds of compiler or test feedback, pass rates were 4.9% for the base model and 16.5% for the customized model, while syntax failures changed little over successive rounds.",
+      "The researchers said a diagnostic may require coordinated edits rather than a change to the statement that triggered it. Correcting a return declaration, for example, may involve defining a named table type, selecting a key, placing the type in the right class section and keeping the method compatible with its caller. They proposed training with examples that connect errors to validated repairs across multiple interactions.",
+      "A separate set of 23 failures involved code that compiled but could not be called through the interface expected by the tests. In ABAP, method names, parameter names, parameter directions and types form part of that interface; an implementation using an exporting parameter cannot simply replace one expected to return a value. SAP and AWS said another test with exact method signatures supplied to the model could help determine whether the issue was missing context or failure to follow instructions.",
+      "The report also examined SAP Ariba code, where the customized model could select control structures and explain internal components but struggled with references to software-specific interfaces. The researchers distinguished stable language rules, which may benefit from training examples, from release-dependent interface details that must be available from the relevant code repository. The ABAP benchmark itself covered 164 algorithmic tasks and excluded 16 SAP-specific database scenarios; its test system did not include standard SAP business content, so the results do not measure performance on S/4HANA business objects or customer transactional logic.",
+      "For SAP development teams assessing code assistants, the report points to several separate checks: whether generated code passes syntax validation, activates, preserves required interfaces and meets regression tests. The researchers also suggested supplying exact signatures when testing interface compliance. The reported pass rate should be read within the limits of this benchmark, rather than as a measure of how the model handles SAP applications and customer code."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-23T17:57:13+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "One ABAP Type Error Tripped Up Amazon Nova on 23 Tasks in SAP’s AI Coding Experiment",
+   "updated": "2026-12-24T09:06:18+00:00",
+   "url": "https://erpnews.com/amazon-nova-sap-abap-code-generation-errors/"
+  },
   "erpnews.com/appficiency-uk-renewables-netsuite": {
    "headline": "Appficiency Expands UK NetSuite Team to Serve Renewable Energy Firms",
    "primary_category": "NetSuite",
@@ -1135,45 +1308,15 @@
    "wp_id": 1475
   },
   "erpnews.com/aps-software-erp-mrp-integration-2027-buyers-guide": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How quickly does your plant need an ERP order change to reach scheduling and return as a revised date? Share your experience in the comments.",
-     "categories": [
-      "SAP S/4HANA"
-     ],
-     "category_confidence": "low",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Manufacturers comparing APS products should test ERP coverage, data-transfer timing, MRP hand-offs and shop-floor links before choosing a system.",
-     "headline": "APS Buyers Urged to Verify ERP Data Flows and Shop-Floor Connections",
-     "image_theme": "manufacturing",
-     "paragraphs": [
-      "Manufacturers assessing advanced planning and scheduling software should test how each product exchanges data with ERP and connects with shop-floor operations, rather than relying on a list of supported systems. Eyelit APS is presented as one option, with Eyelit Technologies stating it connects with SAP, Oracle, Infor and other ERP systems. The product shares a data model with Eyelit MES, allowing work-in-progress, downtime and other production changes to feed into scheduling updates, according to the company.",
-      "APS products generally fall into three groups: those that share a data model with an execution system, those built into an ERP, and standalone tools connected through interfaces such as APIs, database links, files or middleware. The groups can overlap. A key distinction is where planning data sits: within one ERP or in a separate application that may connect to more than one ERP.",
-      "Buyers should confirm which ERP products and releases a vendor supports, and who maintains the connection when an ERP is upgraded. A connection described simply as support for SAP may involve SAP ECC, SAP S/4HANA or both, and the implementation work can differ. A demonstration using the manufacturer’s own data can show whether an order change reaches the schedule and whether the revised completion date returns to ERP.",
-      "The data exchange should also match the plant’s response requirements. Routings and work-center details may be suitable for daily transfers, while order changes and goods receipts may need to reach the schedule within an hour. Buyers can ask which information moves through a native connector, an API, middleware or a file, and how often each transfer runs.",
-      "The hand-off between MRP and APS needs clear boundaries. In most plants, MRP remains in ERP and determines what to make or buy; APS uses those orders to sequence work across machines, lines and crews. Buyers should ask what the APS receives, such as planned orders, purchase orders and expected receipts, and what it can send back, including dates, order splits or sequence changes. They should also establish which system controls each field.",
-      "Shop-floor information is another test. Manufacturers can ask how work-in-progress, completed jobs and downtime reach the schedule, and how long the transfer takes. The guide frames this connection as a bridge between ERP, which ISA-95 classifies as Level 4, and manufacturing operations at Level 3. Hosting also matters: cloud, on-premises and hybrid deployments can require different network paths and security reviews, especially at air-gapped plants.",
-      "A change to a customer order illustrates why transfer timing matters. If an order moves forward, ERP must send the change to APS, which can resequence affected work around setup requirements and available labor before returning a revised date. A nightly file could delay that answer until the next day; plants that need to confirm dates within minutes can assess API or event-based links, while daily confirmation may fit scheduled files.",
-      "Eyelit Technologies says Eyelit APS schedules around capacity, materials, setups and business rules, and can replan when demand or supply changes while limiting disruption to the existing schedule. The company says users can configure how much change is allowed. Eyelit APS offers Available-to-Promise and Capable-to-Promise in batch and real-time modes, with the real-time module connected to the order management system. The product can run on AWS, Microsoft Azure, Google Cloud or on premises, including in air-gapped environments.",
-      "For ERP teams, the practical next step is to test a complete order-change round trip and review the permitted write-backs, transfer timing and failure-handling process with each vendor. The choice should reflect how quickly the plant needs new dates and how directly shop-floor conditions must affect the plan. The guide positions those requirements, along with ERP coverage and MRP ownership, as key factors in selecting an APS."
-     ]
-    },
-    "reused": [
-     "with sap oracle infor and other erp systems",
-     "and downtime reach the schedule and how long",
-     "available to promise and capable to promise in",
-     "batch and real time modes with the real"
-    ]
-   },
+   "headline": "APS Buyers Urged to Verify ERP Data Flows and Shop-Floor Connections",
    "primary_category": "SAP S/4HANA",
    "published": "2026-12-22T17:39:44+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Which APS Software Integrates Best With Your ERP and MRP? A 2027 Buyer’s Guide",
-   "updated": "2026-12-23T09:05:33+00:00",
-   "url": "https://erpnews.com/aps-software-erp-mrp-integration-2027-buyers-guide/"
+   "updated": "2026-12-24T09:16:20+00:00",
+   "url": "https://erpnews.com/aps-software-erp-mrp-integration-2027-buyers-guide/",
+   "wp_id": 1748
   },
   "erpnews.com/azercell-sap-successfactors-hr-automation": {
    "primary_category": "SAP",
@@ -2791,6 +2934,16 @@
    "title": "Senior living accounting software vs care platform: which system owns which number",
    "updated": "2026-12-08T04:14:49+00:00",
    "url": "https://www.sage.com/en-us/blog/senior-living-accounting-software-vs-care-platform/"
+  },
+  "sage.com/en-us/blog/senior-living-finance-metrics-revpor-ppd-hppd": {
+   "headline": "Senior living finance teams need consistent definitions for board metrics",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Senior living finance metrics defined: RevPOR, PPD and HPPD",
+   "updated": "2026-12-24T09:14:44+00:00",
+   "url": "https://www.sage.com/en-us/blog/senior-living-finance-metrics-revpor-ppd-hppd/",
+   "wp_id": 1746
   },
   "sage.com/en-us/blog/single-audit-readiness-community-health-center-grant-audit-trail-checklist": {
    "source": "Sage News",
@@ -5129,6 +5282,37 @@
    "updated": "2026-12-23T09:06:12+00:00",
    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
   },
+  "techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "updated": "2026-12-24T09:15:33+00:00",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": {
+   "headline": "Anthropic faces gaps in oversight as internal AI agent use expands",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "updated": "2026-12-24T09:13:29+00:00",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "wp_id": 1744
+  },
+  "techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "updated": "2026-12-24T09:15:03+00:00",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  },
+  "techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "updated": "2026-12-24T09:11:01+00:00",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -5137,5 +5321,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-23"
+ "last_completed_live_date": "2026-12-24"
 }
