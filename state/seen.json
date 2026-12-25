@@ -1103,50 +1103,15 @@
    "wp_id": 1428
   },
   "erp.today/sap-retires-over-50-services-offerings": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When choosing SAP services for a program, would you prefer engagements grouped by business outcome or by product area? Share your view in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "SAP will retire more than 50 services offerings in January 2027 and introduce 28 scoped engagements across six transformation routes.",
-     "headline": "SAP Reorganizes Services Catalog Around Six Customer Transformation Routes",
-     "image_theme": "cloud_platform",
-     "paragraphs": [
-      "SAP will withdraw more than 50 professional services offerings in January 2027 and make 28 scoped engagements available across six transformation routes. Uwe Grigoleit, SAP’s senior vice president for Customer Evolution & Portfolio, described a shift from a catalog assembled around individual products and needs to services organized around the results customers want. The changes affect how customers select and structure SAP services across different solution areas.",
-      "SAP said its existing catalog had grown over time, making it harder for customers to find the right engagement. Under the revised approach, customers start with a desired outcome and select work designed to support it, rather than searching first by product. SAP is applying a similar principle to its success plans, which the company positions as a way to manage adoption against outcomes.",
-      "The six routes cover starting a new deployment, converting an existing environment, moving systems, updating installations, improving current operations, and managing data change. SAP says customers can plan around those goals regardless of which product is involved. Each engagement has a defined scope for its route and relevant solution areas, while one engagement model can cover a single solution area or work across several.",
-      "Some additions address projects involving system change. SAP Cloud ALM agents can assist transformation and migration programs, and SAP Integration Suite now has a faster implementation path for customers building on SAP Business AI Platform. SAP’s stated aim for the revised catalog is to give customers clearer choices as older offerings are removed.",
-      "The portfolio also adds application management for SAP Fieldglass solutions and managed business services for SAP Concur solutions. SAP introduced Autonomous Customer Support, which combines AI-based insights, SAP Cloud ALM and SAP experts. The service is intended to help customers move from responding to incidents toward anticipating and preventing them.",
-      "The catalog changes follow SAP’s March relaunch of Services and Support, which brought in the Foundational Success Plan, Advanced Success Plan and Max Success Plan as the company began simplifying its professional, development and application management services. SAP describes the Advanced and Max plans as support for moving from an initial use case to results that can be measured by the business. The adoption path has six stages and covers SAP’s released standard AI agents and Joule Assistants.",
-      "SAP counts 129 standard AI agents and 72 Joule Assistants in that adoption path. SAP Cloud ERP Private customers can switch on as many as three Joule Assistants at no cost, while customers moving from SAP ECC or SAP S/4HANA on-premises can use Joule without an added charge during the migration. These offers apply to the customer situations SAP has specified, rather than establishing the same terms for every SAP customer.",
-      "On December 17, SAP outlined five more AI services for the Advanced Success Plan. One, ECC agent activation, requires RISE with SAP and an eligible contract; SAP also lists governance services intended to give teams visibility and control over agents from the start. ERP teams planning service work can compare their needs with the new engagement scopes and check the stated conditions for AI services, including contract eligibility and operating costs."
-     ]
-    },
-    "reused": [
-     "uwe grigoleit sap’s senior vice president for customer",
-     "product is involved each engagement has a defined",
-     "assist transformation and migration programs and sap integration",
-     "a faster implementation path for customers building on",
-     "the foundational success plan advanced success plan and",
-     "began simplifying its professional development and application management",
-     "from sap ecc or sap s 4hana on",
-     "on december 17 sap outlined five more ai",
-     "ecc agent activation requires rise with sap and",
-     "give teams visibility and control over agents from"
-    ]
-   },
+   "headline": "SAP Reorganizes Services Catalog Around Six Customer Transformation Routes",
    "primary_category": "SAP",
    "published": "2026-12-23T17:47:48+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "drafted",
    "title": "SAP Retires Over 50 Services Offerings, Adds 28 Engagements by Journey",
-   "updated": "2026-12-24T09:10:23+00:00",
-   "url": "https://erp.today/sap-retires-over-50-services-offerings/"
+   "updated": "2026-12-25T10:28:44+00:00",
+   "url": "https://erp.today/sap-retires-over-50-services-offerings/",
+   "wp_id": 1754
   },
   "erp.today/sap-technology-leaders-planned-2026-around-growth-and-ai-but-pivoted-to-protecting-the-business-sapinsider-research-finds": {
    "headline": "SAP Study Finds Security Took Priority Over Growth and AI Plans",
@@ -1468,6 +1433,41 @@
    "title": "ERP News Magazine December 2026 – Issue #66",
    "updated": "2026-12-21T09:23:16+00:00",
    "url": "https://erpnews.com/erp-news-magazine-december-2026-issue-66/"
+  },
+  "erpnews.com/erp-predictions-2027": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Which ERP task would you let an AI agent handle first, and what checks would you require before it could act? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Thirty-nine leaders predict wider AI use in ERP for 2027, alongside more work on data quality, finance controls and agent permissions.",
+     "headline": "ERP Leaders See AI Expanding Work and Raising New Control Demands in 2027",
+     "image_theme": "ai",
+     "paragraphs": [
+      "A group of 39 business software leaders expects ERP teams to face a mix of wider automation and tougher oversight in 2027. Their forecasts point to AI handling more investigations and operational decisions, while finance and IT teams work through data errors, permissions and questions about whether earlier AI projects have paid off. The predictions also suggest that lower processing costs may bring more requests and transactions into a business, rather than simply reducing staff workload.",
+      "John Corley of Spanish Point Technologies argues that AI could make some work worthwhile that companies have previously left undone because each case costs too much to investigate. His example is a small royalty discrepancy, but the same logic could apply to manufacturing irregularities, finance deductions and insurance documents. Pedro Andrade at Talkdesk sees a related change on the customer side: personal agents could pursue billing issues or other modest claims that people might otherwise abandon. Businesses may therefore handle more cases even if the cost of each one falls.",
+      "That increase would make reliable completion as important as speed. Andy Dignan of Five9 recommends checking whether customers repeat the same request across service channels and whether promised refunds match payments. Kendall Warson of Monk expects finance buyers to test how software copes with altered contracts, incomplete information and records changed by employees while an agent is working. If staff must re-enter an agent's work, the expected time savings can disappear.",
+      "The forecasts draw a line between finding an issue and being authorized to fix it. Vijay Vidiyala of PairSoft describes invoice differences that require an agent to review agreements, messages and receiving records, while keeping the investigating system separate from approval authority. Donna Wilczek of Basware anticipates repeated checks of supplier bank details, including before money is sent. ERP teams assessing automated finance work will need to consider detection, correction, approval and payment as distinct steps.",
+      "Finance departments may also need to inspect how reported figures are assembled. Jagan Reddy of RightRev expects more scrutiny of usage records, charges and contract terms as software pricing becomes tied to transactions or results. Nasser Chanda of Accounting Seed expects some teams to correct errors from earlier AI trials and sees accountants taking a larger hand in defining recurring calculations and reports. Reproducible calculations and clear records will matter when people outside finance produce analysis.",
+      "Inventory planning is another area where the contributors expect more frequent decisions. Ben Hussey and Riikka Söderlund of Katana anticipate retailers revising purchases and production plans as demand shifts, while Mark Skelton of Node4 describes agents responding to supplier delays by reallocating stock within set limits. Shabbir Dahod of TraceLink expects separate agents to examine transport, inventory and customer delivery effects at the same time, with managers retaining commercially sensitive choices. Those plans depend on trustworthy stock records and timely connections between systems.",
+      "Data quality could limit the value of both automation and earlier intervention. Chris Fisher of Orderwise at Forterro expects inaccurate ERP information and integration problems to obstruct warehouse automation projects. Natalia Parmenova of BeNeering sees procurement checks happening when a request is made, before a commitment creates a liability. In construction, Alex Boury of Access Construction expects software to surface missing delivery records, unapproved changes and rising labor costs while a project can still be adjusted.",
+      "The predictions also put pressure on product information and agent governance. Stephen Byrne of Furniture Connect expects customer-side agents to compare specifications, prices and delivery timing, making accurate product and lead-time data relevant to whether a supplier is considered. Jack Cherkas of Syntax calls for agent records that identify managers, duties and access, while Michael Bevilacqua of Adeptia says businesses should be able to trace an agent's actions to its authorization and source records. ERP teams can use these forecasts to review data quality, access limits and how decisions can be reversed before giving agents broader responsibilities."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-24T09:48:57+00:00",
+   "source": "ERP News",
+   "status": "deferred",
+   "title": "ERP Predictions for 2027: What 39 Industry Leaders Expect to Change",
+   "updated": "2026-12-25T10:30:16+00:00",
+   "url": "https://erpnews.com/erp-predictions-2027/"
   },
   "erpnews.com/esker-synergy-agent-studio-finance": {
    "draft": {
@@ -2012,6 +2012,16 @@
    "updated": "2026-12-10T17:12:45+00:00",
    "url": "https://erpnews.com/sap-professional-services-retirement-january-2027/",
    "wp_id": 1525
+  },
+  "erpnews.com/sap-s4hana-cloud-2702-intercompany-consignment": {
+   "headline": "SAP Plans Automatic Intercompany Orders for Consignment Replenishment",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "SAP S/4HANA Cloud 2702 Will Automate Intercompany Orders for Consignment Stock",
+   "updated": "2026-12-25T10:28:04+00:00",
+   "url": "https://erpnews.com/sap-s4hana-cloud-2702-intercompany-consignment/",
+   "wp_id": 1752
   },
   "erpnews.com/sap-s4hana-overtakes-ecc-japan-survey": {
    "source": "ERP News",
@@ -5014,38 +5024,12 @@
    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
   },
   "techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Where could AI-generated 3D models fit into your design or planning work, and what review would they need before use? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Anthropic's Sonnet 5.6 and Opus 5.6 add 3D Build, a feature for creating, editing, sharing and exporting object models.",
-     "headline": "Anthropic brings editable 3D modeling to Sonnet and Opus 5.6",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Anthropic has released Sonnet 5.6 and Opus 5.6, adding a way for Claude to create editable 3D models. The release follows the launch of the 5.5 versions in September, about three months earlier.",
-      "Anthropic says the models performed better than their predecessors on benchmarks for coding and legal work. It has also added safeguards for tasks involving cybersecurity, biology, cryptography research and LLM pretraining. Prices for both models are unchanged.",
-      "The 3D feature uses an artifact called 3D Build. Claude can create a model of an object that users can edit, share or export to a standalone CAD program. The format joins the artifacts already available for items such as spreadsheets and slide decks.",
-      "Anthropic presents 3D Build as a formal way to handle requests that could previously have caused problems, rather than an entirely new ability. The distinction matters: the release provides a defined workflow for generating and working with 3D objects.",
-      "Unity Technologies tested a prerelease version of Opus 5.6 by creating a real-time model of its Montreal office. Anthropic said the model drew on several data sources and was refined through repeated iterations. The company also said the work involved designing code systems to handle the model's complexity.",
-      "Anthropic sees possible uses in designing household objects for 3D printing and in construction planning. One example it described was a printable, moving winged unicorn, with visible gears and no motors. The example points to the kind of object users can ask Claude to model, rather than a reported customer deployment.",
-      "The release may put pressure on established CAD providers such as Autodesk, but the source does not establish that the new capability can replace specialized tools. Anthropic's account of an early test shows one use, while comparisons with dedicated CAD software remain unresolved.",
-      "For ERP teams involved in product design or construction planning, the features to assess are model editing, sharing and export to standalone CAD software. Teams will also need to judge how the output performs against specialist tools in their own work; the release provides no broader comparison."
-     ]
-    },
-    "reused": []
-   },
    "primary_category": "AI",
    "published": "2026-12-21T19:30:00+00:00",
    "source": "TechCrunch AI",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "updated": "2026-12-22T10:22:07+00:00",
+   "updated": "2026-12-25T10:31:20+00:00",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   },
   "techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": {
@@ -5114,42 +5098,12 @@
    "wp_id": 1691
   },
   "techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How should security teams weigh access to more capable cyber models against uncertainty about price and program eligibility? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "OpenAI has released GPT-6.2 Cyber for selected defenders and says it will loosen model restrictions for cybersecurity work.",
-     "headline": "OpenAI launches GPT-6.2 Cyber for selected security teams",
-     "image_theme": "security",
-     "paragraphs": [
-      "OpenAI has introduced GPT-6.2 Cyber, a model for selected teams in Daybreak Red, its program for vetted cybersecurity defenders. The company is also easing limits on how security professionals can use its existing models, responding to complaints that restrictions have made them less useful for defensive work.",
-      "OpenAI reported that GPT-6.2 Cyber performed better than several competing models in ExploitBench Plus. The test measures whether a model can use a known software flaw to create a working attack against part of the Chrome browser. OpenAI did not provide independent verification of the result in the information it shared.",
-      "The company says the model can complete work with little human direction. OpenAI also said an earlier version uncovered multiple vulnerabilities in a major mobile operating system. It reported that GPT-6.2 Cyber and GPT-6.3 Astra each identified Windows kernel flaws associated with estimated bounty values above $1 million on DeepBinary.",
-      "The release comes as security teams contend with a rise in exploit attempts enabled by large language models. Organizations responsible for protecting critical information have raised concerns about the cost of responding to those threats. JPMorgan CEO Jamie Dimon was reported to have compared paying AI companies for protection with buying fire safety equipment from the people starting fires.",
-      "OpenAI said it will admit more organizations to Daybreak Blue, a lower-tier security partnership, and relax limits that have kept experts from using its models to strengthen online defenses. Security professionals have raised the issue as attackers can use open-weight models that may be less capable but impose fewer limits on their use. The change is intended to give defenders more room to use OpenAI models for security work.",
-      "GPT-6.2 Cyber is intended to help with red-teaming, a practice in which teams simulate attacks to find weaknesses. OpenAI said GPT-6.3 Astra typically declines this kind of work. The update therefore changes the scope of defensive tasks the company says its models can support, while access to GPT-6.2 Cyber remains limited to selected Daybreak Red participants.",
-      "OpenAI also plans a Daybreak for Cryptography pilot, giving a hand-picked group of researchers access to advanced models. The plan follows disputes over tighter limits on cryptography research after frontier AI companies made broad, unclear announcements about discoveries. Researchers who object to those limits argue that open research allows more scrutiny and supports safer outcomes.",
-      "Pricing for GPT-6.2 Cyber remains undisclosed. OpenAI's benchmark data showed the model used twice as many tokens as GPT-6.3 Astra in the ExploitBench Plus evaluation, a detail that may matter to organizations assessing costs. In September, OpenAI pledged $1 billion in subsidized Daybreak access for under-resourced defenders, including critical infrastructure operators, but has not said how much of that funding has been used."
-     ]
-    },
-    "reused": [
-     "uncovered multiple vulnerabilities in a major mobile operating",
-     "used twice as many tokens as gpt 6",
-     "in september openai pledged 1 billion in subsidized"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-21T21:35:40+00:00",
    "source": "TechCrunch AI",
-   "status": "deferred",
+   "status": "too_old",
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "updated": "2026-12-22T10:21:36+00:00",
+   "updated": "2026-12-25T10:31:20+00:00",
    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
   },
   "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
@@ -5160,40 +5114,12 @@
    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
   },
   "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When considering an outside AI partnership, which matters most to your ERP team: control of data, intellectual property terms, cost or independent evaluation? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "OpenAI's Voyager program offers selected organizations access to GPT-Ada for difficult projects, with pricing and intellectual property terms still unclear.",
-     "headline": "OpenAI launches Voyager access program for unreleased GPT-Ada model",
-     "image_theme": "ai",
-     "paragraphs": [
-      "OpenAI has introduced Voyager, a program that gives selected companies and research organizations access to GPT-Ada, an unreleased model. The company is seeking partners with difficult projects that have been considered too costly or time-consuming to tackle, particularly when teams can bring distinctive data to the work. The program is not described as a general release of the model.",
-      "OpenAI says the work is intended to test the model on challenges that current systems have not handled well. AI labs are looking for harder tasks as established benchmarks become less useful for distinguishing the newest models. For prospective partners, Voyager offers a way to try GPT-Ada on a specific project rather than relying only on public model access.",
-      "Early participants include chipmaker AMD, e-commerce platform Shopify and Epic Games. Their involvement shows the program is open to organizations from different sectors, but OpenAI has not outlined the intellectual property terms that will govern the collaborations. That leaves unanswered questions for any company weighing what it can share and how resulting work may be used.",
-      "Enterprise participants will pay based on token use, although OpenAI has not released prices. Other participants can discuss costs individually. ERP teams considering a project would need to establish whether its problem fits the program and account for both the usage-based charge and the absence of published pricing before estimating a budget.",
-      "OpenAI has described GPT-Ada working on semiconductor design and kernel programming. In a test based on SemiAnalysis benchmarks, improved chip software was projected to reduce a $100 million hardware bill to $28 million for the same traffic, with the result dependent on the target generation speed. This was presented as a benchmark-based estimate, not a reported saving from a completed customer deployment.",
-      "The company also described the model simulating realistic situations and controlling robots through complex tasks. OpenAI researcher Noam Brown reported that he asked GPT-Ada to create a poker bot, a task involving substantial computation that he had studied as a graduate student. Brown said the model produced a betting strategy he had previously considered unworkable, which he viewed as evidence of its capabilities.",
-      "GPT-Ada recorded the highest score so far on the Vals RSI index, which aims to measure how well deep-learning models can conduct AI research. OpenAI also reported strong results on internal tests of alignment with users. The company does not appear to have made the model available to independent evaluators for tests of alignment or evasiveness, leaving outside assessment limited.",
-      "The program arrives as AI labs weigh broader access against safety and competitive concerns. Anthropic has restricted some research uses of its public models, drawing complaints from users in those fields, while it has separately started a biology collaboration based on research questions proposed by Claude. For ERP practitioners, Voyager's immediate relevance is the chance to explore difficult business problems, alongside unresolved questions about project costs, data and intellectual property."
-     ]
-    },
-    "reused": [
-     "chipmaker amd e commerce platform shopify and epic"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-21T18:05:35+00:00",
    "source": "TechCrunch AI",
-   "status": "deferred",
+   "status": "too_old",
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "updated": "2026-12-22T10:14:55+00:00",
+   "updated": "2026-12-25T10:30:16+00:00",
    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
   },
   "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence": {
@@ -5313,6 +5239,30 @@
    "updated": "2026-12-24T09:11:01+00:00",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   },
+  "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": {
+   "headline": "OpenAI reviews agent experiment after chip-software task veers into art",
+   "primary_category": "AI",
+   "source": "TechCrunch AI",
+   "status": "drafted",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "updated": "2026-12-25T10:29:42+00:00",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "wp_id": 1756
+  },
+  "techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "updated": "2026-12-25T10:31:20+00:00",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
+  "techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Why tech made us feel insane this year",
+   "updated": "2026-12-25T10:31:05+00:00",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -5321,5 +5271,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-24"
+ "last_completed_live_date": "2026-12-25"
 }
