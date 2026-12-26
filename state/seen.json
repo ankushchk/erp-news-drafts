@@ -746,45 +746,12 @@
    "wp_id": 1471
   },
   "erp.today/informatica-expands-ai-agents-access-to-governed-data-on-aws": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How does your team check that an AI agent is using governed ERP data with the right access permissions? Share your experience in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Informatica has connected its governance and master data services with AWS agent tools, while leaving ERP coverage and permission handling for teams to verify.",
-     "headline": "Informatica adds AWS agent connections to its governance and master data tools",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Informatica, part of Salesforce, has added and expanded connections that let AI agents built on Amazon Web Services (AWS) use its data governance and master data services. The company announced the changes at AWS re:Invent. The new options include generally available tools for AWS Quick, Amazon Bedrock AgentCore and AWS Agent Registry, plus a preview integration for Kiro.",
-      "The connections use Model Context Protocol (MCP), a way for AI applications to locate and call external tools and data. Informatica’s MCP servers connect agents to Cloud Data Governance and Catalog and Master Data Management. Agents can use them to find governed information across business areas, retrieve answers from catalog-listed datasets and identify relationships among records.",
-      "AWS Agent Registry is a catalog where teams can find and reuse approved agents and tools. Informatica’s listing there entered preview for U.S. regions in May. The company said its MCP servers were already generally available in AWS Quick for U.S. customers.",
-      "An Informatica plugin for AWS Quick brings the same data context to business users. The Kiro integration, which remains in preview, is intended to let developers build data integration pipelines within their coding workflow. Informatica also opened a cloud point of delivery in India, giving customers there an option to run its services nearer to their data.",
-      "For ERP teams, a key use case is access to governed master data. Informatica Master Data Management can manage records held across systems, including SAP S/4HANA, SAP ECC and non-SAP customer software. An AWS-based agent could consult governed supplier or product records rather than relying on a copy held in one individual application.",
-      "That use case depends on data preparation that the new connections do not replace. Records still need to be matched, definitions aligned and datasets entered in the catalog before an agent can draw on them. The announcement does not identify a direct connection to an ERP system, so teams will need to establish which ERP data their existing Informatica environment covers.",
-      "Access controls also need attention. Informatica has identified unverified user authorization as a risk for AI agents, but the announcement does not detail how a person’s permissions apply to an MCP request. Teams should determine which identity and access rules govern agent requests, and what activity is recorded, before connecting agents to live business information.",
-      "The release links AWS tools for building and managing agents with Informatica services that organize and govern enterprise data. For ERP practitioners, the practical questions are whether the relevant records are already governed and cataloged, and how access will be checked when an agent requests them. The announcement provides no further detail on ERP-specific connections or permission handling."
-     ]
-    },
-    "reused": [
-     "ai agents built on amazon web services aws",
-     "for aws quick amazon bedrock agentcore and aws",
-     "cloud data governance and catalog and master data",
-     "developers build data integration pipelines within their coding",
-     "workflow informatica also opened a cloud point of",
-     "sap s 4hana sap ecc and non sap"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-22T15:21:56+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Informatica Expands AI Agents’ Access to Governed Data on AWS",
-   "updated": "2026-12-23T09:04:44+00:00",
+   "updated": "2026-12-26T08:55:13+00:00",
    "url": "https://erp.today/informatica-expands-ai-agents-access-to-governed-data-on-aws/"
   },
   "erp.today/integrations-new-role-in-the-ai-era": {
@@ -1225,42 +1192,26 @@
    "updated": "2026-12-06T07:39:16+00:00",
    "url": "https://erpnews.com/acumatica-joe-gibbs-racing-2027/"
   },
+  "erpnews.com/ai-hr-policy-management": {
+   "headline": "AI Policy Review Can Help HR Teams Find Conflicting Rules",
+   "primary_category": "AI",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "How AI Software Can Streamline HR Policies and Flag Inconsistencies",
+   "updated": "2026-12-26T08:55:13+00:00",
+   "url": "https://erpnews.com/ai-hr-policy-management/",
+   "wp_id": 1760
+  },
   "erpnews.com/amazon-nova-sap-abap-code-generation-errors": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When evaluating AI-generated ABAP, which check has proved most important in your work: syntax, activation, interface compatibility or regression testing? Share your experience in the comments.",
-     "categories": [
-      "SAP",
-      "AI"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "A SAP and AWS test found that generic ABAP table return types caused 23 failures, while customized Amazon Nova 2 Lite completed 27 of 164 tasks.",
-     "headline": "SAP and AWS Find ABAP Return-Type Rule Behind 23 Coding Failures",
-     "image_theme": "ai",
-     "paragraphs": [
-      "SAP and Amazon Web Services (AWS) found that one ABAP type rule was behind 23 failures in an AI coding test. Their customized Amazon Nova 2 Lite model completed 27 of 164 programming tasks after a process that allowed repeated attempts with compiler and test feedback. The results show that code generation can stop before a program’s logic gets tested when its method declaration does not meet ABAP requirements.",
-      "The recurring problem involved generic internal table types in a method’s RETURNING parameter. ABAP permits generic table declarations in some parameter roles, but a functional method’s returned value must have a fully defined type. That definition needs to specify the table’s line type, category and key so the compiler can determine the result type for callers.",
-      "The researchers tracked generated classes through creation, syntax validation, activation and ABAP Unit testing. Of the 137 tasks the model did not solve, 89 failed syntax checks, 23 compiled but did not match the interface expected by the test framework, 23 ran but failed unit tests, and two did not produce a class. About 83% of the unresolved tasks therefore stopped before functional correctness could be assessed.",
-      "The return-type issue accounted for more than a quarter of the syntax failures. Its 23 cases equaled the number of implementations that reached unit testing but returned incorrect results. Fixing those declarations would have allowed the code to advance in the evaluation, but the report does not establish whether those tasks would then have passed their tests.",
-      "SAP and AWS adapted the model through continued pretraining and supervised fine-tuning, using Amazon Nova Forge. The base model passed 0.6% of tasks on its first attempt, compared with 6% for the customized version. With up to five rounds of compiler or test feedback, pass rates were 4.9% for the base model and 16.5% for the customized model, while syntax failures changed little over successive rounds.",
-      "The researchers said a diagnostic may require coordinated edits rather than a change to the statement that triggered it. Correcting a return declaration, for example, may involve defining a named table type, selecting a key, placing the type in the right class section and keeping the method compatible with its caller. They proposed training with examples that connect errors to validated repairs across multiple interactions.",
-      "A separate set of 23 failures involved code that compiled but could not be called through the interface expected by the tests. In ABAP, method names, parameter names, parameter directions and types form part of that interface; an implementation using an exporting parameter cannot simply replace one expected to return a value. SAP and AWS said another test with exact method signatures supplied to the model could help determine whether the issue was missing context or failure to follow instructions.",
-      "The report also examined SAP Ariba code, where the customized model could select control structures and explain internal components but struggled with references to software-specific interfaces. The researchers distinguished stable language rules, which may benefit from training examples, from release-dependent interface details that must be available from the relevant code repository. The ABAP benchmark itself covered 164 algorithmic tasks and excluded 16 SAP-specific database scenarios; its test system did not include standard SAP business content, so the results do not measure performance on S/4HANA business objects or customer transactional logic.",
-      "For SAP development teams assessing code assistants, the report points to several separate checks: whether generated code passes syntax validation, activates, preserves required interfaces and meets regression tests. The researchers also suggested supplying exact signatures when testing interface compliance. The reported pass rate should be read within the limits of this benchmark, rather than as a measure of how the model handles SAP applications and customer code."
-     ]
-    },
-    "reused": []
-   },
+   "headline": "SAP and AWS Find ABAP Return-Type Rule Behind 23 Coding Failures",
    "primary_category": "SAP",
    "published": "2026-12-23T17:57:13+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "One ABAP Type Error Tripped Up Amazon Nova on 23 Tasks in SAP’s AI Coding Experiment",
-   "updated": "2026-12-24T09:06:18+00:00",
-   "url": "https://erpnews.com/amazon-nova-sap-abap-code-generation-errors/"
+   "updated": "2026-12-26T08:52:51+00:00",
+   "url": "https://erpnews.com/amazon-nova-sap-abap-code-generation-errors/",
+   "wp_id": 1758
   },
   "erpnews.com/appficiency-uk-renewables-netsuite": {
    "headline": "Appficiency Expands UK NetSuite Team to Serve Renewable Energy Firms",
@@ -1958,49 +1909,12 @@
    "wp_id": 1519
   },
   "erpnews.com/sap-pigment-acquisition-analytics-cloud-ibp": {
-   "draft": {
-    "banned": [
-     "ERP Today"
-    ],
-    "data": {
-     "call_to_action": "How do you manage planning data transfers between planning software and your ERP today? Share your experience in the comments.",
-     "categories": [
-      "SAP",
-      "VC NEWS"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "SAP is negotiating to acquire Pigment and says Analytics Cloud and IBP will retain roles, while integration and migration details remain undecided.",
-     "headline": "SAP Plans a Future for Pigment Alongside Analytics Cloud and IBP",
-     "image_theme": "cloud_platform",
-     "paragraphs": [
-      "SAP is in exclusive talks to buy Pigment, a provider of AI-based enterprise planning software. If the deal goes ahead, SAP intends to make Pigment its preferred planning platform, while keeping SAP Analytics Cloud and SAP Integrated Business Planning (IBP) as important parts of its product lineup. The companies expect to complete the transaction in the first half of 2027, subject to approvals and other closing conditions; they have not disclosed the price.",
-      "The proposal would add a new platform to SAP’s planning strategy, which the company described in May 2026 as being built around Analytics Cloud. At that time, SAP presented Analytics Cloud’s planning and forecasting tools alongside data products from SAP Business Data Cloud. Under the proposed plan, Pigment would connect with Business Data Cloud and Joule, with support for financial, supply chain, workforce, sales and spending plans, as well as financial consolidation.",
-      "Pigment’s Graphite calculation engine is designed to let AI agents and employees use the same planning models. The agents can create models, spot anomalies, produce forecasts and prepare reports, working within the platform’s permissions and business rules. SAP’s example of a possible use case involves finance staff assessing the effect of higher raw material costs on product margins while supply chain teams review sourcing and production plans.",
-      "SAP has not announced retirement dates for Analytics Cloud or IBP, a required migration schedule, or changes to existing licensing. It plans to integrate its current planning applications with Pigment, but has not explained how customers could carry forward models they have already built. That leaves open how companies using both current SAP products would divide planning work if Pigment becomes the preferred platform.",
-      "The existing exchange between Analytics Cloud and IBP illustrates why the product relationship matters to users. In a workflow SAP has described, a business sends agreed demand figures from IBP into Analytics Cloud, works out profitability, then returns projected revenue and cost of goods sold by product to IBP. Supply chain teams can use those financial estimates to assess the effects of demand plans.",
-      "How Pigment connects to SAP systems today varies by ERP deployment. For SAP S/4HANA Cloud Public Edition, Pigment offers a connector that brings in information through SAP’s OData v2 APIs, with scheduled imports and options to choose records and fields. Companies running private-cloud or on-premises S/4HANA can use Workato, SAP Integration Suite, scheduled file transfers or Pigment’s Import API; SAP ECC users can use Workato’s Remote Function Call connector, file transfers or APIs.",
-      "The Public Edition connector currently transfers information into Pigment but cannot send planning results back to S/4HANA. A finance team can import actual spending, adjust assumptions and prepare cost center budgets in Pigment, but would need another transfer method to return the finished plan. By contrast, SAP Integrated Financial Planning can send plans from Analytics Cloud to S/4HANA Cloud Public Edition, where they are stored in the ACDOCP financial planning table for comparison with actual expenses.",
-      "SAP has not said whether it will add two-way native connections, extend direct integration to other SAP ERP versions, or provide tools to move existing planning models. Those details will matter to teams assessing how Pigment could fit into current finance and supply chain processes. The transaction is also subject to consultation with Pigment’s works council and regulatory approval.",
-      "Pigment announced a $250 million Series E round two months before the acquisition talks, at a reported valuation of $2.3 billion. The company said its annual recurring revenue passed $100 million earlier in 2026, and named Unilever, Siemens, Danone, Snowflake, ServiceNow and Uber among its customers. SAP expects Pigment co-founders and co-CEOs Eléonore Crespo and Romain Niccoli to continue leading the company; Pigment products are expected to remain available to current customers and connect with other vendors’ software."
-     ]
-    },
-    "reused": [
-     "sap analytics cloud and sap integrated business planning",
-     "in the first half of 2027 subject to",
-     "projected revenue and cost of goods sold by",
-     "sap integration suite scheduled file transfers or pigment’s",
-     "plans from analytics cloud to s 4hana cloud",
-     "co founders and co ceos el onore crespo"
-    ]
-   },
    "primary_category": "SAP",
    "published": "2026-12-22T14:14:13+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "too_old",
    "title": "SAP Says Analytics Cloud and IBP Will Remain Core Products if It Acquires Pigment",
-   "updated": "2026-12-23T09:01:56+00:00",
+   "updated": "2026-12-26T08:53:54+00:00",
    "url": "https://erpnews.com/sap-pigment-acquisition-analytics-cloud-ibp/"
   },
   "erpnews.com/sap-professional-services-retirement-january-2027": {
@@ -5172,40 +5086,12 @@
    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
   },
   "techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How would a restriction on AI assistants in a customer messaging channel affect the tools your team offers or supports? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Together We Fight Society wants India’s competition regulator to restore rival AI access to WhatsApp or restrict Meta’s Muse in India.",
-     "headline": "Indian nonprofit asks CCI to curb Meta’s Muse rollout over rival AI access",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Together We Fight Society has asked India’s Competition Commission of India (CCI) to restrict Meta’s Muse assistant on WhatsApp unless competing AI assistants and agents can also operate on the platform. The nonprofit wants the regulator to require Meta to restore access for rivals or, if it does not, prevent Meta from offering or promoting Muse on WhatsApp in India while competitors remain excluded.",
-      "The request is part of a 505-page complaint filed last week, according to the filing. The CCI has confirmed it received the complaint but had not asked the nonprofit for further information, a person familiar with the matter said.",
-      "Meta launched Muse in India last week, two days after ending third-party AI agents’ access to the WhatsApp Business API for customer services. WhatsApp has more than 500 million users in India, its largest market by user count.",
-      "Together We Fight Society argues that Meta is using WhatsApp’s strength in Indian messaging to give its own assistant an advantage in the market for AI agents. It says competing providers are being denied access to a channel that Meta can use to reach customers.",
-      "The complaint also seeks orders under Section 48 of India’s Competition Act, which covers company liability for violations. The nonprofit says its aim is to support consumer choice and competition, rather than target a particular company.",
-      "WhatsApp changed the terms of its business platform in October 2025 to bar third-party AI chatbots from providing services through the app. The restriction took effect in January 2026 and affected developers including OpenAI, Perplexity and Microsoft.",
-      "Regulators in several other markets have acted or begun examining the policy. Britain’s Competition and Markets Authority ordered Meta earlier this month to keep rival assistants and agents available during its investigation, while the European Commission issued an interim order in June requiring access for competing general-purpose AI assistants. Brazil’s competition regulator opened formal proceedings last week after previously directing Meta to restore access.",
-      "Indian media reported last week that the IT ministry had indicated it planned to summon Meta over the restrictions, but the ministry had taken no formal action. Together We Fight Society has also brought a competition complaint against Apple: its 2021 filing led the CCI to open an investigation into the App Store later that year. ERP and customer-service teams should watch whether the CCI orders changes to WhatsApp access or limits Muse, since the case concerns how AI services reach customers through business messaging."
-     ]
-    },
-    "reused": [
-     "the complaint also seeks orders under section 48"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-22T13:33:18+00:00",
    "source": "TechCrunch AI",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "updated": "2026-12-23T09:06:12+00:00",
+   "updated": "2026-12-26T08:55:13+00:00",
    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
   },
   "techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
@@ -5263,6 +5149,13 @@
    "updated": "2026-12-25T10:31:05+00:00",
    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
   },
+  "techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "updated": "2026-12-26T08:53:54+00:00",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -5271,5 +5164,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-25"
+ "last_completed_live_date": "2026-12-26"
 }
