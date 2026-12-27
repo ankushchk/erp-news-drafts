@@ -584,42 +584,12 @@
    "wp_id": 1613
   },
   "erp.today/construction-firm-plans-erp-exit-as-it-builds-on-palantir": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Which finance or operational processes would you be comfortable moving outside your ERP, and which would you keep inside it? Share your experience in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "low",
-     "editorial_value": "major",
-     "erp_relevant": true,
-     "excerpt": "Thomas Cavanagh Construction plans to move core processes to Palantir Foundry and retire its ERP by the end of 2027.",
-     "headline": "Cavanagh Aims to Retire Its ERP by 2027 Using Palantir Foundry",
-     "image_theme": "ai",
-     "paragraphs": [
-      "Thomas Cavanagh Construction plans to stop using its ERP by the end of 2027, shifting business processes to systems built around Palantir Foundry. Joe Patrois, the company’s chief vision and product officer, outlined the plan at Palantir’s AIPCon 12 conference. He described work with Cavtera, a construction technology business, to move operational and financial activities onto the platform.",
-      "Foundry brings company information together in an ontology: a model of business entities and the relationships between them. At Cavanagh, that model includes workers, equipment, materials and contractual agreements. Applications and AI tools can use the connected information, rather than relying on separate stores for each business function.",
-      "Examples in Patrois’s presentation included a view of the equipment fleet, with tools for monitoring utilization and idle time. Other demonstrations applied AI to timecard information and connected jobs, shifts and labor records. These examples show the types of daily work Cavanagh is building around its shared data model, although the presentation did not specify how widely each tool is in use.",
-      "The proposed change reaches beyond an added interface for the existing ERP. Procurement and contract processes have already moved out of the system, according to the presentation, with finance and payroll functions also being shifted. Those activities include accounts payable, accounts receivable and job costing; the general ledger remains separate as the accounting record and is linked to the model.",
-      "The work began well before the conference presentation. In May, Cavanagh said it had spent about 18 months moving information from tendering through financial reporting into Foundry. Jim Orban, chief operating officer of Cavanagh Group of Companies, reported that the contractor had replaced several software platforms within a year and rebuilt important workflows in Foundry.",
-      "Cavanagh has business interests tied to this approach as well as its own implementation. The company has started selling solutions based on Foundry, and Cavtera launched in June to develop custom operational systems for construction and heavy industry. Cavtera draws on Cavanagh’s construction experience, with Orban serving as president and Patrois as product chief; Cavanagh has extended its Palantir agreement through 2035.",
-      "The plan differs from modernization approaches that leave the ERP as the place where business rules and transactions reside, while adding AI as a way to interact with it. Cavanagh is relocating processes to a data platform, leaving the general ledger as a separate accounting record. Palantir’s December partnership with Thinking Machines Lab also gives commercial customers a way to train AI models using their own decision records and retain the tuned results.",
-      "For ERP and finance teams, the implementation raises practical questions about controls and platform reliance. Approvals, audit trails and compliance responsibilities still apply when work moves outside an ERP, and finance teams need to account for activity processed elsewhere and reconcile it with the ledger. Teams considering a similar design will also need to assess where business logic will live, how portable it is and what their platform agreements allow if they later want to move."
-     ]
-    },
-    "reused": [
-     "foundry jim orban chief operating officer of cavanagh",
-     "custom operational systems for construction and heavy industry",
-     "as president and patrois as product chief cavanagh"
-    ]
-   },
    "primary_category": "AI",
    "published": "2026-12-23T17:57:17+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "too_old",
    "title": "Construction Firm Plans ERP Exit as It Builds on Palantir",
-   "updated": "2026-12-24T09:17:22+00:00",
+   "updated": "2026-12-27T09:08:24+00:00",
    "url": "https://erp.today/construction-firm-plans-erp-exit-as-it-builds-on-palantir/"
   },
   "erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek": {
@@ -1002,42 +972,12 @@
    "wp_id": 1468
   },
   "erp.today/sap-free-joule-studio-runtime-ends-december-ai-units": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How are you planning to track and assign the operating costs of AI agents as usage grows? Share your experience in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "SAP will end no-cost Joule Studio runtime access for select customers after December 2026 and has outlined services to help customers plan AI usage.",
-     "headline": "SAP to End No-Cost Joule Agent Hosting After 2026",
-     "image_theme": "ai",
-     "paragraphs": [
-      "SAP will end its no-cost hosting offer for customer-built AI agents on the SAP-managed Joule Studio runtime after December 2026. The offer applies to select customers, while Joule Studio’s tools for building and testing agents will remain free within fair-use limits. Customers using SAP-provided agents already pay for their operation through SAP’s AI Units system.",
-      "AI Units are the consumption measure for Premium AI, which includes Joule agents and AI features beyond the base tier included with SAP cloud subscriptions. SAP counts each action an agent performs as it runs, including a service call or a workflow trigger, and each action used 0.02 AI Units in 2026. Base AI features do not draw from the AI Units pool.",
-      "Customers purchase AI Units for a year, and any balance left over expires after 12 months. SAP for Me displays usage and billing information close to real time. The approaching end of the runtime offer, combined with usage-based charges for SAP-delivered agents, gives customers two separate operating costs to consider as they plan AI budgets for 2027.",
-      "On December 17, SAP outlined five AI-related services available through qualifying customer success plans. RISE with SAP customers whose contracts meet the requirements can get expert support to activate generally available AI agents for on-premises ECC, with the service starting in December 2026. SAP checks readiness before activation, and the services cover released capabilities rather than fully custom agent development.",
-      "A separate service is for customers who have already activated SAP’s new Joule assistants and agents. SAP experts can estimate AI Unit consumption, identify the factors behind usage and recommend monitoring and alerts. SAP describes those estimates as indicative because actual agent activity determines the units consumed.",
-      "The other services include guidance for moving to SAP-managed Joule, which is required for the assistants and agents, and help adapting standard agents when they do not meet a customer’s full requirements. For companies building their own agents, the end of free runtime access changes the economics of deployment even though the creation and testing tools remain available at no charge within fair-use limits. SAP is rolling out Joule Studio controls for monitoring agent behavior, model use and spending, and intends to add cost attribution and detection of unusual activity.",
-      "SAP has also shared how it manages its own AI expenses. Lukas Deutsch, SAP’s chief controlling officer, and David Imbert, chief marketing officer for SAP Financial Management, described the company’s use of token limits, workload routing to suitable models, removal of overlapping tools and clearer ownership of costs. SAP said those measures contained a financial exposure in the hundreds of millions of dollars.",
-      "SAP had previously used a central AI budget that supported experimentation but made accountability less clear as consumption grew. Each business area now carries its own token costs, so managers can compare usage with results, while finance has adjusted its forecasts through repeated planning cycles. ERP teams should check whether their success plan qualifies for the services, distinguish development costs from runtime consumption, and use actual usage data when setting agent budgets."
-     ]
-    },
-    "reused": [
-     "have already activated sap’s new joule assistants and",
-     "and david imbert chief marketing officer for sap",
-     "business area now carries its own token costs"
-    ]
-   },
    "primary_category": "SAP",
    "published": "2026-12-23T17:42:07+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "too_old",
    "title": "SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents",
-   "updated": "2026-12-24T09:12:00+00:00",
+   "updated": "2026-12-27T09:06:55+00:00",
    "url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/"
   },
   "erp.today/sap-maps-ai-tools-across-s-4hana-migration-phases": {
@@ -1386,39 +1326,15 @@
    "url": "https://erpnews.com/erp-news-magazine-december-2026-issue-66/"
   },
   "erpnews.com/erp-predictions-2027": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Which ERP task would you let an AI agent handle first, and what checks would you require before it could act? Share your view in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "medium",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Thirty-nine leaders predict wider AI use in ERP for 2027, alongside more work on data quality, finance controls and agent permissions.",
-     "headline": "ERP Leaders See AI Expanding Work and Raising New Control Demands in 2027",
-     "image_theme": "ai",
-     "paragraphs": [
-      "A group of 39 business software leaders expects ERP teams to face a mix of wider automation and tougher oversight in 2027. Their forecasts point to AI handling more investigations and operational decisions, while finance and IT teams work through data errors, permissions and questions about whether earlier AI projects have paid off. The predictions also suggest that lower processing costs may bring more requests and transactions into a business, rather than simply reducing staff workload.",
-      "John Corley of Spanish Point Technologies argues that AI could make some work worthwhile that companies have previously left undone because each case costs too much to investigate. His example is a small royalty discrepancy, but the same logic could apply to manufacturing irregularities, finance deductions and insurance documents. Pedro Andrade at Talkdesk sees a related change on the customer side: personal agents could pursue billing issues or other modest claims that people might otherwise abandon. Businesses may therefore handle more cases even if the cost of each one falls.",
-      "That increase would make reliable completion as important as speed. Andy Dignan of Five9 recommends checking whether customers repeat the same request across service channels and whether promised refunds match payments. Kendall Warson of Monk expects finance buyers to test how software copes with altered contracts, incomplete information and records changed by employees while an agent is working. If staff must re-enter an agent's work, the expected time savings can disappear.",
-      "The forecasts draw a line between finding an issue and being authorized to fix it. Vijay Vidiyala of PairSoft describes invoice differences that require an agent to review agreements, messages and receiving records, while keeping the investigating system separate from approval authority. Donna Wilczek of Basware anticipates repeated checks of supplier bank details, including before money is sent. ERP teams assessing automated finance work will need to consider detection, correction, approval and payment as distinct steps.",
-      "Finance departments may also need to inspect how reported figures are assembled. Jagan Reddy of RightRev expects more scrutiny of usage records, charges and contract terms as software pricing becomes tied to transactions or results. Nasser Chanda of Accounting Seed expects some teams to correct errors from earlier AI trials and sees accountants taking a larger hand in defining recurring calculations and reports. Reproducible calculations and clear records will matter when people outside finance produce analysis.",
-      "Inventory planning is another area where the contributors expect more frequent decisions. Ben Hussey and Riikka Söderlund of Katana anticipate retailers revising purchases and production plans as demand shifts, while Mark Skelton of Node4 describes agents responding to supplier delays by reallocating stock within set limits. Shabbir Dahod of TraceLink expects separate agents to examine transport, inventory and customer delivery effects at the same time, with managers retaining commercially sensitive choices. Those plans depend on trustworthy stock records and timely connections between systems.",
-      "Data quality could limit the value of both automation and earlier intervention. Chris Fisher of Orderwise at Forterro expects inaccurate ERP information and integration problems to obstruct warehouse automation projects. Natalia Parmenova of BeNeering sees procurement checks happening when a request is made, before a commitment creates a liability. In construction, Alex Boury of Access Construction expects software to surface missing delivery records, unapproved changes and rising labor costs while a project can still be adjusted.",
-      "The predictions also put pressure on product information and agent governance. Stephen Byrne of Furniture Connect expects customer-side agents to compare specifications, prices and delivery timing, making accurate product and lead-time data relevant to whether a supplier is considered. Jack Cherkas of Syntax calls for agent records that identify managers, duties and access, while Michael Bevilacqua of Adeptia says businesses should be able to trace an agent's actions to its authorization and source records. ERP teams can use these forecasts to review data quality, access limits and how decisions can be reversed before giving agents broader responsibilities."
-     ]
-    },
-    "reused": []
-   },
+   "headline": "ERP Leaders See AI Expanding Work and Raising New Control Demands in 2027",
    "primary_category": "AI",
    "published": "2026-12-24T09:48:57+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "ERP Predictions for 2027: What 39 Industry Leaders Expect to Change",
-   "updated": "2026-12-25T10:30:16+00:00",
-   "url": "https://erpnews.com/erp-predictions-2027/"
+   "updated": "2026-12-27T09:08:24+00:00",
+   "url": "https://erpnews.com/erp-predictions-2027/",
+   "wp_id": 1762
   },
   "erpnews.com/esker-synergy-agent-studio-finance": {
    "draft": {
@@ -5156,6 +5072,20 @@
    "updated": "2026-12-26T08:53:54+00:00",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
   },
+  "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "updated": "2026-12-27T09:06:55+00:00",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "updated": "2026-12-27T09:07:43+00:00",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -5164,5 +5094,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-26"
+ "last_completed_live_date": "2026-12-27"
 }
