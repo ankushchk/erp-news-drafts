@@ -38,3 +38,9 @@ class PhotoTests(unittest.TestCase):
         decide.side_effect = [dict(query="factory", scene="floor"), dict(accept=True, alt="Factory")]
         _, record = p.select(None, "", "", "", {}, lambda scene: self.raw)
         self.assertEqual(record["provider"], "AI illustration")
+
+    @patch("photography.pexels", return_value=[])
+    @patch("photography.commons")
+    def test_broader_search(self, commons, pexels):
+        commons.side_effect = lambda q, *args: [{"label": q}] if q == "forklift" else []
+        self.assertEqual(next(p.candidates("Warehouse tracking", "barcode scanner"))["label"], "forklift")

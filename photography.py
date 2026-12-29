@@ -5,6 +5,7 @@ import io
 import json
 import logging
 import os
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -24,7 +25,12 @@ def commons(query, template="cc-zero"):
     response = requests.get("https://commons.wikimedia.org/w/api.php", params=params,
                             headers=HEADERS, timeout=15)
     response.raise_for_status()
-    pages = response.json().get("query", {}).get("pages", {}).values()
+    payload = response.json()
+    if "error" in payload:
+        LOG.warning("Commons search error %s", payload["error"].get("code"))
+        return
+    pages = payload.get("query", {}).get("pages", {}).values()
+    LOG.info("Commons %s (%s): %d results", query, template, len(pages))
     for page in sorted(pages, key=lambda p: p["index"]):
         item = page["imageinfo"][0]
         meta = {k: v["value"] for k, v in item["extmetadata"].items()}
@@ -60,7 +66,18 @@ def candidates(headline, query, alternate=None):
                 and item.get("page") and item.get("match")
                 and item["match"].lower() in headline.lower()):
             yield item
-    for term in dict.fromkeys([query, alternate]):
+    broader = []
+    for pattern, terms in [
+        (r"warehouse|inventory|logistics|supply chain", ["forklift", "distribution center"]),
+        (r"manufactur|factory|production line", ["assembly line", "industrial robot"]),
+        (r"cloud|data center|cybersecurity", ["server rack", "data centre"]),
+        (r"agricultur|farming", ["tractor", "harvest"]),
+        (r"retail|ecommerce", ["supermarket", "checkout"]),
+    ]:
+        if re.search(pattern, headline, re.I):
+            broader = terms
+            break
+    for term in dict.fromkeys([query, alternate, *broader]):
         if not term:
             continue
         for source in (pexels, commons, lambda q: commons(q, "PD-USGov")):
@@ -163,7 +180,7 @@ def select(ai, model, headline, excerpt, history, generate):
     counts = {}
     for item in candidates(headline, query, " ".join(str(plan.get("alternate") or "").split()[:3])):
         provider = item["provider"]
-        if item["page"] in seen or counts.get(provider, 0) >= 4:
+        if item["page"] in seen or counts.get(provider, 0) >= 8:
             continue
         counts[provider] = counts.get(provider, 0) + 1
         seen.add(item["page"])
@@ -173,6 +190,8 @@ def select(ai, model, headline, excerpt, history, generate):
             return inspect(raw, item, False)
         except (ValueError, OSError, Image.DecompressionBombError) as exc:
             LOG.info("Skipped %s candidate (%s)", provider, type(exc).__name__)
+        if sum(counts.values()) >= 8:
+            break
         if checked >= 5:
             break
 
