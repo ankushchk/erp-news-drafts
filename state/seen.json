@@ -1,4 +1,5 @@
 {
+ "image_history": {},
  "items": {
   "acumatica.com/corporate-newsroom/press-releases/acumatica-2026-r2-release-with-embedded-ai": {
    "source": "Acumatica Newsroom",
@@ -2900,6 +2901,15 @@
    "updated": "2026-12-08T04:04:35+00:00",
    "url": "https://www.sage.com/en-us/blog/healthcare-finance-system-readiness-check/",
    "wp_id": 1451
+  },
+  "sage.com/en-us/blog/home-health-hospice-intercompany-accounting": {
+   "attempts": 1,
+   "error": "No suitable unique featured image. Story held for review.",
+   "source": "Sage News",
+   "status": "retry",
+   "title": "Intercompany accounting for home health and hospice",
+   "updated": "2026-12-29T14:38:59+00:00",
+   "url": "https://www.sage.com/en-us/blog/home-health-hospice-intercompany-accounting/"
   },
   "sage.com/en-us/blog/how-morning-brew-inc-moves-to-a-two-day-close-as-it-scales": {
    "headline": "Morning Brew Inc. gets financial results a day after its two-day close",
