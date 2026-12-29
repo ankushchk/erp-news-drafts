@@ -123,7 +123,7 @@ def round_robin(lists):
 
 
 # ---------------------------------------------------------------- config & memory
-PRIORITY_CATEGORIES = ("SAP", "IFS", "MICROSOFT", "AI")
+
 EDITORIAL_TZ = ZoneInfo("Asia/Kolkata")
 
 
@@ -323,15 +323,17 @@ def discover_articles(cfg):
             for name, category in categories.items():
                 if name == umbrella or category.get("parent") == umbrella:
                     checks[name][source["name"]] = "read" if articles else "unavailable or empty"
-        articles.sort(key=lambda article: editorial_rank(article, categories))
 
-    search_source = next((source for source in sources if source.get("category_search")), None)
-    if search_source:
+    for search_source in sources:
+        if not search_source.get("category_search"):
+            continue
         with ThreadPoolExecutor(max_workers=3) as pool:
             searches = pool.map(lambda name: search_category(search_source, name, cfg), categories)
             for category, (articles, status) in zip(categories, searches):
                 checks[category][f"{search_source['name']} search"] = status
                 if articles:
+                    for article in articles:
+                        article["search_hint"] = category
                     batches.append(articles)
 
     candidates = {}
@@ -833,16 +835,44 @@ def connect_wordpress(cfg, dry_run, check_connections):
 
 
 # ---------------------------------------------------------------- editorial selection
-def editorial_rank(candidate, categories_cfg):
-    headline = candidate["title"].lower()
-    for rank, category in enumerate(PRIORITY_CATEGORIES):
-        keywords = (keyword for name, config in categories_cfg.items()
-                    if name == category or config.get("parent") == category
-                    for keyword in config.get("keywords", []))
-        if any(re.search(r"(?<![a-z0-9])" + re.escape(keyword.lower()) + r"(?![a-z0-9])",
-                         headline) for keyword in keywords):
-            return rank
-    return len(PRIORITY_CATEGORIES)
+def balanced_queue(articles, cfg, state, today, covered):
+    """Rotate by recent primary coverage. Hints affect order only, never WP tagging."""
+    categories = cfg["categories"]
+    sources = {s["name"]: s.get("category") for s in cfg["sources"]}
+    def family(name):
+        return categories.get(name, {}).get("parent", name)
+
+    recent = {}
+    for item in state["items"].values():
+        name = item.get("primary_category")
+        if name not in categories or item.get("status") != "drafted":
+            continue
+        stamp = parse_date(item.get("updated", ""))
+        if stamp:
+            day = stamp.astimezone(EDITORIAL_TZ).date()
+            for group in {name, family(name)}:
+                recent[group] = max(day, recent.get(group, dt.date.min))
+
+    names = sorted(categories, key=lambda n: (bool(categories[n].get("fallback_last")),
+                                                not categories[n].get("parent")))
+    patterns = {n: re.compile(r"(?<![a-z0-9])(?:" + "|".join(
+        re.escape(str(k)) for k in [n, *categories[n].get("keywords", [])]) +
+        r")(?![a-z0-9])", re.I) for n in names}
+    buckets = {}
+    for article in articles:
+        hint = next((n for n in names if patterns[n].search(article["title"])), None)
+        hint = hint or sources.get(article["source"]) or article.get("search_hint")
+        buckets.setdefault(hint, []).append(article)
+
+    rotation = {n: (i - today.toordinal()) % len(names) for i, n in enumerate(names)}
+    def rank(name):
+        return (name in covered, recent.get(name, dt.date.min), rotation.get(name, len(names)))
+    groups = {}
+    for name in sorted(buckets, key=rank):
+        groups.setdefault(family(name), []).append(buckets[name])
+    used = {family(n) for n in covered}
+    order = sorted(groups, key=lambda n: (n in used, *rank(n)))
+    return round_robin([round_robin(groups[n]) for n in order])
 
 
 def primary_category(categories, categories_cfg):
@@ -1150,6 +1180,7 @@ def main():
 
     log.info("\nLooking for articles...")
     queue, ctx["source_checks"] = discover_articles(cfg)
+    queue = balanced_queue(queue, cfg, state, editorial_date, covered_today)
 
     covered_sources = {url_key(url) for url in settings.get("already_covered_sources", [])}
     results, fatal = [], None

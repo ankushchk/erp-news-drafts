@@ -12,7 +12,7 @@ class PhotoTests(unittest.TestCase):
 
     def test_duplicate(self):
         _, _, record = p.prepare(self.raw, {})
-        for img in (self.img, self.img.resize((1280, 800)), ImageOps.crop(self.img, (160, 100))):
+        for img in (self.img, ImageOps.mirror(self.img), self.img.resize((1280, 800)), ImageOps.crop(self.img, (160, 100))):
             with self.assertRaises(ValueError):
                 p.prepare(p.jpeg(img), {"prior": record})
 

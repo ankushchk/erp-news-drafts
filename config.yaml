@@ -77,6 +77,7 @@ sources:
 
   - name: ERP News
     feed: https://erpnews.com/feed/
+    category_search: https://erpnews.com/
     listing: https://erpnews.com/
     link_pattern: '^https://(www\.)?erpnews\.com/[a-z0-9]+(-[a-z0-9]+){3,}/?$'
 

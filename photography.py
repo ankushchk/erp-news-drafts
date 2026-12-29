@@ -54,17 +54,20 @@ def pexels(query):
                        provider="Pexels", credit=photo["photographer"])
 
 
-def candidates(headline, query):
+def candidates(headline, query, alternate=None):
     for item in json.loads(Path("approved_photos.json").read_text()):
         if (item.get("license") in ("CC0", "Public domain", "Approved editorial use")
                 and item.get("page") and item.get("match")
                 and item["match"].lower() in headline.lower()):
             yield item
-    for source in (pexels, commons, lambda q: commons(q, "PD-USGov")):
-        try:
-            yield from source(query)
-        except (requests.RequestException, KeyError, TypeError, ValueError) as exc:
-            LOG.warning("%s search unavailable (%s)", source.__name__, type(exc).__name__)
+    for term in dict.fromkeys([query, alternate]):
+        if not term:
+            continue
+        for source in (pexels, commons, lambda q: commons(q, "PD-USGov")):
+            try:
+                yield from source(term)
+            except (requests.RequestException, KeyError, TypeError, ValueError) as exc:
+                LOG.warning("%s search unavailable (%s)", source.__name__, type(exc).__name__)
 
 
 def fetch(url):
@@ -107,7 +110,7 @@ def prepare(raw, history):
     if ImageStat.Stat(photo.convert("L")).stddev[0] < 14:
         raise ValueError("low contrast")
     digest = hashlib.sha256(raw).hexdigest()
-    fingerprints = hashes(photo)
+    fingerprints = hashes(photo) + hashes(ImageOps.mirror(photo))
     for old in history.values():
         if digest == old["sha256"] or any((a ^ b).bit_count() <= 7
                                          for a in fingerprints for b in old["hashes"]):
@@ -134,7 +137,7 @@ def select(ai, model, headline, excerpt, history, generate):
     context = dict(headline=headline, excerpt=excerpt, recent=recent)
     plan = decision(ai, model,
         'Give "query" (one or two concrete English words for a relevant physical subject, '
-        'e.g. forklift, solar farm or server racks), and "scene" (distinct composition for '
+        'e.g. forklift, solar farm or server racks), "alternate" (a different physical subject for the same story), and "scene" (distinct composition for '
         'an editorial illustration). Vary setting, perspective and subject from recent images. '
         'Avoid generic meetings, screens, handshakes and glowing icons.', context)
     query = " ".join(plan["query"].split()[:3])
@@ -158,7 +161,7 @@ def select(ai, model, headline, excerpt, history, generate):
         return content, record
 
     counts = {}
-    for item in candidates(headline, query):
+    for item in candidates(headline, query, " ".join(str(plan.get("alternate") or "").split()[:3])):
         provider = item["provider"]
         if item["page"] in seen or counts.get(provider, 0) >= 4:
             continue
