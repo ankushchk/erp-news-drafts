@@ -1,5 +1,21 @@
 {
- "image_history": {},
+ "image_history": {
+  "erp-news-5324adeb8fd526e4af3aabf2-featured": {
+   "alt": "Illustration: Aerial illustration of several care-home-style buildings connected by long sheets of financial documents across a rural landscape.",
+   "hashes": [
+    997496523341631106198,
+    849924888524345663634,
+    2032512729763736794290,
+    1857453563895447104146,
+    1820683959848047862838,
+    1808398034511036763314
+   ],
+   "label": "wide environmental view",
+   "media_id": 1804,
+   "provider": "AI illustration",
+   "sha256": "883ca731eae0ca6876afe9bf175e6f403689eb6812e1246a21d16ec496eba05f"
+  }
+ },
  "items": {
   "acumatica.com/corporate-newsroom/press-releases/acumatica-2026-r2-release-with-embedded-ai": {
    "source": "Acumatica Newsroom",
@@ -2903,13 +2919,14 @@
    "wp_id": 1451
   },
   "sage.com/en-us/blog/home-health-hospice-intercompany-accounting": {
-   "attempts": 1,
-   "error": "No suitable unique featured image. Story held for review.",
+   "headline": "Sage Intacct case shows shorter intercompany close for care provider",
+   "primary_category": "Sage Intacct",
    "source": "Sage News",
-   "status": "retry",
+   "status": "drafted",
    "title": "Intercompany accounting for home health and hospice",
-   "updated": "2026-12-29T14:38:59+00:00",
-   "url": "https://www.sage.com/en-us/blog/home-health-hospice-intercompany-accounting/"
+   "updated": "2026-12-29T14:44:00+00:00",
+   "url": "https://www.sage.com/en-us/blog/home-health-hospice-intercompany-accounting/",
+   "wp_id": 1805
   },
   "sage.com/en-us/blog/how-morning-brew-inc-moves-to-a-two-day-close-as-it-scales": {
    "headline": "Morning Brew Inc. gets financial results a day after its two-day close",
