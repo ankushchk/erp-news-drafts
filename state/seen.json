@@ -1,5 +1,37 @@
 {
  "image_history": {
+  "erp-news-0af963419c0dab4bcded373d-featured": {
+   "alt": "A network of blue-framed conveyor belts and metal rollers inside a factory.",
+   "hashes": [
+    233813531474080333888,
+    1635473417399987144336,
+    343769541431280341699,
+    950915788950363044605,
+    1052514296143298460918,
+    840160838170340547644
+   ],
+   "label": "File:Conveyor system in a factory.jpg",
+   "license": "CC0",
+   "media_id": 1812,
+   "page": "https://commons.wikimedia.org/wiki/File:Conveyor_system_in_a_factory.jpg",
+   "provider": "Commons",
+   "sha256": "41e575ed8ed3e21fbea0adcc7ec49998be50663408d714ab0ed5ea36256ae06c"
+  },
+  "erp-news-3efabfa67510b5d0d49593fe-featured": {
+   "alt": "Illustration: A rocket descends toward a landing platform on a vessel at sea, firing its engine above the water.",
+   "hashes": [
+    2067874003786524798473,
+    905677410856951663126,
+    1802613114176388236309,
+    2290157932344238681671,
+    1707358285366804886167,
+    555569576735051364887
+   ],
+   "label": "wide environmental view",
+   "media_id": 1816,
+   "provider": "AI illustration",
+   "sha256": "ae88ea40464cbb536af3e20063dfba0cabc6dc410542797b71d41ba43ceb7f56"
+  },
   "erp-news-5324adeb8fd526e4af3aabf2-featured": {
    "alt": "Illustration: Aerial illustration of several care-home-style buildings connected by long sheets of financial documents across a rural landscape.",
    "hashes": [
@@ -14,6 +46,100 @@
    "media_id": 1804,
    "provider": "AI illustration",
    "sha256": "883ca731eae0ca6876afe9bf175e6f403689eb6812e1246a21d16ec496eba05f"
+  },
+  "erp-news-571b0b355ccb94b36aefc47d-featured": {
+   "alt": "Illustration: A clean industrial workshop with a large blue hydraulic press, production machinery, and black circular components arranged on a metal table.",
+   "hashes": [
+    1532868573103227465841,
+    603902180189013369404,
+    2223860479271539696314,
+    1421427464945185178225,
+    1153793176974080402627,
+    1034808105324124889218
+   ],
+   "label": "wide environmental view",
+   "media_id": 1818,
+   "provider": "AI illustration",
+   "sha256": "182dfdd39d8aaf754b61468e5e3f2928aea22608a4147b87514316d7e949c20b"
+  },
+  "erp-news-71f78586350742f841f3ce77-featured": {
+   "alt": "Illustration: A stylized office archive with filing cabinets and folders, while loose documents spill onto a conveyor belt beside a desk.",
+   "hashes": [
+    1310732005835640718899,
+    555067113453490310817,
+    1147489476143229030085,
+    1313796887712178663987,
+    1802113284848516610682,
+    1774137069029973307484
+   ],
+   "label": "wide environmental view",
+   "media_id": 1806,
+   "provider": "AI illustration",
+   "sha256": "0314b4046f2837a31c589d01d78a24b0b833a8efa5c05df3c02081c4549d566a"
+  },
+  "erp-news-7f19106c6e98d65ff6de5946-featured": {
+   "alt": "Close view of an aircraft’s landing gear beneath its wing, with the wheel and strut visible beside the fuselage.",
+   "hashes": [
+    2106611578680111793664,
+    1811513081301427353088,
+    1377152151851154600603,
+    1993622114335061737212,
+    2029219687231277253375,
+    793323863227363017216
+   ],
+   "label": "File:Left Landing Gear and Wheel Dock of ROCAF HU-16 1024 20131231.jpg",
+   "license": "CC0",
+   "media_id": 1814,
+   "page": "https://commons.wikimedia.org/wiki/File:Left_Landing_Gear_and_Wheel_Dock_of_ROCAF_HU-16_1024_20131231.jpg",
+   "provider": "Commons",
+   "sha256": "6c32a929ab420ef20cc48158ba82b5029dc372d14cf4931fe5903c5f30ffd8eb"
+  },
+  "erp-news-8f3920ab19fe42a88044d1b5-featured": {
+   "alt": "Illustration: A gloved hand lifts a processor above a circuit board on a workbench, with another chip and electronics tools nearby.",
+   "hashes": [
+    452954995177364157080,
+    1107814335030509495352,
+    1144725806949279042744,
+    1064778440173490063078,
+    2079351615961009570531,
+    1781902367033487079650
+   ],
+   "label": "wide environmental view",
+   "media_id": 1810,
+   "provider": "AI illustration",
+   "sha256": "4988780ca097a1dace56108937b6b2db6aec1ea264d97dd29e4d62ad6f8c995d"
+  },
+  "erp-news-b8378b5cf2e38e8fe21359ec-featured": {
+   "alt": "Illustration: A sealed envelope rests on a metal platform in the foreground of a modern bank lobby.",
+   "hashes": [
+    1829749239147353695795,
+    1857382728334903195258,
+    2004577261718874710761,
+    1439930286579655926835,
+    407925928372490748065,
+    925840164727198114920
+   ],
+   "label": "wide environmental view",
+   "media_id": 1808,
+   "provider": "AI illustration",
+   "sha256": "92a21e9522dd31990bb7a11c5139a0f4868180c3cf78603f260f20d46025f2b0"
+  },
+  "erp-news-cc72107eab80e9a13adb00a0-featured": {
+   "alt": "A calculator and pen resting on printed financial documents.",
+   "hashes": [
+    1783630375243638656648,
+    1782565416713819570727,
+    1254523981043326885985,
+    1144787867227123889870,
+    1147993378737070600731,
+    2199475704250138216569
+   ],
+   "label": "File:Calculator-385506 1280.jpg",
+   "license": "CC0",
+   "media_id": 1820,
+   "page": "https://commons.wikimedia.org/wiki/File:Calculator-385506_1280.jpg",
+   "provider": "Commons",
+   "sha256": "99ce1dceb56f20ba51d2e49bec1f260c149245da1e9c9e99a875be4d093106c7"
   }
  },
  "items": {
@@ -637,6 +763,45 @@
    "url": "https://erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois/",
    "wp_id": 1450
   },
+  "erp.today/china-ai-attacks-erp-bank-payment-links": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "Where does your organization place a separate check on payment instructions sent from ERP systems to banks? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "low",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "AI-assisted attacks reportedly compromised Chinese business systems and direct bank payment links, prompting warnings and added transfer checks.",
+     "headline": "AI-Assisted Intrusions Target Payment Systems at Chinese Firms",
+     "image_theme": "security",
+     "paragraphs": [
+      "Hackers using AI tools reportedly broke into enterprise resource planning and office automation systems at Chinese companies, then used them to send unauthorized payment instructions to banks. The attacks involved settlement accounts linked to more than 50 third-party payment institutions, according to a report published on December 26. China’s Ministry of Public Security criminal investigation bureau issued its own alert on December 29, describing breaches of direct bank connections and theft of corporate funds.",
+      "The reported activity took place overnight on December 24, and one company lost several million yuan. Attackers exploited weaknesses in business systems, changed software code and used the compromised systems to initiate transfers. Direct bank connections allow company systems to send payment instructions to banks without an intermediary step.",
+      "Kingdee International Software Group and Yonyou Network Technology were named as ERP suppliers to many of the companies targeted. Both issued urgent warnings to customers. Kingdee advised customers on December 25 to pause payments through direct bank links until additional verification measures were in place.",
+      "Banks in China responded by adding approval steps for online business transfers after a security warning linked to the People’s Bank of China. That response puts attention on how companies verify instructions that originate from software already authorized to connect to a bank. A compromised application may send a payment request through a route that the company normally treats as trusted.",
+      "The Ministry’s criminal investigation bureau said attackers use AI to search company ERP and office automation systems for flaws, take control and create fraudulent payment instructions. It reported that attacks often occur overnight, on weekends or during holidays, when detection may be delayed and recovery of transferred funds can become harder. The bureau associated the exposure with insufficient technical safeguards and weak financial management at affected companies.",
+      "For companies that identify an unusual transfer or suspect an intrusion, the bureau advised cutting the affected network connection, removing authentication devices and asking the bank to disable the direct payment channel and stop transfers. It also advised contacting police and preserving system logs. Companies were told not to shut down, restart or reinstall affected systems.",
+      "The case highlights a control issue for ERP, treasury and security teams: a bank-linked application can carry authority over company funds. Security experts have also warned that insecure integrations, excessive user permissions and access that remains active after it is no longer needed can create openings for attackers. Reviewing who and what can initiate payments, and whether unusual transactions can be detected promptly, are relevant checks for companies using connected business systems.",
+      "The bureau’s alert describes attacks on payment institutions and direct bank links, but the reports do not identify SAP systems as affected. For ERP teams, the practical concern is whether payment approval depends only on the integrity of the system sending the instruction. An additional verification point outside that system can give finance staff a chance to question a transfer before funds leave."
+     ]
+    },
+    "reused": [
+     "china’s ministry of public security criminal investigation bureau",
+     "kingdee international software group and yonyou network technology",
+     "technical safeguards and weak financial management at affected"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-29T20:14:15+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "Reported China Attacks Put ERP-to-Bank Payment Links Under Scrutiny",
+   "updated": "2026-12-30T09:56:37+00:00",
+   "url": "https://erp.today/china-ai-attacks-erp-bank-payment-links/"
+  },
   "erp.today/cj-freshway-moves-sap-erp-support-to-rimini-street": {
    "headline": "Rimini Street to Maintain CJ Freshway’s SAP ERP",
    "primary_category": "SAP",
@@ -665,6 +830,16 @@
    "title": "Construction Firm Plans ERP Exit as It Builds on Palantir",
    "updated": "2026-12-27T09:08:24+00:00",
    "url": "https://erp.today/construction-firm-plans-erp-exit-as-it-builds-on-palantir/"
+  },
+  "erp.today/crma-plans-ifs-intelligence-for-aircraft-engine-repair-operations": {
+   "headline": "CRMA will test IFS Intelligence for engine-maintenance risk checks",
+   "primary_category": "IFS Cloud",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "CRMA Plans IFS Intelligence for Aircraft Engine Repair Operations",
+   "updated": "2026-12-30T09:49:10+00:00",
+   "url": "https://erp.today/crma-plans-ifs-intelligence-for-aircraft-engine-repair-operations/",
+   "wp_id": 1815
   },
   "erp.today/dubai-investments-goes-live-on-oracle-fusion-cloud-with-mastek": {
    "headline": "Dubai Investments Consolidates Eight Entities on Oracle Fusion ERP",
@@ -744,6 +919,16 @@
    "title": "Finance Leaders Report Cash Visibility Gaps, Priority Commerce Study Finds",
    "updated": "2026-12-07T04:38:02+00:00",
    "url": "https://erp.today/finance-leaders-report-cash-visibility-gaps-priority-commerce-study-finds/"
+  },
+  "erp.today/florida-sign-company-consolidates-sales-and-accounting-on-striven": {
+   "headline": "City Beautiful Signs Brings Sales, Work Tracking and Finance Into Striven",
+   "primary_category": "SYSPRO",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Florida Sign Company Consolidates Sales and Accounting on Striven",
+   "updated": "2026-12-30T09:53:58+00:00",
+   "url": "https://erp.today/florida-sign-company-consolidates-sales-and-accounting-on-striven/",
+   "wp_id": 1821
   },
   "erp.today/google-begins-global-gemini-agent-rollout-for-business": {
    "draft": {
@@ -935,6 +1120,16 @@
    "url": "https://erp.today/oracle-cloud-infrastructure-revenue-climbs-146-in-fiscal-q2/",
    "wp_id": 1583
   },
+  "erp.today/oracle-moves-jd-edwards-application-updates-to-64-bit-only": {
+   "headline": "EnterpriseOne customers face a 64-bit update cutoff in January",
+   "primary_category": "JD Edwards EnterpriseOne",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Oracle Moves JD Edwards Application Updates to 64-Bit Only",
+   "updated": "2026-12-30T09:46:50+00:00",
+   "url": "https://erp.today/oracle-moves-jd-edwards-application-updates-to-64-bit-only/",
+   "wp_id": 1811
+  },
   "erp.today/oracle-now-expects-restructuring-to-cost-up-to-2-8-billion-cites-ai-adoption": {
    "headline": "Oracle Lifts Restructuring Cap as AI Use Contributes to Workforce Cuts",
    "primary_category": "ORACLE",
@@ -989,6 +1184,16 @@
    "title": "Palantir Brings Thinking Machines Open-Weights Models and Fine-Tuning to AIP",
    "updated": "2026-12-15T22:13:06+00:00",
    "url": "https://erp.today/palantir-brings-thinking-machines-open-weights-models-and-fine-tuning-to-aip/"
+  },
+  "erp.today/precision-polymer-reports-95-to-97-availability-after-maintenance-relaunch": {
+   "headline": "Aptean Customer Reports 95%-97% Equipment Availability at Blackburn Plant",
+   "primary_category": "IFS EAM",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Precision Polymer Reports 95% to 97% Availability After Maintenance Relaunch",
+   "updated": "2026-12-30T09:52:49+00:00",
+   "url": "https://erp.today/precision-polymer-reports-95-to-97-availability-after-maintenance-relaunch/",
+   "wp_id": 1819
   },
   "erp.today/qad-links-planning-accuracy-to-shop-floor-data": {
    "headline": "[CHECK WORDING] QAD advocates feeding factory performance data into supply plans",
@@ -1170,6 +1375,46 @@
    "url": "https://erp.today/syspro-urges-manufacturers-to-ready-data-for-eu-product-passports/",
    "wp_id": 1423
   },
+  "erp.today/uae-e-invoicing-exclusions-2027": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your team track tax exemptions when eligibility depends on a person’s status, an activity type and a deadline? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "low",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "The UAE has exempted certain board duties, imports and non-registered individuals from e-invoicing requirements before its 2027 rollout.",
+     "headline": "UAE Changes E-Invoice Scope Before 2027 Compliance Phases",
+     "image_theme": "finance",
+     "paragraphs": [
+      "The United Arab Emirates Ministry of Finance has amended its electronic invoicing rules to exempt several types of activity from the system’s exchange and reporting requirements. The revisions apply to board duties, certain imports and individuals who are outside the value-added tax registration system. They update the 2025 ministerial decision and follow consultation with stakeholders.",
+      "The board-related exemption covers work done for a government or private-sector board, or one of its committees, by a board member. For imports, the exemption applies only when a VAT-registered import agent handles the goods, their customs value is AED 1,000 or less, and customs clearance occurs by June 30, 2027. Each of those conditions must be met.",
+      "Individuals are covered if they are not registered for VAT and are not required to register. The amendment takes effect when it is published in the Official Gazette. Organizations can still choose to issue e-invoices for exempt activity; if they do, the system’s rules apply, with penalties excluded.",
+      "The latest changes come after an October amendment to the same rules. That earlier measure temporarily exempted activity between entities in the same tax group for 24 months from January 1, 2027. It also removed the requirement to keep e-invoice data within the UAE, while leaving data-retention duties in place.",
+      "The first mandatory phase is scheduled to start January 1, 2027, for businesses with annual revenue of AED 50 million or more. Smaller businesses are due to follow in July 2027. Under the system, invoice information is sent in structured form to accredited service providers, which validate it and pass information to the Federal Tax Authority; PDFs and invoices sent by email do not meet the e-invoice requirement.",
+      "For ERP and finance teams, the exemptions introduce eligibility checks that depend on details beyond the invoice amount or customer record. The rules require teams to distinguish board-related work from other activity, confirm an individual’s VAT position, and check an import’s customs value, agent status and clearance date. The June 2027 limit on the import exemption is also a date that systems and compliance processes must account for.",
+      "SAP ERP Central Component and SAP S/4HANA are among the systems that can produce invoice data for the UAE process. SAP’s Middle East and North Africa business is an accredited service provider in the UAE and has also recently received accreditation in Oman. The provider connection relies on data generated in customers’ finance and billing processes.",
+      "The revised scope gives ERP teams concrete exceptions to account for as the first phase approaches. They will need to know which business records establish whether a transaction qualifies for an exemption, and how those records connect to invoice processing. The ministry’s announcement does not change the stated phase dates or the requirement for qualifying invoice data to pass through the e-invoicing process."
+     ]
+    },
+    "reused": [
+     "the same tax group for 24 months from",
+     "for businesses with annual revenue of aed 50",
+     "information to the federal tax authority pdfs and",
+     "sap’s middle east and north africa business is"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-29T20:59:12+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "UAE Adds E-Invoicing Exclusions Ahead of January Rollout",
+   "updated": "2026-12-30T09:55:40+00:00",
+   "url": "https://erp.today/uae-e-invoicing-exclusions-2027/"
+  },
   "erp.today/unit4-links-cfo-ai-planning-to-workforce-data": {
    "attempts": 1,
    "error": "404 Client Error: Not Found for url: https://erp-news.com/wp-json/wp/v2/posts?search=erp.today%2Funit4-links-cfo-ai-planning-to-workforce-data&per_page=1&_fields=id&context=edit&author=7&status=draft%2Cpending%2Cfuture%2Cprivate%2Ctrash",
@@ -1277,6 +1522,26 @@
    "updated": "2026-12-17T08:47:07+00:00",
    "url": "https://erpnews.com/azercell-sap-successfactors-hr-automation/"
   },
+  "erpnews.com/basware-data-breach-supplier-payment-delays": {
+   "headline": "Basware Incident Exposes Supplier Records and Disrupts Invoice Payments",
+   "primary_category": "SAP",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Basware Breach Exposes Supplier Bank Details as Companies and Public Agencies Report Payment Delays",
+   "updated": "2026-12-30T09:42:58+00:00",
+   "url": "https://erpnews.com/basware-data-breach-supplier-payment-delays/",
+   "wp_id": 1807
+  },
+  "erpnews.com/borusan-sap-s4hana-migration": {
+   "headline": "Borusan’s S/4HANA Project Leaves 67 Custom Objects After Legacy Review",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Borusan Says It Cut Customizations by 90% in Its SAP S/4HANA Migration",
+   "updated": "2026-12-30T09:47:44+00:00",
+   "url": "https://erpnews.com/borusan-sap-s4hana-migration/",
+   "wp_id": 1813
+  },
   "erpnews.com/business-central-ai-expense-reviews-vat-automation": {
    "headline": "Microsoft Adds Policy Screening and VAT Review to Business Central Expenses",
    "primary_category": "Dynamics 365 Business Central",
@@ -1305,42 +1570,15 @@
    "wp_id": 1585
   },
   "erpnews.com/china-erp-payment-cyberattacks-bank-controls": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "Where in your payment process would an independent bank-side approval provide the most useful check without disrupting routine transfers? Share your experience in the comments.",
-     "categories": [
-      "AI"
-     ],
-     "category_confidence": "low",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "Chinese banks are reviewing corporate direct-payment arrangements and adding checks after cyberattacks raised questions about ERP payment approvals.",
-     "headline": "Chinese Banks Add Approval Checks to Corporate ERP Payments",
-     "image_theme": "security",
-     "paragraphs": [
-      "Chinese banks are reviewing corporate payment arrangements and adding checks to transfers initiated through ERP and treasury systems after cyberattacks exposed risks in direct bank connections. Measures reported by December 28 include extra review for first-time beneficiaries, payments outside normal hours and transfers sent through automated links. The changes put new scrutiny on how banks verify that a payment reflects a company’s actual approval.",
-      "The latest reported attacks took place on the night of December 24 and targeted settlement accounts connected to payment institutions. Reports described attackers entering corporate financial or office systems, changing application code and sending payment instructions to banks without authorization. At least one company was reported to have lost several million yuan, but the total number of affected businesses and overall losses remained uncertain.",
-      "Companies use direct bank connectivity to manage accounts from ERP and treasury applications. These links can support balance checks, statement downloads, reconciliation, payroll, supplier payments and transfers between subsidiaries. For high-volume finance teams, they reduce manual work, and some setups allow an instruction to reach the bank without another employee logging into the bank’s portal.",
-      "That arrangement depends on the corporate systems preparing and transmitting the payment. A digital signature can show that an instruction came from an authorized system, but it may not prove that the beneficiary and amount still match the business transaction approved internally. If payment details are changed after an invoice has passed company checks, the bank may receive a validly signed instruction with different destination details.",
-      "Kingdee International Software Group and Yonyou Network Technology were among the ERP providers used by companies discussed in reports about the attacks. Both companies reportedly sent customers emergency guidance on direct banking connections. Kingdee advised some customers to pause the service and use corporate online banking while they arranged an added bank-side review; Yonyou reportedly gave similar advice where a second approval was not active.",
-      "The reported recommendations included limiting payments to approved beneficiaries, setting per-transaction and daily caps, restricting payment hours and sending alerts to multiple employees. Kingdee also reportedly advised customers to shut down servers supporting direct connections until security work and manual bank verification were in place. Neither vendor had confirmed the reported losses, and available reporting had not established that a specific flaw in either company’s software caused all the incidents.",
-      "Banks were also contacting corporate customers individually. Bank of Quanzhou warned customers about attacks on corporate financial systems, while Bank of Hangzhou advised companies to inspect systems and servers used for direct connections, apply security updates and strengthen account access. Its recommendations included manual checks of payment amounts and beneficiaries, as well as a separate online banking or treasury service for companies relying only on direct links.",
-      "Some large state-owned banks were reported to be reviewing customer arrangements by December 28. Measures described by banking sources included review of unfamiliar beneficiaries, specific authorization for after-hours transfers, tighter payment limits and required transaction alerts. The reported controls may differ by bank and agreement; no uniform national rule covering every corporate ERP payment had been publicly established.",
-      "For ERP and finance teams, the operational change is a second review at the bank before funds are released, rather than relying only on internal ERP approvals. Companies can review which payments currently go straight from their systems to execution, who checks changes to supplier bank details, where limits apply and who receives alerts. A payment notification can help identify suspicious activity, but it does not prevent a transfer in the way a pre-release review can."
-     ]
-    },
-    "reused": [
-     "kingdee international software group and yonyou network technology"
-    ]
-   },
+   "headline": "Chinese Banks Add Approval Checks to Corporate ERP Payments",
    "primary_category": "AI",
    "published": "2026-12-28T12:45:47+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "drafted",
    "title": "Chinese Banks Tighten ERP Payment Controls After Cyberattacks Expose Gaps in Corporate Approvals",
-   "updated": "2026-12-29T10:00:11+00:00",
-   "url": "https://erpnews.com/china-erp-payment-cyberattacks-bank-controls/"
+   "updated": "2026-12-30T09:43:59+00:00",
+   "url": "https://erpnews.com/china-erp-payment-cyberattacks-bank-controls/",
+   "wp_id": 1809
   },
   "erpnews.com/cognizant-openai-oracle-finance-workflows": {
    "headline": "Cognizant Service Extends Oracle Finance Automation With OpenAI Models",
@@ -5388,6 +5626,110 @@
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
    "wp_id": 1793
   },
+  "techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When evaluating AI for an ERP workflow, how do you balance model performance, cost and control of company data? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Enterprise AI spending may shift toward lower-cost models and efficiency as infrastructure expenses and questions about returns mount.",
+     "headline": "Enterprise AI returns and infrastructure spending face a 2027 test",
+     "image_theme": "ai",
+     "paragraphs": [
+      "AI use could keep expanding in 2027 even as the business case for expensive models comes under closer scrutiny. The outlook from investors and technology executives points to lower costs for some AI services, growing pressure on infrastructure providers and more attention to how companies measure returns from enterprise deployments.",
+      "Signs of a gap between usage and spending have already appeared. Token consumption has risen 89% since summer, while total spending on tokens has stayed flat, which the source attributes in large part to lower prices and efficiency gains. That challenges the assumption that cheaper AI will automatically produce higher revenue as customers use more of it.",
+      "Companies are also weighing whether premium models deliver enough additional performance to justify their prices. A JPMorgan report said businesses have reported productivity benefits, but that quantifying returns remains difficult. Research cited in the report found 58% of senior decision-makers saw productivity gains, 42% reported lower costs and 21% reported revenue growth.",
+      "Prashanth Vijay of GPU infrastructure company Flume Fabric expects some enterprises to shift from closed frontier models to lower-cost open-weight options that meet many needs. Cedric Notz, CEO and co-founder of Float, said his company is exploring open-source models, and argued that larger businesses paying substantial AI bills may also question whether they need to buy from private providers. The views point to pressure on vendors whose pricing depends on customers paying more for top performance.",
+      "The cost of building and operating AI infrastructure is moving in the other direction. GPU prices, supply constraints and higher borrowing costs are adding pressure, while power, construction and networking remain significant expenses. Lior Prosor of Deep33 expects consolidation among AI cloud providers, continued chip shortages and lower costs per token to occur at the same time.",
+      "Forecasts for GPU rental prices differ. Tomasz Tunguz of Theory Ventures expects them to rise sharply in 2027 as demand from model training and ongoing inference grows, while Vijay expects chips redirected from China to ease supply constraints. Whatever happens to GPU prices, providers that rely on debt to fund large infrastructure investments could face margin pressure if rental rates fall.",
+      "Several investors expect weaker neocloud providers to be sold or leave the market as financing becomes harder to secure. Vedant Agrawal of Premji Invest expects companies that fund capital spending from their own cash flow to pull ahead. Hyperscalers and AI labs with revenue beyond compute services may have an advantage in borrowing, while Tunguz expects political resistance to push new U.S. data center permits down to zero in 2027.",
+      "Investors also expect more attention to efficiency across the computing system, including inference, memory, networking and power delivery. Akshay Kini of Premji Invest sees demand rising for optical interconnects, open networking standards and 800V DC power systems as AI racks grow. The focus, in his view, will be on getting more useful computing work from each dollar and each megawatt, rather than only on faster chips.",
+      "For enterprise software and ERP teams, the forecasts make model cost, measurable business benefit and control of sensitive data important issues to assess. Tunguz expects more companies to keep models, prompts and context within their own environments, amid concerns about intellectual property and data retention. Teams evaluating AI in business workflows can compare the value of premium models with lower-cost options and consider where inference takes place."
+     ]
+    },
+    "reused": [
+     "optical interconnects open networking standards and 800v dc"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-29T15:45:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "updated": "2026-12-30T09:58:15+00:00",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+  },
+  "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "updated": "2026-12-30T09:48:01+00:00",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  "techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When evaluating AI software, how much weight do you give a supplier's funding and infrastructure partners alongside its product? Share your view in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "Nvidia's startup investments span AI models, coding software, data centers and robotics, while the company's future investment pace remains uncertain.",
+     "headline": "Nvidia's startup funding reaches AI models, data centers and robotics",
+     "image_theme": "ai",
+     "paragraphs": [
+      "Nvidia has backed startups across AI research, software, computing infrastructure and robotics, with its investment pace accelerating through 2026. PitchBook data cited in the report counts 139 deals involving Nvidia that year, compared with 67 in 2025 and 54 in 2024. Those figures exclude NVentures, Nvidia's corporate investment fund, which made 30 deals in 2025, up from one in 2022.",
+      "The investments include large commitments to major AI developers. Nvidia first backed OpenAI in 2024, then said in September 2025 it would invest up to $100 billion over time as part of an infrastructure partnership. In March 2026, it put $30 billion into OpenAI's $122 billion funding round. Nvidia also committed up to $10 billion to Anthropic in 2025, and its earlier commitment was included in Anthropic's $30 billion round in February 2026.",
+      "Nvidia's backing extends to companies developing models, research systems and coding products. It joined Mistral AI's €3 billion Series D in September 2026, and participated in funding rounds for Reflection AI, Thinking Machines Lab and AMI Labs. Safe Superintelligence agreed to a partnership with Nvidia in July 2026, reportedly worth $5 billion, giving the startup access to Nvidia's Vera Rubin GPU platform. Nvidia also invested in Cognition, whose Devin coding agent is used by Nvidia.",
+      "Data center financing is another part of the portfolio. Nvidia took part in Crusoe's $3.9 billion Series F in September 2026, which valued the company at $30.9 billion; Crusoe is building Texas and Wyoming data center campuses to lease to Oracle for OpenAI workloads. Nvidia had also invested in Nscale, which paused work on an 8-gigawatt West Virginia data center in December 2026. The project pause shows that investment does not guarantee every planned facility will proceed.",
+      "The portfolio also reaches companies working on physical AI and automation. Nvidia invested in Figure AI's $675 million Series B in February 2024 and joined its later funding round of more than $1 billion. Skild AI raised $1.4 billion in January 2026 with Nvidia among its investors, while German humanoid robot maker Neura Robotics raised a round of up to $1.4 billion that included Nvidia. Nvidia also participated in Wayve's 2024 funding and the autonomous-driving startup closed a $1.2 billion Series D in 2026.",
+      "Some deals involve software firms and commercial arrangements, not just conventional startup funding. Nvidia joined a $1 billion 2024 round for Scale AI, which provides data-labeling services for AI model training; Meta later paid $14.3 billion for a 49% stake and hired its co-founder and CEO. Nvidia took part in Cursor's $2.3 billion round in November 2025, before SpaceXAI bought the coding assistant for $60 billion in August 2026. At the end of 2025, Nvidia also made a $20 billion non-exclusive licensing deal with Groq and hired several people from the company.",
+      "Other investments span AI services, search and enterprise models. Nvidia has backed Cohere across multiple rounds, including its $500 million Series D in 2025, and participated in funding for Perplexity, Poolside and Fireworks AI. Newer companies such as River AI, Ineffable Intelligence and Flapping Airplanes also secured very large early rounds with Nvidia among their investors. The range makes clear that the company is investing beyond firms that build data centers or train well-known language models.",
+      "Nvidia's future pace is uncertain. During her brief time as CEO, Colette Kress said the company was carefully reviewing prospective investments, commitments and guarantees; the report says the scale of activity in 2026 may be difficult to exceed. For ERP and business software teams, the developments are relevant as a view of the AI suppliers and infrastructure firms building around the market, not as a change to an ERP product or implementation. The listed deals alone do not establish how any of these companies' products will be used in ERP systems."
+     ]
+    },
+    "reused": []
+   },
+   "primary_category": "AI",
+   "published": "2026-12-29T16:05:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "updated": "2026-12-30T09:57:29+00:00",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+  },
+  "techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more": {
+   "headline": "Future Ventures raises $275 million for its fifth fund",
+   "primary_category": "VC NEWS",
+   "source": "TechCrunch Venture",
+   "status": "drafted",
+   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "updated": "2026-12-30T09:51:03+00:00",
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "wp_id": 1817
+  },
+  "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": {
+   "source": "TechCrunch Venture",
+   "status": "not_relevant",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "updated": "2026-12-30T09:45:00+00:00",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  "techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "updated": "2026-12-30T09:54:51+00:00",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -5396,5 +5738,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-29"
+ "last_completed_live_date": "2026-12-30"
 }
