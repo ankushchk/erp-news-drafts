@@ -1,5 +1,22 @@
 {
  "image_history": {
+  "erp-news-09a083663a76e15b69b4ca23-featured": {
+   "alt": "Black-and-white photograph of rows of stacked, labeled IBM card-storage boxes in a large warehouse.",
+   "hashes": [
+    1699915429087589039840,
+    479728054753348107983,
+    359770106840283922015,
+    2088054494494492459256,
+    1948997979106700692488,
+    176383417299682462213
+   ],
+   "label": "File:IBM card storage.NARA.jpg",
+   "license": "Public domain",
+   "media_id": 1827,
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_card_storage.NARA.jpg",
+   "provider": "Commons",
+   "sha256": "53a51611316a50bc06a2c5ae65fe983e2b4fb3a959adc533a462dfaaa399c4af"
+  },
   "erp-news-0af963419c0dab4bcded373d-featured": {
    "alt": "A network of blue-framed conveyor belts and metal rollers inside a factory.",
    "hashes": [
@@ -62,6 +79,21 @@
    "provider": "AI illustration",
    "sha256": "182dfdd39d8aaf754b61468e5e3f2928aea22608a4147b87514316d7e949c20b"
   },
+  "erp-news-639f8729494570fba06e0710-featured": {
+   "alt": "Illustration: Orthopedic implants and instruments arranged on a stainless-steel worktable in a clinical facility.",
+   "hashes": [
+    1292192620653412718764,
+    489761444219670866124,
+    1044284837214548238550,
+    1900935181064422398154,
+    766462600794626697420,
+    1044284837214514432148
+   ],
+   "label": "wide environmental view",
+   "media_id": 1823,
+   "provider": "AI illustration",
+   "sha256": "16b9f1ab5395f4d5ba61a2c6a60877c2fb8e33fc0a008faae5c77bdd09284ba4"
+  },
   "erp-news-71f78586350742f841f3ce77-featured": {
    "alt": "Illustration: A stylized office archive with filing cabinets and folders, while loose documents spill onto a conveyor belt beside a desk.",
    "hashes": [
@@ -76,6 +108,21 @@
    "media_id": 1806,
    "provider": "AI illustration",
    "sha256": "0314b4046f2837a31c589d01d78a24b0b833a8efa5c05df3c02081c4549d566a"
+  },
+  "erp-news-76005a11b6afe415fc82d271-featured": {
+   "alt": "Illustration: A wide view down a dimly lit server-room aisle, with rows of server cabinets and a locked metal gate.",
+   "hashes": [
+    1184051795381777936531,
+    1256832221549355405848,
+    75086551211193684012,
+    2347277641700175629366,
+    2199453682019404930215,
+    2208663649085506311883
+   ],
+   "label": "wide environmental view",
+   "media_id": 1829,
+   "provider": "AI illustration",
+   "sha256": "8fdd06cea787a1b290426b0e81635ac290688470169a86017542a4eab846af88"
   },
   "erp-news-7f19106c6e98d65ff6de5946-featured": {
    "alt": "Close view of an aircraft’s landing gear beneath its wing, with the wheel and strut visible beside the fuselage.",
@@ -108,6 +155,23 @@
    "media_id": 1810,
    "provider": "AI illustration",
    "sha256": "4988780ca097a1dace56108937b6b2db6aec1ea264d97dd29e4d62ad6f8c995d"
+  },
+  "erp-news-98d7317ded7d3161b1648bae-featured": {
+   "alt": "Aircraft fuselage sections and assembly equipment inside a large factory hangar.",
+   "hashes": [
+    2227179387020457665272,
+    2216816565863656047828,
+    2223788164457794160360,
+    1035038176052750377184,
+    2216823417938924892244,
+    1034515925849533084328
+   ],
+   "label": "File:Airbus Lagardère P50 - Fuselage preparation (MSN120).JPG",
+   "license": "CC0",
+   "media_id": 1825,
+   "page": "https://commons.wikimedia.org/wiki/File:Airbus_Lagard%C3%A8re_P50_-_Fuselage_preparation_(MSN120).JPG",
+   "provider": "Commons",
+   "sha256": "21044d3ba7468f83c21e326a8e5c76e90ef64423a3fec5a549fe786f48b5dbd8"
   },
   "erp-news-b8378b5cf2e38e8fe21359ec-featured": {
    "alt": "Illustration: A sealed envelope rests on a metal platform in the foreground of a modern bank lobby.",
@@ -734,6 +798,15 @@
    "updated": "2026-12-15T22:15:28+00:00",
    "url": "https://erp.today/an-erp-program-should-make-the-next-transformation-easier/"
   },
+  "erp.today/anthropic-widens-cryptography-safeguards-to-its-newest-claude-models": {
+   "attempts": 1,
+   "error": "No suitable unique featured image. Story held for review.",
+   "source": "ERP Today",
+   "status": "retry",
+   "title": "Anthropic Widens Cryptography Safeguards to Its Newest Claude Models",
+   "updated": "2026-12-31T09:48:31+00:00",
+   "url": "https://erp.today/anthropic-widens-cryptography-safeguards-to-its-newest-claude-models/"
+  },
   "erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short": {
    "headline": "Audit Flags Cost, Oversight and Delivery Gaps in NDIA Salesforce Program",
    "primary_category": "SAP",
@@ -902,6 +975,13 @@
    "updated": "2026-12-09T06:09:02+00:00",
    "url": "https://erp.today/epicor-brands-explained-work-around-core-erp/",
    "wp_id": 1474
+  },
+  "erp.today/erp-modernization-strategies-in-the-age-of-agentic-ai": {
+   "source": "ERP Today",
+   "status": "not_relevant",
+   "title": "ERP Modernization Strategies in the Age of Agentic AI",
+   "updated": "2026-12-31T09:42:51+00:00",
+   "url": "https://erp.today/erp-modernization-strategies-in-the-age-of-agentic-ai/"
   },
   "erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027": {
    "headline": "EU cloud exit rules remove transfer fees from January 2027",
@@ -1224,6 +1304,16 @@
    "url": "https://erp.today/recurring-master-data-problems-in-erp-projects/",
    "wp_id": 1629
   },
+  "erp.today/report-sees-erp-services-market-reaching-149-billion-by-2033": {
+   "headline": "ERP Services Market May Reach $149 Billion in 2033, VMR Says",
+   "primary_category": "AI",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "Report Sees ERP Services Market Reaching $149 Billion by 2033",
+   "updated": "2026-12-31T09:49:29+00:00",
+   "url": "https://erp.today/report-sees-erp-services-market-reaching-149-billion-by-2033/",
+   "wp_id": 1828
+  },
   "erp.today/sage-plans-embedded-payroll-for-banks-and-software-providers": {
    "headline": "Sage targets small-business platforms with planned payroll service",
    "source": "ERP Today",
@@ -1289,6 +1379,88 @@
    "url": "https://erp.today/sap-maps-ai-tools-across-s-4hana-migration-phases/",
    "wp_id": 1527
   },
+  "erp.today/sap-odp-rfc-opt-out-end-2027": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How are you assessing the risk and replacement options for reporting feeds that depend on ODP-RFC? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP has extended the ODP-RFC opt-out period to December 31, 2027, giving customers more time to move third-party data integrations.",
+     "headline": "SAP sets December 2027 deadline for ODP-RFC opt-out",
+     "image_theme": "cloud_platform",
+     "paragraphs": [
+      "SAP has given customers until December 31, 2027, to temporarily bypass its restriction on third-party data calls through ODP-RFC. The company’s November 2026 FAQ sets the revised date, extending the period beyond the end of 2026, which SAP had listed in an April policy overview. Customers can use the opt-out after installing the security patch if they need more time to change their data integrations.",
+      "ODP-RFC carries SAP’s Operational Data Provisioning interface over Remote Function Call connections. SAP designed the interface for data transfers between its own applications, but says weak identification of callers allowed customer and third-party software to use it in ways that raised security concerns. A patch released on June 9 checks calls and rejects those it cannot authorize.",
+      "The restriction applies to on-premises and private-cloud ABAP systems, including SAP S/4HANA and SAP ERP Central Component (ECC). SAP Business Warehouse is also among the affected systems. Data transfers between SAP applications are not blocked, and SAP says the change does not alter customers’ license entitlements.",
+      "Customers can reinstate unrestricted calls by following SAP Note 3731818, but SAP says they take responsibility for the associated risk. The opt-out therefore changes the timing available for migration, not the underlying restriction or SAP’s security position. Organizations that continue using the route will need to account for that risk while planning a move to another interface.",
+      "SAP provides a self-assessment in Note 3439624 to help customers identify calls that could be affected. The report flags calls that are unidentified or appear suspicious, but those results require manual follow-up. SAP advises running the assessment on each relevant source system. It also recommends that customers install the patch even if they do not use ODP-RFC.",
+      "SAP lists several alternatives for moving or sharing data. SAP Business Data Cloud Connect lets customers share data products with partner platforms without copying the data, while Premium Outbound Integration replicates data to selected external destinations. ODP over the Open Data Protocol, or OData, supports full and incremental loads from on-premises systems to third-party targets.",
+      "Choosing an alternative also requires checking SAP’s API policy, which restricts mass data extraction. Third-party integration platforms are still permitted, but the rules depend on the SAP interface used and how it is accessed. SAP says customer-built interfaces cannot be used to get around those limits, so teams need to assess both the technical route and its policy conditions.",
+      "SAP Chief Technology Officer Philipp Herzig said at the company’s Sapphire conference that ODP-RFC was not designed to connect SAP systems with outside platforms. Customers using it for reporting or analytics feeds now have additional time to move those flows, but the deadline does not remove the need to decide on a replacement. ERP teams can start by identifying dependent source systems, reviewing assessment results and comparing the supported data-transfer options."
+     ]
+    },
+    "reused": [
+     "premium outbound integration replicates data to selected external",
+     "odata supports full and incremental loads from on",
+     "sap’s api policy which restricts mass data extraction"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-30T21:59:25+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "SAP Extends ODP-RFC Opt-Out to End of 2027",
+   "updated": "2026-12-31T09:51:58+00:00",
+   "url": "https://erp.today/sap-odp-rfc-opt-out-end-2027/"
+  },
+  "erp.today/sap-pigment-acquisition-bpc-maintenance-deadlines": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "How does your organization track support deadlines across different BPC releases? Share your experience in the comments.",
+     "categories": [
+      "SAP"
+     ],
+     "category_confidence": "high",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "SAP’s proposed Pigment acquisition puts BPC support dates and migration options in focus, with deadlines varying by release.",
+     "headline": "SAP-Pigment Talks Put BPC Release Timetables Under Scrutiny",
+     "image_theme": "finance",
+     "paragraphs": [
+      "SAP’s announcement that it is in exclusive talks to buy planning software company Pigment has drawn attention to support deadlines for SAP Business Planning and Consolidation (BPC). SAP plans to make Pigment its preferred platform for enterprise planning if the acquisition proceeds. The timing matters to BPC users because mainstream maintenance for one major release ends in 2027.",
+      "The proposed acquisition is not complete. SAP said the transaction remains subject to consultation with works councils, regulatory approval and other customary conditions. Its announcement did not discuss BPC, so customers still need to assess their options against the maintenance dates for the specific release they use.",
+      "For BPC 10.1 for SAP NetWeaver, mainstream maintenance is scheduled to end on Dec. 31, 2027. Customers can choose optional extended maintenance through 2030. BPC 2021 for SAP BW/4HANA has a longer current support date, with maintenance planned through Dec. 31, 2030; SAP says that product line is expected to continue until at least 2040.",
+      "Other BPC versions have already passed their mainstream maintenance dates. BPC 10.1 for Microsoft reached its date on June 30, 2026, and BPC 11.1 for BW/4HANA did so on Dec. 31, 2025. SAP has ruled out a further extension for the Microsoft version, while BPC 10.1 optimized for SAP S/4HANA follows the support schedule of each S/4HANA release, with SAP’s commitment extending to at least 2040.",
+      "The available cloud route also depends on the release. Organizations using BPC 10.1 for NetWeaver or BPC 2021 can move BPC to a private cloud environment within SAP Business Data Cloud (BDC), alongside SAP Business Warehouse (BW). SAP recommends that customers on the Microsoft version migrate to BDC. The approach allows eligible companies to move planning applications and the underlying data warehouse together as they modernize BW.",
+      "SAP’s intended planning portfolio would include Pigment alongside SAP Integrated Business Planning and SAP Analytics Cloud, which the company plans to retain as core offerings. SAP has said it expects to connect its planning products with Pigment and provide customers with a route to adopt the platform without disruption. The announcement does not set out how that integration will work or change the BPC support schedules.",
+      "SAP had also outlined other finance plans before the Pigment announcement. At an October SAP Connect Finance keynote, it said migration services for BPC customers were planned to begin in the first quarter of 2027. SAP introduced SAP Enterprise Financial Consolidation for statutory and management consolidation on BDC, with early adopter availability planned for that quarter as well.",
+      "A May 2025 benchmark report based on 109 community members found that fewer than two-thirds knew BPC mainstream maintenance was ending. More than one-third expected a significant or major effect on daily finance operations. Finance and ERP teams should identify their BPC release, confirm its applicable support date and compare the available migration paths before treating the proposed Pigment deal as a replacement plan."
+     ]
+    },
+    "reused": [
+     "optional extended maintenance through 2030 bpc 2021 for",
+     "on june 30 2026 and bpc 11 1",
+     "bpc 10 1 optimized for sap s 4hana",
+     "a private cloud environment within sap business data",
+     "cloud bdc alongside sap business warehouse bw sap",
+     "planning applications and the underlying data warehouse together",
+     "sap integrated business planning and sap analytics cloud"
+    ]
+   },
+   "primary_category": "SAP",
+   "published": "2026-12-30T21:51:55+00:00",
+   "source": "ERP Today",
+   "status": "deferred",
+   "title": "SAP’s Planned Pigment Acquisition Puts BPC Maintenance Deadlines in Focus",
+   "updated": "2026-12-31T09:52:39+00:00",
+   "url": "https://erp.today/sap-pigment-acquisition-bpc-maintenance-deadlines/"
+  },
   "erp.today/sap-plans-pigment-acquisition": {
    "headline": "SAP Pursues Pigment Deal to Bring Planning Closer to Business Operations",
    "primary_category": "SAP",
@@ -1318,6 +1490,16 @@
    "updated": "2026-12-25T10:28:44+00:00",
    "url": "https://erp.today/sap-retires-over-50-services-offerings/",
    "wp_id": 1754
+  },
+  "erp.today/sap-strategy-confidence-falls-ai-plans-slip": {
+   "headline": "SAP leaders report weaker confidence in plans heading into 2027",
+   "primary_category": "SAP",
+   "source": "ERP Today",
+   "status": "drafted",
+   "title": "SAP Tech Leaders Less Sure 2026 Plans Will Hold in 2027",
+   "updated": "2026-12-31T09:51:11+00:00",
+   "url": "https://erp.today/sap-strategy-confidence-falls-ai-plans-slip/",
+   "wp_id": 1830
   },
   "erp.today/sap-technology-leaders-planned-2026-around-growth-and-ai-but-pivoted-to-protecting-the-business-sapinsider-research-finds": {
    "headline": "SAP Study Finds Security Took Priority Over Growth and AI Plans",
@@ -1480,6 +1662,16 @@
    "updated": "2026-12-26T08:55:13+00:00",
    "url": "https://erpnews.com/ai-hr-policy-management/",
    "wp_id": 1760
+  },
+  "erpnews.com/airbus-sap-consolidation-sovereign-cloud": {
+   "headline": "Airbus Plans to Cut SAP Application Count to About 30 Over a Decade",
+   "primary_category": "SAP S/4HANA",
+   "source": "ERP News",
+   "status": "drafted",
+   "title": "Airbus Sets 10-Year SAP Consolidation Plan, With HR First to Move to Sovereign Cloud",
+   "updated": "2026-12-31T09:45:42+00:00",
+   "url": "https://erpnews.com/airbus-sap-consolidation-sovereign-cloud/",
+   "wp_id": 1826
   },
   "erpnews.com/amazon-nova-sap-abap-code-generation-errors": {
    "headline": "SAP and AWS Find ABAP Return-Type Rule Behind 23 Coding Failures",
@@ -2362,6 +2554,7 @@
    "url": "https://erpnews.com/techem-sap-s4hana-cloud-energy-services/"
   },
   "erpnews.com/uae-e-invoicing-deadline-january-2027": {
+   "attempts": 1,
    "draft": {
     "banned": [],
     "data": {
@@ -2395,12 +2588,13 @@
      "entities must appoint an accredited service provider by"
     ]
    },
+   "error": "No suitable unique featured image. Story held for review.",
    "primary_category": "SAP",
    "published": "2026-12-28T11:06:44+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "retry",
    "title": "UAE Businesses With AED 50 Million or More in Revenue Face January 1 E-Invoicing Deadline",
-   "updated": "2026-12-29T10:01:07+00:00",
+   "updated": "2026-12-31T09:44:37+00:00",
    "url": "https://erpnews.com/uae-e-invoicing-deadline-january-2027/"
   },
   "erpnews.com/workday-ai-growth-flat-headcount": {
@@ -3283,6 +3477,16 @@
    "title": "Single audit checklist for community health centers: building the grant audit trail",
    "updated": "2026-12-08T04:09:50+00:00",
    "url": "https://www.sage.com/en-us/blog/single-audit-readiness-community-health-center-grant-audit-trail-checklist/"
+  },
+  "sage.com/en-us/blog/surgery-center-therapy-practice-consolidation-month-end": {
+   "headline": "Orthopedic groups must align entity books before consolidated reporting",
+   "primary_category": "Sage Intacct",
+   "source": "Sage News",
+   "status": "drafted",
+   "title": "Surgery center, therapy and practice: one month-end close",
+   "updated": "2026-12-31T09:42:23+00:00",
+   "url": "https://www.sage.com/en-us/blog/surgery-center-therapy-practice-consolidation-month-end/",
+   "wp_id": 1824
   },
   "sage.com/en-us/blog/warehouse-management-system": {
    "source": "Sage News",
@@ -5730,6 +5934,13 @@
    "updated": "2026-12-30T09:54:51+00:00",
    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
   },
+  "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "updated": "2026-12-31T09:46:06+00:00",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -5738,5 +5949,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-30"
+ "last_completed_live_date": "2026-12-31"
 }
