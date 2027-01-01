@@ -34,6 +34,21 @@
    "provider": "Commons",
    "sha256": "41e575ed8ed3e21fbea0adcc7ec49998be50663408d714ab0ed5ea36256ae06c"
   },
+  "erp-news-3bd1a96383e2c403a3c6abeb-featured": {
+   "alt": "Illustration: An illustrated railway junction with several branching tracks, calendar signs, and signal lights in a mountain landscape.",
+   "hashes": [
+    1672277120115072600128,
+    1743776299599303875666,
+    581489480333515627026,
+    758735198148747700989,
+    608869119650110446773,
+    28051108398375410871
+   ],
+   "label": "wide environmental view",
+   "media_id": 1833,
+   "provider": "AI illustration",
+   "sha256": "c0048547127199536c0e9772bf3ecde4dbbbaf696e73861a74336c525ca1a36a"
+  },
   "erp-news-3efabfa67510b5d0d49593fe-featured": {
    "alt": "Illustration: A rocket descends toward a landing platform on a vessel at sea, firing its engine above the water.",
    "hashes": [
@@ -204,6 +219,21 @@
    "page": "https://commons.wikimedia.org/wiki/File:Calculator-385506_1280.jpg",
    "provider": "Commons",
    "sha256": "99ce1dceb56f20ba51d2e49bec1f260c149245da1e9c9e99a875be4d093106c7"
+  },
+  "erp-news-f8dff9f1fb271388c0c05f16-featured": {
+   "alt": "Illustration: A brass cipher machine with lettered wheels sits beside loose cipher wheels, diagrams, and laboratory glassware on a dark workbench.",
+   "hashes": [
+    1901332198533805165157,
+    1321399166588168292582,
+    1441174931952742751462,
+    1293236684721401934425,
+    133415621419009421456,
+    1828497971011786707096
+   ],
+   "label": "wide environmental view",
+   "media_id": 1831,
+   "provider": "AI illustration",
+   "sha256": "e710eea681de54bdcfb9116901f99606d5d14a1d1b654ef86645011d010f929f"
   }
  },
  "items": {
@@ -799,13 +829,14 @@
    "url": "https://erp.today/an-erp-program-should-make-the-next-transformation-easier/"
   },
   "erp.today/anthropic-widens-cryptography-safeguards-to-its-newest-claude-models": {
-   "attempts": 1,
-   "error": "No suitable unique featured image. Story held for review.",
+   "headline": "Anthropic Expands Cryptography Screening Across Its Latest Claude Models",
+   "primary_category": "AI",
    "source": "ERP Today",
-   "status": "retry",
+   "status": "drafted",
    "title": "Anthropic Widens Cryptography Safeguards to Its Newest Claude Models",
-   "updated": "2026-12-31T09:48:31+00:00",
-   "url": "https://erp.today/anthropic-widens-cryptography-safeguards-to-its-newest-claude-models/"
+   "updated": "2027-01-01T10:00:32+00:00",
+   "url": "https://erp.today/anthropic-widens-cryptography-safeguards-to-its-newest-claude-models/",
+   "wp_id": 1832
   },
   "erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short": {
    "headline": "Audit Flags Cost, Oversight and Delivery Gaps in NDIA Salesforce Program",
@@ -1380,6 +1411,7 @@
    "wp_id": 1527
   },
   "erp.today/sap-odp-rfc-opt-out-end-2027": {
+   "attempts": 1,
    "draft": {
     "banned": [],
     "data": {
@@ -1410,56 +1442,25 @@
      "sap’s api policy which restricts mass data extraction"
     ]
    },
+   "error": "No suitable unique featured image. Story held for review.",
    "primary_category": "SAP",
    "published": "2026-12-30T21:59:25+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "retry",
    "title": "SAP Extends ODP-RFC Opt-Out to End of 2027",
-   "updated": "2026-12-31T09:51:58+00:00",
+   "updated": "2027-01-01T10:03:35+00:00",
    "url": "https://erp.today/sap-odp-rfc-opt-out-end-2027/"
   },
   "erp.today/sap-pigment-acquisition-bpc-maintenance-deadlines": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "How does your organization track support deadlines across different BPC releases? Share your experience in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "standard",
-     "erp_relevant": true,
-     "excerpt": "SAP’s proposed Pigment acquisition puts BPC support dates and migration options in focus, with deadlines varying by release.",
-     "headline": "SAP-Pigment Talks Put BPC Release Timetables Under Scrutiny",
-     "image_theme": "finance",
-     "paragraphs": [
-      "SAP’s announcement that it is in exclusive talks to buy planning software company Pigment has drawn attention to support deadlines for SAP Business Planning and Consolidation (BPC). SAP plans to make Pigment its preferred platform for enterprise planning if the acquisition proceeds. The timing matters to BPC users because mainstream maintenance for one major release ends in 2027.",
-      "The proposed acquisition is not complete. SAP said the transaction remains subject to consultation with works councils, regulatory approval and other customary conditions. Its announcement did not discuss BPC, so customers still need to assess their options against the maintenance dates for the specific release they use.",
-      "For BPC 10.1 for SAP NetWeaver, mainstream maintenance is scheduled to end on Dec. 31, 2027. Customers can choose optional extended maintenance through 2030. BPC 2021 for SAP BW/4HANA has a longer current support date, with maintenance planned through Dec. 31, 2030; SAP says that product line is expected to continue until at least 2040.",
-      "Other BPC versions have already passed their mainstream maintenance dates. BPC 10.1 for Microsoft reached its date on June 30, 2026, and BPC 11.1 for BW/4HANA did so on Dec. 31, 2025. SAP has ruled out a further extension for the Microsoft version, while BPC 10.1 optimized for SAP S/4HANA follows the support schedule of each S/4HANA release, with SAP’s commitment extending to at least 2040.",
-      "The available cloud route also depends on the release. Organizations using BPC 10.1 for NetWeaver or BPC 2021 can move BPC to a private cloud environment within SAP Business Data Cloud (BDC), alongside SAP Business Warehouse (BW). SAP recommends that customers on the Microsoft version migrate to BDC. The approach allows eligible companies to move planning applications and the underlying data warehouse together as they modernize BW.",
-      "SAP’s intended planning portfolio would include Pigment alongside SAP Integrated Business Planning and SAP Analytics Cloud, which the company plans to retain as core offerings. SAP has said it expects to connect its planning products with Pigment and provide customers with a route to adopt the platform without disruption. The announcement does not set out how that integration will work or change the BPC support schedules.",
-      "SAP had also outlined other finance plans before the Pigment announcement. At an October SAP Connect Finance keynote, it said migration services for BPC customers were planned to begin in the first quarter of 2027. SAP introduced SAP Enterprise Financial Consolidation for statutory and management consolidation on BDC, with early adopter availability planned for that quarter as well.",
-      "A May 2025 benchmark report based on 109 community members found that fewer than two-thirds knew BPC mainstream maintenance was ending. More than one-third expected a significant or major effect on daily finance operations. Finance and ERP teams should identify their BPC release, confirm its applicable support date and compare the available migration paths before treating the proposed Pigment deal as a replacement plan."
-     ]
-    },
-    "reused": [
-     "optional extended maintenance through 2030 bpc 2021 for",
-     "on june 30 2026 and bpc 11 1",
-     "bpc 10 1 optimized for sap s 4hana",
-     "a private cloud environment within sap business data",
-     "cloud bdc alongside sap business warehouse bw sap",
-     "planning applications and the underlying data warehouse together",
-     "sap integrated business planning and sap analytics cloud"
-    ]
-   },
+   "headline": "SAP-Pigment Talks Put BPC Release Timetables Under Scrutiny",
    "primary_category": "SAP",
    "published": "2026-12-30T21:51:55+00:00",
    "source": "ERP Today",
-   "status": "deferred",
+   "status": "drafted",
    "title": "SAP’s Planned Pigment Acquisition Puts BPC Maintenance Deadlines in Focus",
-   "updated": "2026-12-31T09:52:39+00:00",
-   "url": "https://erp.today/sap-pigment-acquisition-bpc-maintenance-deadlines/"
+   "updated": "2027-01-01T10:04:33+00:00",
+   "url": "https://erp.today/sap-pigment-acquisition-bpc-maintenance-deadlines/",
+   "wp_id": 1834
   },
   "erp.today/sap-plans-pigment-acquisition": {
    "headline": "SAP Pursues Pigment Deal to Bring Planning Closer to Business Operations",
@@ -2218,43 +2219,12 @@
    "url": "https://erpnews.com/pirelli-sap-business-network-vendor-managed-inventory/"
   },
   "erpnews.com/pvep-sap-erp-go-live-vietnam": {
-   "draft": {
-    "banned": [],
-    "data": {
-     "call_to_action": "When you move several business units to an ERP system, what readiness checks have helped your team manage the cutover? Share your experience in the comments.",
-     "categories": [
-      "SAP"
-     ],
-     "category_confidence": "high",
-     "editorial_value": "major",
-     "erp_relevant": true,
-     "excerpt": "PVEP has deployed SAP ERP across its headquarters and five branches, transferring about 194,000 records and integrating Maximo.",
-     "headline": "PVEP Deploys SAP ERP at Its Headquarters and Five Branches",
-     "image_theme": "general",
-     "paragraphs": [
-      "Petrovietnam Exploration Production Corporation (PVEP) has moved operations at its headquarters and five branches to SAP ERP, completing the first stage of a yearlong project in December 2026. The rollout covered six modules, transferred about 194,000 records and ended use of the older systems serving those operations.",
-      "PVEP started the project on December 23, 2025. Vietnamese technology company NGS handled implementation, while SAP Vietnam supplied the software. The deployment was planned as a first phase rather than a companywide completion.",
-      "PVEP adjusted internal processes to fit SAP's standard software, limiting changes to the system itself. The company began assessing business processes in January 2026, with sessions in Hanoi and Ho Chi Minh City identifying more than 350 requirements for the functions included in this phase.",
-      "Employees took part in workflow reviews, data preparation and system testing. Project work also included templates for moving data, catalogs of master data and test cases, which were developed alongside process design.",
-      "The six areas brought into the deployment cover financial accounting, management accounting and budget control, maintenance, project management, procurement and materials management. The functions give the participating units a shared ERP system for those activities.",
-      "PVEP also connected SAP's maintenance functions with the Maximo application already used by its PVEP Cửu Long unit. The company has not specified which records or transactions pass between the systems, so the operational scope of that connection remains unclear.",
-      "Ahead of the December launch, PVEP set a three-part schedule in August 2026. It called for initial data preparation by the end of August, user acceptance testing and completion of data work by October 30, then user training and the final transfer.",
-      "Before switching systems, the project team reconciled data, configured the system, assigned user access and carried out information security checks. Testing covered business cases and workflows across participating units; PVEP also reviewed readiness in staffing, processes, systems and data before moving the covered operations and retiring their previous applications.",
-      "PVEP's next task is to refine the deployment and make the new workflows part of routine work at headquarters and its branches. The company has not reported post-launch figures for operating costs, transaction speed or maintenance performance, leaving those outcomes to be assessed as the system settles into use."
-     ]
-    },
-    "reused": [
-     "sap erp at its headquarters and five branches",
-     "used by its pvep c u long unit",
-     "called for initial data preparation by the end"
-    ]
-   },
    "primary_category": "SAP",
    "published": "2026-12-28T10:54:42+00:00",
    "source": "ERP News",
-   "status": "deferred",
+   "status": "too_old",
    "title": "PVEP Goes Live With SAP ERP Across Five Branches After Migrating Nearly 194,000 Records",
-   "updated": "2026-12-29T09:50:16+00:00",
+   "updated": "2027-01-01T10:04:33+00:00",
    "url": "https://erpnews.com/pvep-sap-erp-go-live-vietnam/"
   },
   "erpnews.com/rimini-street-share-buybacks-2026": {
@@ -2554,7 +2524,6 @@
    "url": "https://erpnews.com/techem-sap-s4hana-cloud-energy-services/"
   },
   "erpnews.com/uae-e-invoicing-deadline-january-2027": {
-   "attempts": 1,
    "draft": {
     "banned": [],
     "data": {
@@ -2588,13 +2557,12 @@
      "entities must appoint an accredited service provider by"
     ]
    },
-   "error": "No suitable unique featured image. Story held for review.",
    "primary_category": "SAP",
    "published": "2026-12-28T11:06:44+00:00",
    "source": "ERP News",
-   "status": "retry",
+   "status": "too_old",
    "title": "UAE Businesses With AED 50 Million or More in Revenue Face January 1 E-Invoicing Deadline",
-   "updated": "2026-12-31T09:44:37+00:00",
+   "updated": "2027-01-01T10:02:02+00:00",
    "url": "https://erpnews.com/uae-e-invoicing-deadline-january-2027/"
   },
   "erpnews.com/workday-ai-growth-flat-headcount": {
@@ -5941,6 +5909,52 @@
    "updated": "2026-12-31T09:46:06+00:00",
    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
   },
+  "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": {
+   "source": "TechCrunch AI",
+   "status": "not_relevant",
+   "title": "AI is coming up with math that even experts find strange",
+   "updated": "2027-01-01T10:01:01+00:00",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  "techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": {
+   "draft": {
+    "banned": [],
+    "data": {
+     "call_to_action": "When an AI feature your team relies on is retired, what matters most: advance notice, data export or a clear replacement path? Share your experience in the comments.",
+     "categories": [
+      "AI"
+     ],
+     "category_confidence": "medium",
+     "editorial_value": "standard",
+     "erp_relevant": true,
+     "excerpt": "AI products from startups and major technology companies have closed, changed ownership or moved features into larger services.",
+     "headline": "AI tools close, consolidate or change direction as companies rethink products",
+     "image_theme": "ai",
+     "paragraphs": [
+      "A range of AI products and startups are shutting down, changing ownership or being folded into larger services, including tools for app development, workflow automation and note-taking. The cases include small ventures and products from major technology companies, and show that launches and early interest have not guaranteed long-term operation. A 2025 report from S&P Global Market Intelligence found that 42% of companies abandon most AI initiatives before they reach production.",
+      "Several startups announced closures in 2026. Anything said its AI app builder and the current version of its Skydive agent platform would go offline on January 4, 2027, after the company had raised $11 million the previous year. Rocket, an Indian app-building startup, planned to close at the end of December after investors withdrew from a financing effort and the company had only a few months of operating funds left.",
+      "Mem, an AI note-taking service backed by the OpenAI Startup Fund, plans to shut down on January 15, 2027. The company had raised $29 million by 2022, but product and pricing changes did not produce a sustainable business, according to the account of its closure. Google also ended its Opal experiment in November 2026, moving lessons from the app into Gemini’s Skills feature; users’ prompts remained in Drive, but their mini-apps stopped working.",
+      "Some companies have ended separate products while keeping selected capabilities in services they continue to operate. OpenAI discontinued ChatGPT Atlas, Operator and its DALL-E GPT, and moved features from those products into ChatGPT. It also closed Agent Builder and Evals in November 2026, directing developers to Agents SDK and ChatGPT Workspace Agents; the company’s changes to ChatGPT’s interface have included a reversal after users objected to a redesigned layout.",
+      "The same pattern affects software for work. Relay, an AI workflow automation service, stopped serving free users in August 2026 and paying customers the following month. Its tools had automated email and task processes, while the company faced competition from larger platforms adding similar functions; some Relay employees, including founder and CEO Jacob Bank, joined Google’s Chrome team.",
+      "Other products struggled to sustain a standalone service. Notion Mail, an AI-oriented email product, was discontinued in September 2026 after the company observed users turning to separate AI agents for email. Yupp, which let users compare responses from hundreds of AI models, closed in March after its founders said it had not found enough product-market fit; Ollie, a family-focused assistant, shut down after its co-founder cited difficulties growing, standing apart and raising capital.",
+      "Closures have also affected consumer services and hardware. Character.ai filed for bankruptcy in October 2026 and received court approval in December to sell its consumer platform to Smirks and Pangs Acquisition LLC; the app was expected to continue under new ownership, but accounts for users under 18 and associated data were not to transfer. Sitch, an AI dating app that reported more than 35,000 users, said it would close at year-end, while Humane ended its AI Pin business in February 2025 and most of its assets went to HP.",
+      "Not every setback has meant a product shutdown. Microsoft delayed and redesigned Recall after privacy and security criticism, but a researcher’s 2026 demonstration of data extraction renewed questions about the feature. For ERP teams considering AI services, these cases make product status, end dates, data handling and the destination of useful functions worth checking; Opal’s prompts remained available, while Character.ai’s under-18 accounts were excluded from its sale."
+     ]
+    },
+    "reused": [
+     "a 2025 report from s p global market",
+     "employees including founder and ceo jacob bank joined",
+     "to sell its consumer platform to smirks and"
+    ]
+   },
+   "primary_category": "AI",
+   "published": "2026-12-31T18:30:00+00:00",
+   "source": "TechCrunch AI",
+   "status": "deferred",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "updated": "2027-01-01T10:02:02+00:00",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
   "techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars": {
    "source": "TechCrunch Venture",
    "status": "too_old",
@@ -5949,5 +5963,5 @@
    "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/"
   }
  },
- "last_completed_live_date": "2026-12-31"
+ "last_completed_live_date": "2027-01-01"
 }
